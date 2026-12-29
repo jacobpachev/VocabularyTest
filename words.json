@@ -1,0 +1,7992 @@
+[
+  {
+    "rank": 1,
+    "word": "и",
+    "translation": "and",
+    "dictionaryTranslations": [
+      "and"
+    ]
+  },
+  {
+    "rank": 2,
+    "word": "в",
+    "translation": "in, into, at",
+    "dictionaryTranslations": [
+      "in; at; into; to; for; on; within"
+    ]
+  },
+  {
+    "rank": 3,
+    "word": "не",
+    "translation": "not",
+    "dictionaryTranslations": [
+      "not"
+    ]
+  },
+  {
+    "rank": 4,
+    "word": "на",
+    "translation": "on, onto, to",
+    "dictionaryTranslations": [
+      "on (place); on (day/week); on (transport means); to; onto, upon; at"
+    ]
+  },
+  {
+    "rank": 5,
+    "word": "я",
+    "translation": "I",
+    "dictionaryTranslations": [
+      "I"
+    ]
+  },
+  {
+    "rank": 6,
+    "word": "быть",
+    "translation": "to be",
+    "dictionaryTranslations": [
+      "be"
+    ]
+  },
+  {
+    "rank": 7,
+    "word": "что",
+    "translation": "what; that",
+    "dictionaryTranslations": [
+      "what"
+    ]
+  },
+  {
+    "rank": 8,
+    "word": "он",
+    "translation": "he, it",
+    "dictionaryTranslations": [
+      "he; it (masculine inanimate nouns)"
+    ]
+  },
+  {
+    "rank": 9,
+    "word": "с",
+    "translation": "with; from",
+    "dictionaryTranslations": [
+      "with; from; since; off, remove from"
+    ]
+  },
+  {
+    "rank": 10,
+    "word": "а",
+    "translation": "and, but",
+    "dictionaryTranslations": [
+      "and; but, yet; oh, ah, oh well"
+    ]
+  },
+  {
+    "rank": 11,
+    "word": "э́то",
+    "translation": "this, that; it (is)",
+    "dictionaryTranslations": [
+      "this is; that is; it"
+    ]
+  },
+  {
+    "rank": 12,
+    "word": "как",
+    "translation": "how; as, like",
+    "dictionaryTranslations": [
+      "how"
+    ]
+  },
+  {
+    "rank": 13,
+    "word": "но",
+    "translation": "but",
+    "dictionaryTranslations": [
+      "but"
+    ]
+  },
+  {
+    "rank": 14,
+    "word": "по",
+    "translation": "along; by; according to",
+    "dictionaryTranslations": [
+      "along, down; on the subject of; by the means of; hit or punch somewhere; after a age"
+    ]
+  },
+  {
+    "rank": 15,
+    "word": "к",
+    "translation": "to, towards",
+    "dictionaryTranslations": [
+      "towards, to; visit someone"
+    ]
+  },
+  {
+    "rank": 16,
+    "word": "у",
+    "translation": "at, by; to have (у меня)",
+    "dictionaryTranslations": [
+      "(possession); by, at (place); with; from (take, borrow)"
+    ]
+  },
+  {
+    "rank": 17,
+    "word": "они́",
+    "translation": "they",
+    "dictionaryTranslations": [
+      "they"
+    ]
+  },
+  {
+    "rank": 18,
+    "word": "мы",
+    "translation": "we",
+    "dictionaryTranslations": [
+      "we"
+    ]
+  },
+  {
+    "rank": 19,
+    "word": "вы",
+    "translation": "you (plural / polite)",
+    "dictionaryTranslations": [
+      "you (plural); you (formal)"
+    ]
+  },
+  {
+    "rank": 20,
+    "word": "весь",
+    "translation": "all, whole",
+    "dictionaryTranslations": [
+      "all, the whole of, everything, everybody, everyone, no more left"
+    ]
+  },
+  {
+    "rank": 21,
+    "word": "за",
+    "translation": "behind; for; beyond",
+    "dictionaryTranslations": [
+      "behind; at (location); at (direction); for (in support of); for (mistake for); for (reason); for (duration); following after, chasing after; over (a certain age); beyond, on the far side of; out of (location)"
+    ]
+  },
+  {
+    "rank": 22,
+    "word": "из",
+    "translation": "from, out of",
+    "dictionaryTranslations": [
+      "from; out of"
+    ]
+  },
+  {
+    "rank": 23,
+    "word": "от",
+    "translation": "from, away from",
+    "dictionaryTranslations": [
+      "from (away); from (part of a whole); from (cause); from (distance); from (someone); from (range); for, against a purpose"
+    ]
+  },
+  {
+    "rank": 24,
+    "word": "так",
+    "translation": "so, thus; that way",
+    "dictionaryTranslations": [
+      "so, thus, like this, this way, then"
+    ]
+  },
+  {
+    "rank": 25,
+    "word": "же",
+    "translation": "emphatic particle (but; indeed)",
+    "dictionaryTranslations": [
+      "and, as for, but"
+    ]
+  },
+  {
+    "rank": 26,
+    "word": "для",
+    "translation": "for, for the sake of",
+    "dictionaryTranslations": [
+      "for"
+    ]
+  },
+  {
+    "rank": 27,
+    "word": "о",
+    "translation": "about; against",
+    "dictionaryTranslations": [
+      "about; of; on; against"
+    ]
+  },
+  {
+    "rank": 28,
+    "word": "кото́рый",
+    "translation": "which, who, that",
+    "dictionaryTranslations": [
+      "which, that; who"
+    ]
+  },
+  {
+    "rank": 29,
+    "word": "мочь",
+    "translation": "to be able, can",
+    "dictionaryTranslations": [
+      "power, might",
+      "be able, can"
+    ]
+  },
+  {
+    "rank": 30,
+    "word": "челове́к",
+    "translation": "person, human, man",
+    "dictionaryTranslations": [
+      "person, people; man"
+    ]
+  },
+  {
+    "rank": 31,
+    "word": "год",
+    "translation": "year",
+    "dictionaryTranslations": [
+      "year"
+    ]
+  },
+  {
+    "rank": 32,
+    "word": "вре́мя",
+    "translation": "time",
+    "dictionaryTranslations": [
+      "time, times, tense"
+    ]
+  },
+  {
+    "rank": 33,
+    "word": "знать",
+    "translation": "to know",
+    "dictionaryTranslations": [
+      "nobility, noble people",
+      "know, be aware, be acquainted, have a knowledge, aristocracy, nobility, the elite, evidently, it seems"
+    ]
+  },
+  {
+    "rank": 34,
+    "word": "да",
+    "translation": "yes",
+    "dictionaryTranslations": [
+      "yes"
+    ]
+  },
+  {
+    "rank": 35,
+    "word": "нет",
+    "translation": "no; there is not",
+    "dictionaryTranslations": [
+      "no; not"
+    ]
+  },
+  {
+    "rank": 36,
+    "word": "хоте́ть",
+    "translation": "to want",
+    "dictionaryTranslations": [
+      "want; to feel like"
+    ]
+  },
+  {
+    "rank": 37,
+    "word": "говори́ть",
+    "translation": "to speak, to say",
+    "dictionaryTranslations": [
+      "speak, talk gapirish"
+    ]
+  },
+  {
+    "rank": 38,
+    "word": "е́сли",
+    "translation": "if",
+    "dictionaryTranslations": [
+      "if"
+    ]
+  },
+  {
+    "rank": 39,
+    "word": "то",
+    "translation": "then; that (one)",
+    "dictionaryTranslations": [
+      "then"
+    ]
+  },
+  {
+    "rank": 40,
+    "word": "бы",
+    "translation": "would (conditional particle)",
+    "dictionaryTranslations": [
+      "would"
+    ]
+  },
+  {
+    "rank": 41,
+    "word": "бо́льше",
+    "translation": "more; bigger",
+    "dictionaryTranslations": [
+      "bigger, larger, greater, more"
+    ]
+  },
+  {
+    "rank": 42,
+    "word": "то́лько",
+    "translation": "only, just",
+    "dictionaryTranslations": [
+      "only; just, simply"
+    ]
+  },
+  {
+    "rank": 43,
+    "word": "её",
+    "translation": "her, its; hers; her (possessive)",
+    "dictionaryTranslations": [
+      "genetive of \"she"
+    ]
+  },
+  {
+    "rank": 44,
+    "word": "ещё",
+    "translation": "still, yet, more",
+    "dictionaryTranslations": [
+      "still, yet, as far back as, as long ago as, only, some more"
+    ]
+  },
+  {
+    "rank": 45,
+    "word": "сам",
+    "translation": "oneself; myself, himself",
+    "dictionaryTranslations": [
+      "ourselves, yourself, thyself, yourselves, himself, herself, itself, themselves"
+    ]
+  },
+  {
+    "rank": 46,
+    "word": "сказа́ть",
+    "translation": "to say, to tell (perfective)",
+    "dictionaryTranslations": [
+      "say, tell, speak, talk"
+    ]
+  },
+  {
+    "rank": 47,
+    "word": "э́тот",
+    "translation": "this (masc.)",
+    "dictionaryTranslations": [
+      "this"
+    ]
+  },
+  {
+    "rank": 48,
+    "word": "твой",
+    "translation": "your, yours (informal)",
+    "dictionaryTranslations": [
+      "your, yours, thy, thine, your people"
+    ]
+  },
+  {
+    "rank": 49,
+    "word": "са́мый",
+    "translation": "the most; the very",
+    "dictionaryTranslations": [
+      "the most"
+    ]
+  },
+  {
+    "rank": 50,
+    "word": "мой",
+    "translation": "my, mine",
+    "dictionaryTranslations": [
+      "my, mine, my people"
+    ]
+  },
+  {
+    "rank": 51,
+    "word": "его́",
+    "translation": "his; him, it",
+    "dictionaryTranslations": [
+      "genetive of \"he\"; genetive of \"it"
+    ]
+  },
+  {
+    "rank": 52,
+    "word": "тепе́рь",
+    "translation": "now, nowadays",
+    "dictionaryTranslations": [
+      "now, nowadays, today"
+    ]
+  },
+  {
+    "rank": 53,
+    "word": "де́ло",
+    "translation": "matter, affair, business",
+    "dictionaryTranslations": [
+      "business; matter"
+    ]
+  },
+  {
+    "rank": 54,
+    "word": "ты",
+    "translation": "you (singular, informal)",
+    "dictionaryTranslations": [
+      "you"
+    ]
+  },
+  {
+    "rank": 55,
+    "word": "при",
+    "translation": "at; near; in the presence of",
+    "dictionaryTranslations": [
+      "at; in the presence of; in the time of; with; (circumstantial)"
+    ]
+  },
+  {
+    "rank": 56,
+    "word": "како́й",
+    "translation": "what kind of; which",
+    "dictionaryTranslations": [
+      "which, what, what kind of"
+    ]
+  },
+  {
+    "rank": 57,
+    "word": "без",
+    "translation": "without",
+    "dictionaryTranslations": [
+      "without; to (time)"
+    ]
+  },
+  {
+    "rank": 58,
+    "word": "ви́деть",
+    "translation": "to see",
+    "dictionaryTranslations": [
+      "see"
+    ]
+  },
+  {
+    "rank": 59,
+    "word": "де́лать",
+    "translation": "to do, to make (imperfective)",
+    "dictionaryTranslations": [
+      "make, do"
+    ]
+  },
+  {
+    "rank": 60,
+    "word": "жизнь",
+    "translation": "life",
+    "dictionaryTranslations": [
+      "life, existence"
+    ]
+  },
+  {
+    "rank": 61,
+    "word": "наш",
+    "translation": "our, ours"
+  },
+  {
+    "rank": 62,
+    "word": "кто",
+    "translation": "who",
+    "dictionaryTranslations": [
+      "who"
+    ]
+  },
+  {
+    "rank": 63,
+    "word": "день",
+    "translation": "day",
+    "dictionaryTranslations": [
+      "day, afternoon"
+    ]
+  },
+  {
+    "rank": 64,
+    "word": "рука́",
+    "translation": "hand, arm",
+    "dictionaryTranslations": [
+      "hand; arm; handwriting"
+    ]
+  },
+  {
+    "rank": 65,
+    "word": "оди́н",
+    "translation": "one; a certain; alone",
+    "dictionaryTranslations": [
+      "one, 1; alone"
+    ]
+  },
+  {
+    "rank": 66,
+    "word": "раз",
+    "translation": "time (occasion); once",
+    "dictionaryTranslations": [
+      "time; one; once"
+    ]
+  },
+  {
+    "rank": 67,
+    "word": "там",
+    "translation": "there",
+    "dictionaryTranslations": [
+      "there, later, by and by"
+    ]
+  },
+  {
+    "rank": 68,
+    "word": "сло́во",
+    "translation": "word",
+    "dictionaryTranslations": [
+      "word; speech"
+    ]
+  },
+  {
+    "rank": 69,
+    "word": "идти́",
+    "translation": "to go (on foot), to walk",
+    "dictionaryTranslations": [
+      "go, walk"
+    ]
+  },
+  {
+    "rank": 70,
+    "word": "тако́й",
+    "translation": "such, so; that kind of",
+    "dictionaryTranslations": [
+      "such, so, that sort of"
+    ]
+  },
+  {
+    "rank": 71,
+    "word": "ну",
+    "translation": "well; come on (particle)",
+    "dictionaryTranslations": [
+      "well"
+    ]
+  },
+  {
+    "rank": 72,
+    "word": "ме́сто",
+    "translation": "place, spot; seat",
+    "dictionaryTranslations": [
+      "place, spot, site, locality; region, area; site, scene; room, space; job, position; piece of luggage"
+    ]
+  },
+  {
+    "rank": 73,
+    "word": "свой",
+    "translation": "one's own",
+    "dictionaryTranslations": [
+      "my; your; his; her; our; their"
+    ]
+  },
+  {
+    "rank": 74,
+    "word": "друго́й",
+    "translation": "other, another; different",
+    "dictionaryTranslations": [
+      "other, another, different, another thing, something else, others, the rest"
+    ]
+  },
+  {
+    "rank": 75,
+    "word": "глаз",
+    "translation": "eye",
+    "dictionaryTranslations": [
+      "eye"
+    ]
+  },
+  {
+    "rank": 76,
+    "word": "тот",
+    "translation": "that (one)",
+    "dictionaryTranslations": [
+      "that, the other, the right"
+    ]
+  },
+  {
+    "rank": 77,
+    "word": "рабо́та",
+    "translation": "work, job",
+    "dictionaryTranslations": [
+      "work, working, job"
+    ]
+  },
+  {
+    "rank": 78,
+    "word": "ду́мать",
+    "translation": "to think",
+    "dictionaryTranslations": [
+      "think, consider, reflect, ponder, believe, intend"
+    ]
+  },
+  {
+    "rank": 79,
+    "word": "где",
+    "translation": "where",
+    "dictionaryTranslations": [
+      "where"
+    ]
+  },
+  {
+    "rank": 80,
+    "word": "да́же",
+    "translation": "even",
+    "dictionaryTranslations": [
+      "even"
+    ]
+  },
+  {
+    "rank": 81,
+    "word": "друг",
+    "translation": "friend",
+    "dictionaryTranslations": [
+      "friend"
+    ]
+  },
+  {
+    "rank": 82,
+    "word": "ли",
+    "translation": "whether, if (question particle)",
+    "dictionaryTranslations": [
+      "whether, if"
+    ]
+  },
+  {
+    "rank": 83,
+    "word": "тут",
+    "translation": "here",
+    "dictionaryTranslations": [
+      "mulberry fruit; mulberry tree",
+      "here; now"
+    ]
+  },
+  {
+    "rank": 84,
+    "word": "ведь",
+    "translation": "you see; after all (particle)",
+    "dictionaryTranslations": [
+      "you know; after all; even"
+    ]
+  },
+  {
+    "rank": 85,
+    "word": "себя́",
+    "translation": "oneself",
+    "dictionaryTranslations": [
+      "ourselves, yourselves, himself, herself, itself, yourself, myself, themselves"
+    ]
+  },
+  {
+    "rank": 86,
+    "word": "пе́рвый",
+    "translation": "first",
+    "dictionaryTranslations": [
+      "first, front, former, earliest"
+    ]
+  },
+  {
+    "rank": 87,
+    "word": "ну́жно",
+    "translation": "need to; necessary",
+    "dictionaryTranslations": [
+      "it is necessary, must, one should, one ought, you should, you ought, should"
+    ]
+  },
+  {
+    "rank": 88,
+    "word": "вот",
+    "translation": "here (is); there (particle)",
+    "dictionaryTranslations": [
+      "there, here, there is"
+    ]
+  },
+  {
+    "rank": 89,
+    "word": "ничего́",
+    "translation": "nothing; never mind",
+    "dictionaryTranslations": [
+      "not badly, passably, so-so, not bad, never mind, all right; nothing"
+    ]
+  },
+  {
+    "rank": 90,
+    "word": "себе́",
+    "translation": "to oneself (dative)"
+  },
+  {
+    "rank": 91,
+    "word": "под",
+    "translation": "under; towards",
+    "dictionaryTranslations": [
+      "under; below; underneath; to go down/below; to go/put under something; (impression, affection)"
+    ]
+  },
+  {
+    "rank": 92,
+    "word": "жить",
+    "translation": "to live",
+    "dictionaryTranslations": [
+      "live"
+    ]
+  },
+  {
+    "rank": 93,
+    "word": "дом",
+    "translation": "house, home",
+    "dictionaryTranslations": [
+      "house, home, house-hold"
+    ]
+  },
+  {
+    "rank": 94,
+    "word": "стать",
+    "translation": "to become; to begin (perfective)",
+    "dictionaryTranslations": [
+      "figure; character, type; points of a horse; need, necessity",
+      "begin to do sth; become"
+    ]
+  },
+  {
+    "rank": 95,
+    "word": "о́чень",
+    "translation": "very",
+    "dictionaryTranslations": [
+      "very, very much, greatly"
+    ]
+  },
+  {
+    "rank": 96,
+    "word": "че́рез",
+    "translation": "through; across; in (time)",
+    "dictionaryTranslations": [
+      "across, over; through; through, using; in (time) (no more than)"
+    ]
+  },
+  {
+    "rank": 97,
+    "word": "пото́м",
+    "translation": "then, afterwards",
+    "dictionaryTranslations": [
+      "afterwards, then, later on, later"
+    ]
+  },
+  {
+    "rank": 98,
+    "word": "когда́",
+    "translation": "when",
+    "dictionaryTranslations": [
+      "when, while, as"
+    ]
+  },
+  {
+    "rank": 99,
+    "word": "уже́",
+    "translation": "already",
+    "dictionaryTranslations": [
+      "already, by this time, by now, now, no longer"
+    ]
+  },
+  {
+    "rank": 100,
+    "word": "и́ли",
+    "translation": "or",
+    "dictionaryTranslations": [
+      "or"
+    ]
+  },
+  {
+    "rank": 101,
+    "word": "сторона́",
+    "translation": "side; direction",
+    "dictionaryTranslations": [
+      "side"
+    ]
+  },
+  {
+    "rank": 102,
+    "word": "жена́",
+    "translation": "wife",
+    "dictionaryTranslations": [
+      "wife, woman"
+    ]
+  },
+  {
+    "rank": 103,
+    "word": "голова́",
+    "translation": "head",
+    "dictionaryTranslations": [
+      "head, mind, brains, chief, master"
+    ]
+  },
+  {
+    "rank": 104,
+    "word": "два",
+    "translation": "two",
+    "dictionaryTranslations": [
+      "two, 2"
+    ]
+  },
+  {
+    "rank": 105,
+    "word": "вопро́с",
+    "translation": "question, issue",
+    "dictionaryTranslations": [
+      "question, issue"
+    ]
+  },
+  {
+    "rank": 106,
+    "word": "систе́ма",
+    "translation": "system",
+    "dictionaryTranslations": [
+      "system"
+    ]
+  },
+  {
+    "rank": 107,
+    "word": "сейча́с",
+    "translation": "now, right now",
+    "dictionaryTranslations": [
+      "now; soon; at once"
+    ]
+  },
+  {
+    "rank": 108,
+    "word": "по́сле",
+    "translation": "after",
+    "dictionaryTranslations": [
+      "after, afterwards, later"
+    ]
+  },
+  {
+    "rank": 109,
+    "word": "рабо́тать",
+    "translation": "to work",
+    "dictionaryTranslations": [
+      "work, operate"
+    ]
+  },
+  {
+    "rank": 110,
+    "word": "ребёнок",
+    "translation": "child",
+    "dictionaryTranslations": [
+      "child, kid"
+    ]
+  },
+  {
+    "rank": 111,
+    "word": "си́ла",
+    "translation": "strength, force, power",
+    "dictionaryTranslations": [
+      "power"
+    ]
+  },
+  {
+    "rank": 112,
+    "word": "оте́ц",
+    "translation": "father",
+    "dictionaryTranslations": [
+      "father"
+    ]
+  },
+  {
+    "rank": 113,
+    "word": "же́нщина",
+    "translation": "woman",
+    "dictionaryTranslations": [
+      "woman, women, womanfolk, womankind"
+    ]
+  },
+  {
+    "rank": 114,
+    "word": "маши́на",
+    "translation": "car; machine",
+    "dictionaryTranslations": [
+      "car; machine, machinery, engine, mechanism"
+    ]
+  },
+  {
+    "rank": 115,
+    "word": "земля́",
+    "translation": "earth, land, ground",
+    "dictionaryTranslations": [
+      "earth, ground, the Earth, land, soil"
+    ]
+  },
+  {
+    "rank": 116,
+    "word": "коне́ц",
+    "translation": "end",
+    "dictionaryTranslations": [
+      "end, ending"
+    ]
+  },
+  {
+    "rank": 117,
+    "word": "самолёт",
+    "translation": "airplane",
+    "dictionaryTranslations": [
+      "aircraft, aeroplane, airplane, plane, air-liner"
+    ]
+  },
+  {
+    "rank": 118,
+    "word": "хорошо́",
+    "translation": "well, good; okay",
+    "dictionaryTranslations": [
+      "it is good, it is pleasant, well, good"
+    ]
+  },
+  {
+    "rank": 119,
+    "word": "го́род",
+    "translation": "city, town",
+    "dictionaryTranslations": [
+      "town"
+    ]
+  },
+  {
+    "rank": 120,
+    "word": "вода́",
+    "translation": "water",
+    "dictionaryTranslations": [
+      "water"
+    ]
+  },
+  {
+    "rank": 121,
+    "word": "жёлтый",
+    "translation": "yellow",
+    "dictionaryTranslations": [
+      "yellow, or"
+    ]
+  },
+  {
+    "rank": 122,
+    "word": "отве́т",
+    "translation": "answer, reply",
+    "dictionaryTranslations": [
+      "answer, reply, response"
+    ]
+  },
+  {
+    "rank": 123,
+    "word": "глава́",
+    "translation": "head (chief); chapter",
+    "dictionaryTranslations": [
+      "head, chief, cupola, chapter"
+    ]
+  },
+  {
+    "rank": 124,
+    "word": "про́сто",
+    "translation": "simply, just",
+    "dictionaryTranslations": [
+      "it is simple, it is easy, simply; just, just only, only"
+    ]
+  },
+  {
+    "rank": 125,
+    "word": "то́же",
+    "translation": "also, too",
+    "dictionaryTranslations": [
+      "also, as well, too"
+    ]
+  },
+  {
+    "rank": 126,
+    "word": "до́лжный",
+    "translation": "due, obligated (должен: must)",
+    "dictionaryTranslations": [
+      "must"
+    ]
+  },
+  {
+    "rank": 127,
+    "word": "взять",
+    "translation": "to take (perfective)",
+    "dictionaryTranslations": [
+      "take, hire"
+    ]
+  },
+  {
+    "rank": 128,
+    "word": "война́",
+    "translation": "war",
+    "dictionaryTranslations": [
+      "war, warfare"
+    ]
+  },
+  {
+    "rank": 129,
+    "word": "ме́жду",
+    "translation": "between, among",
+    "dictionaryTranslations": [
+      "between"
+    ]
+  },
+  {
+    "rank": 130,
+    "word": "спроси́ть",
+    "translation": "to ask (perfective)",
+    "dictionaryTranslations": [
+      "ask, inquire, demand"
+    ]
+  },
+  {
+    "rank": 131,
+    "word": "больно́й",
+    "translation": "sick, ill; a patient",
+    "dictionaryTranslations": [
+      "patient, sick person, invalid",
+      "sick, diseased, sore, morbid"
+    ]
+  },
+  {
+    "rank": 132,
+    "word": "по́мнить",
+    "translation": "to remember",
+    "dictionaryTranslations": [
+      "remember, keep in mind"
+    ]
+  },
+  {
+    "rank": 133,
+    "word": "отве́тить",
+    "translation": "to answer (perfective)",
+    "dictionaryTranslations": [
+      "answer, reply, respond"
+    ]
+  },
+  {
+    "rank": 134,
+    "word": "дверь",
+    "translation": "door",
+    "dictionaryTranslations": [
+      "door"
+    ]
+  },
+  {
+    "rank": 135,
+    "word": "стол",
+    "translation": "table; desk",
+    "dictionaryTranslations": [
+      "table, desk, board; diet, cooking, cuisine; department, section"
+    ]
+  },
+  {
+    "rank": 136,
+    "word": "найти́",
+    "translation": "to find (perfective)",
+    "dictionaryTranslations": [
+      "find"
+    ]
+  },
+  {
+    "rank": 137,
+    "word": "но́вый",
+    "translation": "new",
+    "dictionaryTranslations": [
+      "new, novel"
+    ]
+  },
+  {
+    "rank": 138,
+    "word": "мать",
+    "translation": "mother",
+    "dictionaryTranslations": [
+      "mother"
+    ]
+  },
+  {
+    "rank": 139,
+    "word": "поня́ть",
+    "translation": "to understand (perfective)",
+    "dictionaryTranslations": [
+      "understand, comprehend, realize"
+    ]
+  },
+  {
+    "rank": 140,
+    "word": "опя́ть",
+    "translation": "again",
+    "dictionaryTranslations": [
+      "again"
+    ]
+  },
+  {
+    "rank": 141,
+    "word": "сли́шком",
+    "translation": "too (much)",
+    "dictionaryTranslations": [
+      "too (much)"
+    ]
+  },
+  {
+    "rank": 142,
+    "word": "вид",
+    "translation": "view; appearance; kind",
+    "dictionaryTranslations": [
+      "appearance, look, aspect, semblance; sight, view, views"
+    ]
+  },
+  {
+    "rank": 143,
+    "word": "страна́",
+    "translation": "country",
+    "dictionaryTranslations": [
+      "country, land"
+    ]
+  },
+  {
+    "rank": 144,
+    "word": "три",
+    "translation": "three",
+    "dictionaryTranslations": [
+      "three, 3"
+    ]
+  },
+  {
+    "rank": 145,
+    "word": "ждать",
+    "translation": "to wait",
+    "dictionaryTranslations": [
+      "wait, expect, await"
+    ]
+  },
+  {
+    "rank": 146,
+    "word": "нога́",
+    "translation": "leg, foot",
+    "dictionaryTranslations": [
+      "leg"
+    ]
+  },
+  {
+    "rank": 147,
+    "word": "приме́р",
+    "translation": "example",
+    "dictionaryTranslations": [
+      "example, instance"
+    ]
+  },
+  {
+    "rank": 148,
+    "word": "вме́сте",
+    "translation": "together",
+    "dictionaryTranslations": [
+      "together"
+    ]
+  },
+  {
+    "rank": 149,
+    "word": "дать",
+    "translation": "to give (perfective)",
+    "dictionaryTranslations": [
+      "give"
+    ]
+  },
+  {
+    "rank": 150,
+    "word": "потому́",
+    "translation": "because (потому что)",
+    "dictionaryTranslations": [
+      "because"
+    ]
+  },
+  {
+    "rank": 151,
+    "word": "нача́ть",
+    "translation": "to begin (perfective)",
+    "dictionaryTranslations": [
+      "begin, start, commence"
+    ]
+  },
+  {
+    "rank": 152,
+    "word": "де́ньги",
+    "translation": "money (plurale tantum)",
+    "dictionaryTranslations": [
+      "money, funds, cash"
+    ]
+  },
+  {
+    "rank": 153,
+    "word": "игра́ть",
+    "translation": "to play",
+    "dictionaryTranslations": [
+      "play, act, perform, sparkle, toy, trifle"
+    ]
+  },
+  {
+    "rank": 154,
+    "word": "ходи́ть",
+    "translation": "to go, to walk (habitually)",
+    "dictionaryTranslations": [
+      "go, walk, move, pass"
+    ]
+  },
+  {
+    "rank": 155,
+    "word": "мир",
+    "translation": "world; peace",
+    "dictionaryTranslations": [
+      "world; peace"
+    ]
+  },
+  {
+    "rank": 156,
+    "word": "слу́чай",
+    "translation": "case; occasion; chance",
+    "dictionaryTranslations": [
+      "case, occasion, chance, opportunity, event, incident, occurrence"
+    ]
+  },
+  {
+    "rank": 157,
+    "word": "ночь",
+    "translation": "night",
+    "dictionaryTranslations": [
+      "night"
+    ]
+  },
+  {
+    "rank": 158,
+    "word": "сра́зу",
+    "translation": "at once, immediately",
+    "dictionaryTranslations": [
+      "immediately"
+    ]
+  },
+  {
+    "rank": 159,
+    "word": "лицо́",
+    "translation": "face; person",
+    "dictionaryTranslations": [
+      "face, the right side, person"
+    ]
+  },
+  {
+    "rank": 160,
+    "word": "проси́ть",
+    "translation": "to ask, to request",
+    "dictionaryTranslations": [
+      "request, ask for"
+    ]
+  },
+  {
+    "rank": 161,
+    "word": "ум",
+    "translation": "mind, intellect",
+    "dictionaryTranslations": [
+      "mind, brains, wit, intellect"
+    ]
+  },
+  {
+    "rank": 162,
+    "word": "исто́рия",
+    "translation": "story; history",
+    "dictionaryTranslations": [
+      "history, story, event"
+    ]
+  },
+  {
+    "rank": 163,
+    "word": "кни́га",
+    "translation": "book",
+    "dictionaryTranslations": [
+      "book, volume"
+    ]
+  },
+  {
+    "rank": 164,
+    "word": "ру́сский",
+    "translation": "Russian",
+    "dictionaryTranslations": [
+      "Russian man",
+      "Russian"
+    ]
+  },
+  {
+    "rank": 165,
+    "word": "смотре́ть",
+    "translation": "to watch, to look",
+    "dictionaryTranslations": [
+      "look, watch"
+    ]
+  },
+  {
+    "rank": 166,
+    "word": "ряд",
+    "translation": "row; series",
+    "dictionaryTranslations": [
+      "row, line, tier; file, rank; series; a number of, several"
+    ]
+  },
+  {
+    "rank": 167,
+    "word": "почему́",
+    "translation": "why",
+    "dictionaryTranslations": [
+      "why"
+    ]
+  },
+  {
+    "rank": 168,
+    "word": "часть",
+    "translation": "part",
+    "dictionaryTranslations": [
+      "part"
+    ]
+  },
+  {
+    "rank": 169,
+    "word": "про́тив",
+    "translation": "against; opposite",
+    "dictionaryTranslations": [
+      "against, opposite, facing, contrary to, to, as against"
+    ]
+  },
+  {
+    "rank": 170,
+    "word": "това́рищ",
+    "translation": "comrade, companion",
+    "dictionaryTranslations": [
+      "comrade, friend, companion, colleague, Comrade, assistant, under-"
+    ]
+  },
+  {
+    "rank": 171,
+    "word": "пра́во",
+    "translation": "right (entitlement); law",
+    "dictionaryTranslations": [
+      "right, licence, law, really, truly, indeed"
+    ]
+  },
+  {
+    "rank": 172,
+    "word": "гру́ппа",
+    "translation": "group",
+    "dictionaryTranslations": [
+      "group, cluster, clump"
+    ]
+  },
+  {
+    "rank": 173,
+    "word": "нача́ло",
+    "translation": "beginning, start",
+    "dictionaryTranslations": [
+      "beginning, commencement, principles, basis, origin, source"
+    ]
+  },
+  {
+    "rank": 174,
+    "word": "вообще́",
+    "translation": "in general; at all",
+    "dictionaryTranslations": [
+      "in general, generally, on the whole, always"
+    ]
+  },
+  {
+    "rank": 175,
+    "word": "свет",
+    "translation": "light; world (high society)",
+    "dictionaryTranslations": [
+      "light, world, society"
+    ]
+  },
+  {
+    "rank": 176,
+    "word": "звать",
+    "translation": "to call, to name",
+    "dictionaryTranslations": [
+      "call, call upon"
+    ]
+  },
+  {
+    "rank": 177,
+    "word": "пробле́ма",
+    "translation": "problem",
+    "dictionaryTranslations": [
+      "problem"
+    ]
+  },
+  {
+    "rank": 178,
+    "word": "сын",
+    "translation": "son",
+    "dictionaryTranslations": [
+      "son"
+    ]
+  },
+  {
+    "rank": 179,
+    "word": "у́лица",
+    "translation": "street",
+    "dictionaryTranslations": [
+      "street"
+    ]
+  },
+  {
+    "rank": 180,
+    "word": "мину́та",
+    "translation": "minute",
+    "dictionaryTranslations": [
+      "minute, moment"
+    ]
+  },
+  {
+    "rank": 181,
+    "word": "ве́чер",
+    "translation": "evening",
+    "dictionaryTranslations": [
+      "evening"
+    ]
+  },
+  {
+    "rank": 182,
+    "word": "войти́",
+    "translation": "to enter, to go in",
+    "dictionaryTranslations": [
+      "enter, go in, come in"
+    ]
+  },
+  {
+    "rank": 183,
+    "word": "большо́й",
+    "translation": "big, large; great",
+    "dictionaryTranslations": [
+      "big, large, great, important, grown-up"
+    ]
+  },
+  {
+    "rank": 184,
+    "word": "люби́ть",
+    "translation": "to love, to like",
+    "dictionaryTranslations": [
+      "love; like"
+    ]
+  },
+  {
+    "rank": 185,
+    "word": "това́р",
+    "translation": "goods, product",
+    "dictionaryTranslations": [
+      "commodity, article, goods, wares"
+    ]
+  },
+  {
+    "rank": 186,
+    "word": "смерть",
+    "translation": "death",
+    "dictionaryTranslations": [
+      "death, decease"
+    ]
+  },
+  {
+    "rank": 187,
+    "word": "пора́",
+    "translation": "time (it's time); season",
+    "dictionaryTranslations": [
+      "time; it is time to",
+      "pore"
+    ]
+  },
+  {
+    "rank": 188,
+    "word": "вести́",
+    "translation": "to lead, to conduct",
+    "dictionaryTranslations": [
+      "lead, conduct, direct; drive a car; to behave (oneself); to keep a diary"
+    ]
+  },
+  {
+    "rank": 189,
+    "word": "стоя́ть",
+    "translation": "to stand",
+    "dictionaryTranslations": [
+      "stand"
+    ]
+  },
+  {
+    "rank": 190,
+    "word": "слы́шать",
+    "translation": "to hear",
+    "dictionaryTranslations": [
+      "hear"
+    ]
+  },
+  {
+    "rank": 191,
+    "word": "но́мер",
+    "translation": "number; hotel room",
+    "dictionaryTranslations": [
+      "number, size, room, issue, item on the programme, turn, trick"
+    ]
+  },
+  {
+    "rank": 192,
+    "word": "о́бщий",
+    "translation": "general, common",
+    "dictionaryTranslations": [
+      "general, common, mutual, aggregate, total"
+    ]
+  },
+  {
+    "rank": 193,
+    "word": "по́лный",
+    "translation": "full, complete",
+    "dictionaryTranslations": [
+      "is full of"
+    ]
+  },
+  {
+    "rank": 194,
+    "word": "хотя́",
+    "translation": "although, though",
+    "dictionaryTranslations": [
+      "though, although, even though"
+    ]
+  },
+  {
+    "rank": 195,
+    "word": "реши́ть",
+    "translation": "to decide; to solve",
+    "dictionaryTranslations": [
+      "decide, determine, resolve, be determined, solve"
+    ]
+  },
+  {
+    "rank": 196,
+    "word": "име́ть",
+    "translation": "to have, to possess",
+    "dictionaryTranslations": [
+      "have"
+    ]
+  },
+  {
+    "rank": 197,
+    "word": "число́",
+    "translation": "number; date",
+    "dictionaryTranslations": [
+      "number, quantity, date"
+    ]
+  },
+  {
+    "rank": 198,
+    "word": "сиде́ть",
+    "translation": "to sit",
+    "dictionaryTranslations": [
+      "sit, be perched, be, fit"
+    ]
+  },
+  {
+    "rank": 199,
+    "word": "гляде́ть",
+    "translation": "to look, to gaze",
+    "dictionaryTranslations": [
+      "look, peer, show, face, look out, give, point, look like, see"
+    ]
+  },
+  {
+    "rank": 200,
+    "word": "большинство́",
+    "translation": "majority",
+    "dictionaryTranslations": [
+      "most of the"
+    ]
+  },
+  {
+    "rank": 201,
+    "word": "пойти́",
+    "translation": "to go (set off, perfective)",
+    "dictionaryTranslations": [
+      "go; walk"
+    ]
+  },
+  {
+    "rank": 202,
+    "word": "уж",
+    "translation": "indeed, surely (particle)",
+    "dictionaryTranslations": [
+      "grass snake",
+      "really"
+    ]
+  },
+  {
+    "rank": 203,
+    "word": "нельзя́",
+    "translation": "one cannot, must not",
+    "dictionaryTranslations": [
+      "can't"
+    ]
+  },
+  {
+    "rank": 204,
+    "word": "о́бласть",
+    "translation": "region; field, area",
+    "dictionaryTranslations": [
+      "oblast, province, region; sphere, field (area of knowledge)"
+    ]
+  },
+  {
+    "rank": 205,
+    "word": "дере́вня",
+    "translation": "village; countryside",
+    "dictionaryTranslations": [
+      "village, country, countryside"
+    ]
+  },
+  {
+    "rank": 206,
+    "word": "сего́дня",
+    "translation": "today",
+    "dictionaryTranslations": [
+      "today"
+    ]
+  },
+  {
+    "rank": 207,
+    "word": "понима́ть",
+    "translation": "to understand (imperfective)",
+    "dictionaryTranslations": [
+      "understand, comprehend, realize"
+    ]
+  },
+  {
+    "rank": 208,
+    "word": "назва́ние",
+    "translation": "name, title",
+    "dictionaryTranslations": [
+      "name, appellation, title"
+    ]
+  },
+  {
+    "rank": 209,
+    "word": "госуда́рство",
+    "translation": "state, government",
+    "dictionaryTranslations": [
+      "State, nation; commonwealth"
+    ]
+  },
+  {
+    "rank": 210,
+    "word": "бог",
+    "translation": "god",
+    "dictionaryTranslations": [
+      "God, god"
+    ]
+  },
+  {
+    "rank": 211,
+    "word": "молодо́й",
+    "translation": "young",
+    "dictionaryTranslations": [
+      "young, youthful, new, bridegroom"
+    ]
+  },
+  {
+    "rank": 212,
+    "word": "доро́га",
+    "translation": "road, way; journey",
+    "dictionaryTranslations": [
+      "road, way, journey"
+    ]
+  },
+  {
+    "rank": 213,
+    "word": "писа́ть",
+    "translation": "to write",
+    "dictionaryTranslations": [
+      "write; paint",
+      "pee, piss"
+    ]
+  },
+  {
+    "rank": 214,
+    "word": "ва́жный",
+    "translation": "important",
+    "dictionaryTranslations": [
+      "important, significant, grand, pompous"
+    ]
+  },
+  {
+    "rank": 215,
+    "word": "се́рдце",
+    "translation": "heart",
+    "dictionaryTranslations": [
+      "heart"
+    ]
+  },
+  {
+    "rank": 216,
+    "word": "ско́лько",
+    "translation": "how much, how many",
+    "dictionaryTranslations": [
+      "how much, how many"
+    ]
+  },
+  {
+    "rank": 217,
+    "word": "план",
+    "translation": "plan",
+    "dictionaryTranslations": [
+      "plan, scheme, map, target"
+    ]
+  },
+  {
+    "rank": 218,
+    "word": "учи́тель",
+    "translation": "teacher",
+    "dictionaryTranslations": [
+      "teacher, tutor"
+    ]
+  },
+  {
+    "rank": 219,
+    "word": "ма́ленький",
+    "translation": "small, little",
+    "dictionaryTranslations": [
+      "small, little, diminutive, slight, young, baby, child"
+    ]
+  },
+  {
+    "rank": 220,
+    "word": "уйти́",
+    "translation": "to leave, to go away (perfective)",
+    "dictionaryTranslations": [
+      "leave, depart"
+    ]
+  },
+  {
+    "rank": 221,
+    "word": "сде́лать",
+    "translation": "to do, to make (perfective)",
+    "dictionaryTranslations": [
+      "make; do"
+    ]
+  },
+  {
+    "rank": 222,
+    "word": "мо́ре",
+    "translation": "sea",
+    "dictionaryTranslations": [
+      "sea, ocean"
+    ]
+  },
+  {
+    "rank": 223,
+    "word": "взгляд",
+    "translation": "look, glance; view",
+    "dictionaryTranslations": [
+      "look, gaze, stare, glance, glare, view, opinion"
+    ]
+  },
+  {
+    "rank": 224,
+    "word": "моме́нт",
+    "translation": "moment",
+    "dictionaryTranslations": [
+      "moment, instant, feature"
+    ]
+  },
+  {
+    "rank": 225,
+    "word": "ну́жный",
+    "translation": "necessary, needed",
+    "dictionaryTranslations": [
+      "necessary, needed"
+    ]
+  },
+  {
+    "rank": 226,
+    "word": "де́ятельность",
+    "translation": "activity",
+    "dictionaryTranslations": [
+      "activity, work, occupation, operation"
+    ]
+  },
+  {
+    "rank": 227,
+    "word": "встре́ча",
+    "translation": "meeting; encounter",
+    "dictionaryTranslations": [
+      "meeting, reception, match, meet"
+    ]
+  },
+  {
+    "rank": 228,
+    "word": "зако́н",
+    "translation": "law",
+    "dictionaryTranslations": [
+      "law, act, statute"
+    ]
+  },
+  {
+    "rank": 229,
+    "word": "наве́рное",
+    "translation": "probably, most likely",
+    "dictionaryTranslations": [
+      "Probably; Maybe"
+    ]
+  },
+  {
+    "rank": 230,
+    "word": "усло́вие",
+    "translation": "condition, term",
+    "dictionaryTranslations": [
+      "condition, term, clause, conditions, contract, agreement"
+    ]
+  },
+  {
+    "rank": 231,
+    "word": "чита́ть",
+    "translation": "to read",
+    "dictionaryTranslations": [
+      "read"
+    ]
+  },
+  {
+    "rank": 232,
+    "word": "называ́ть",
+    "translation": "to call, to name (imperfective)",
+    "dictionaryTranslations": [
+      "name, call"
+    ]
+  },
+  {
+    "rank": 233,
+    "word": "верну́ться",
+    "translation": "to return, to come back",
+    "dictionaryTranslations": [
+      "return"
+    ]
+  },
+  {
+    "rank": 234,
+    "word": "окно́",
+    "translation": "window",
+    "dictionaryTranslations": [
+      "window, casement-window, window-sill, gap, opening, port, slot, free period, break"
+    ]
+  },
+  {
+    "rank": 235,
+    "word": "слу́шать",
+    "translation": "to listen",
+    "dictionaryTranslations": [
+      "listen, hear, attend, examine chest, auscultate, obey"
+    ]
+  },
+  {
+    "rank": 236,
+    "word": "значе́ние",
+    "translation": "meaning; significance",
+    "dictionaryTranslations": [
+      "meaning"
+    ]
+  },
+  {
+    "rank": 237,
+    "word": "нра́виться",
+    "translation": "to please, to be liked",
+    "dictionaryTranslations": [
+      "like, enjoy"
+    ]
+  },
+  {
+    "rank": 238,
+    "word": "у́ровень",
+    "translation": "level",
+    "dictionaryTranslations": [
+      "level, standard"
+    ]
+  },
+  {
+    "rank": 239,
+    "word": "геро́й",
+    "translation": "hero; character",
+    "dictionaryTranslations": [
+      "hero; character"
+    ]
+  },
+  {
+    "rank": 240,
+    "word": "спаси́бо",
+    "translation": "thank you",
+    "dictionaryTranslations": [
+      "thanks, thank you"
+    ]
+  },
+  {
+    "rank": 241,
+    "word": "фо́рма",
+    "translation": "form, shape; uniform",
+    "dictionaryTranslations": [
+      "form, shape, mound, uniform, regimentals"
+    ]
+  },
+  {
+    "rank": 242,
+    "word": "начина́ть",
+    "translation": "to begin (imperfective)",
+    "dictionaryTranslations": [
+      "begin, start, commence"
+    ]
+  },
+  {
+    "rank": 243,
+    "word": "дава́ть",
+    "translation": "to give (imperfective)",
+    "dictionaryTranslations": [
+      "give"
+    ]
+  },
+  {
+    "rank": 244,
+    "word": "я́сный",
+    "translation": "clear, bright",
+    "dictionaryTranslations": [
+      "clear, lucid, distinct, serene"
+    ]
+  },
+  {
+    "rank": 245,
+    "word": "взро́слый",
+    "translation": "adult, grown-up",
+    "dictionaryTranslations": [
+      "adult, grown-up; mature"
+    ]
+  },
+  {
+    "rank": 246,
+    "word": "приходи́ть",
+    "translation": "to come, to arrive (imperfective)",
+    "dictionaryTranslations": [
+      "arrive"
+    ]
+  },
+  {
+    "rank": 247,
+    "word": "о́бщество",
+    "translation": "society",
+    "dictionaryTranslations": [
+      "society, company; life"
+    ]
+  },
+  {
+    "rank": 248,
+    "word": "зна́чить",
+    "translation": "to mean, to signify",
+    "dictionaryTranslations": [
+      "mean, signify"
+    ]
+  },
+  {
+    "rank": 249,
+    "word": "сове́тский",
+    "translation": "Soviet",
+    "dictionaryTranslations": [
+      "Soviet"
+    ]
+  },
+  {
+    "rank": 250,
+    "word": "сно́ва",
+    "translation": "again, once more",
+    "dictionaryTranslations": [
+      "again"
+    ]
+  },
+  {
+    "rank": 251,
+    "word": "созда́ть",
+    "translation": "to create (perfective)",
+    "dictionaryTranslations": [
+      "to create; to found, to originate; to set up, to establish"
+    ]
+  },
+  {
+    "rank": 252,
+    "word": "путь",
+    "translation": "way, path, route",
+    "dictionaryTranslations": [
+      "way, track, path, race, journey, voyage, passage, duct, means"
+    ]
+  },
+  {
+    "rank": 253,
+    "word": "програ́мма",
+    "translation": "program",
+    "dictionaryTranslations": [
+      "program"
+    ]
+  },
+  {
+    "rank": 254,
+    "word": "кра́сный",
+    "translation": "red",
+    "dictionaryTranslations": [
+      "red, Communist",
+      "red"
+    ]
+  },
+  {
+    "rank": 255,
+    "word": "боя́ться",
+    "translation": "to be afraid",
+    "dictionaryTranslations": [
+      "be afraid, dread, fear"
+    ]
+  },
+  {
+    "rank": 256,
+    "word": "наконе́ц",
+    "translation": "finally, at last",
+    "dictionaryTranslations": [
+      "finally"
+    ]
+  },
+  {
+    "rank": 257,
+    "word": "бли́зкий",
+    "translation": "close, near",
+    "dictionaryTranslations": [
+      "near; close"
+    ]
+  },
+  {
+    "rank": 258,
+    "word": "по́мощь",
+    "translation": "help, aid",
+    "dictionaryTranslations": [
+      "help, assistance, aid, relief"
+    ]
+  },
+  {
+    "rank": 259,
+    "word": "учи́ться",
+    "translation": "to study, to learn",
+    "dictionaryTranslations": [
+      "learn, study, be an apprentice"
+    ]
+  },
+  {
+    "rank": 260,
+    "word": "семья́",
+    "translation": "family",
+    "dictionaryTranslations": [
+      "family"
+    ]
+  },
+  {
+    "rank": 261,
+    "word": "госуда́рственный",
+    "translation": "state (adj.), governmental",
+    "dictionaryTranslations": [
+      "state; national; public"
+    ]
+  },
+  {
+    "rank": 262,
+    "word": "реше́ние",
+    "translation": "decision; solution",
+    "dictionaryTranslations": [
+      "decision; solution"
+    ]
+  },
+  {
+    "rank": 263,
+    "word": "па́мять",
+    "translation": "memory",
+    "dictionaryTranslations": [
+      "memory, recollection, remembrance, store, storage"
+    ]
+  },
+  {
+    "rank": 264,
+    "word": "посмотре́ть",
+    "translation": "to look, to have a look (perfective)",
+    "dictionaryTranslations": [
+      "look, watch"
+    ]
+  },
+  {
+    "rank": 265,
+    "word": "кварти́ра",
+    "translation": "apartment, flat",
+    "dictionaryTranslations": [
+      "flat, apartment, one-room flat, bed-sitter, billets, quarters"
+    ]
+  },
+  {
+    "rank": 266,
+    "word": "называ́ться",
+    "translation": "to be called (named)",
+    "dictionaryTranslations": [
+      "be called, assume the name"
+    ]
+  },
+  {
+    "rank": 267,
+    "word": "ра́зный",
+    "translation": "different, various",
+    "dictionaryTranslations": [
+      "different, diverse, various"
+    ]
+  },
+  {
+    "rank": 268,
+    "word": "улы́бка",
+    "translation": "smile",
+    "dictionaryTranslations": [
+      "smile"
+    ]
+  },
+  {
+    "rank": 269,
+    "word": "ве́рить",
+    "translation": "to believe, to trust",
+    "dictionaryTranslations": [
+      "believe, trust"
+    ]
+  },
+  {
+    "rank": 270,
+    "word": "краси́вый",
+    "translation": "beautiful, handsome",
+    "dictionaryTranslations": [
+      "beautiful, handsome"
+    ]
+  },
+  {
+    "rank": 271,
+    "word": "со́лнце",
+    "translation": "sun",
+    "dictionaryTranslations": [
+      "sun"
+    ]
+  },
+  {
+    "rank": 272,
+    "word": "заче́м",
+    "translation": "why, what for",
+    "dictionaryTranslations": [
+      "what for, why"
+    ]
+  },
+  {
+    "rank": 273,
+    "word": "язы́к",
+    "translation": "language; tongue",
+    "dictionaryTranslations": [
+      "language; tongue"
+    ]
+  },
+  {
+    "rank": 274,
+    "word": "бума́га",
+    "translation": "paper",
+    "dictionaryTranslations": [
+      "paper; document"
+    ]
+  },
+  {
+    "rank": 275,
+    "word": "внима́ние",
+    "translation": "attention",
+    "dictionaryTranslations": [
+      "attention, notice, note, kindness, consideration"
+    ]
+  },
+  {
+    "rank": 276,
+    "word": "находи́ться",
+    "translation": "to be located, to be found",
+    "dictionaryTranslations": [
+      "be situated"
+    ]
+  },
+  {
+    "rank": 277,
+    "word": "отве́тственность",
+    "translation": "responsibility",
+    "dictionaryTranslations": [
+      "responsibility, amenability"
+    ]
+  },
+  {
+    "rank": 278,
+    "word": "газе́та",
+    "translation": "newspaper",
+    "dictionaryTranslations": [
+      "newspaper, paper, daily paper, daily"
+    ]
+  },
+  {
+    "rank": 279,
+    "word": "высо́кий",
+    "translation": "high, tall",
+    "dictionaryTranslations": [
+      "high; tall"
+    ]
+  },
+  {
+    "rank": 280,
+    "word": "получи́ть",
+    "translation": "to get, to receive (perfective)",
+    "dictionaryTranslations": [
+      "receive, get, obtain"
+    ]
+  },
+  {
+    "rank": 281,
+    "word": "мысль",
+    "translation": "thought, idea",
+    "dictionaryTranslations": [
+      "thought, idea"
+    ]
+  },
+  {
+    "rank": 282,
+    "word": "оказа́ться",
+    "translation": "to turn out, to end up",
+    "dictionaryTranslations": [
+      "to turn out to be, to be found to be"
+    ]
+  },
+  {
+    "rank": 283,
+    "word": "эконо́мика",
+    "translation": "economy",
+    "dictionaryTranslations": [
+      "economy, economics"
+    ]
+  },
+  {
+    "rank": 284,
+    "word": "рассказа́ть",
+    "translation": "to tell, to recount (perfective)",
+    "dictionaryTranslations": [
+      "say, tell"
+    ]
+  },
+  {
+    "rank": 285,
+    "word": "век",
+    "translation": "century; age",
+    "dictionaryTranslations": [
+      "century, age, lifetime, for ages, always"
+    ]
+  },
+  {
+    "rank": 286,
+    "word": "но́чью",
+    "translation": "at night"
+  },
+  {
+    "rank": 287,
+    "word": "просто́й",
+    "translation": "simple, easy",
+    "dictionaryTranslations": [
+      "stand-by, downtime, idle period",
+      "simple, easy, common, plain, mere"
+    ]
+  },
+  {
+    "rank": 288,
+    "word": "счита́ть",
+    "translation": "to count; to consider",
+    "dictionaryTranslations": [
+      "consider, deem, find, think; count, compute"
+    ]
+  },
+  {
+    "rank": 289,
+    "word": "основно́й",
+    "translation": "main, basic",
+    "dictionaryTranslations": [
+      "basic; fundamental; main"
+    ]
+  },
+  {
+    "rank": 290,
+    "word": "мне́ние",
+    "translation": "opinion",
+    "dictionaryTranslations": [
+      "opinion"
+    ]
+  },
+  {
+    "rank": 291,
+    "word": "изве́стный",
+    "translation": "famous, well-known",
+    "dictionaryTranslations": [
+      "well-known, known, notorious; certain; famous"
+    ]
+  },
+  {
+    "rank": 292,
+    "word": "умере́ть",
+    "translation": "to die (perfective)",
+    "dictionaryTranslations": [
+      "die, pass away"
+    ]
+  },
+  {
+    "rank": 293,
+    "word": "оконча́ние",
+    "translation": "ending, completion",
+    "dictionaryTranslations": [
+      "termination, finishing, graduation, end, ending"
+    ]
+  },
+  {
+    "rank": 294,
+    "word": "провести́",
+    "translation": "to spend (time); to conduct",
+    "dictionaryTranslations": [
+      "spend; conduct, carry out, implement; lead, escort, show; hold; make, draw; run, lay"
+    ]
+  },
+  {
+    "rank": 295,
+    "word": "совреме́нный",
+    "translation": "modern, contemporary",
+    "dictionaryTranslations": [
+      "modern"
+    ]
+  },
+  {
+    "rank": 296,
+    "word": "появи́ться",
+    "translation": "to appear (perfective)",
+    "dictionaryTranslations": [
+      "appear, show up, emerge"
+    ]
+  },
+  {
+    "rank": 297,
+    "word": "уча́стие",
+    "translation": "participation",
+    "dictionaryTranslations": [
+      "participation, collaboration, share, sharing, sympathy, interest, concern"
+    ]
+  },
+  {
+    "rank": 298,
+    "word": "уваже́ние",
+    "translation": "respect",
+    "dictionaryTranslations": [
+      "respect, esteem"
+    ]
+  },
+  {
+    "rank": 299,
+    "word": "испо́льзовать",
+    "translation": "to use, to make use of",
+    "dictionaryTranslations": [
+      "use; utilize"
+    ]
+  },
+  {
+    "rank": 300,
+    "word": "нра́вственный",
+    "translation": "moral, ethical",
+    "dictionaryTranslations": [
+      "moral"
+    ]
+  },
+  {
+    "rank": 301,
+    "word": "звезда́",
+    "translation": "star",
+    "dictionaryTranslations": [
+      "star; famous person; name of service module on the International Space Station"
+    ]
+  },
+  {
+    "rank": 302,
+    "word": "плати́ть",
+    "translation": "to pay",
+    "dictionaryTranslations": [
+      "pay"
+    ]
+  },
+  {
+    "rank": 303,
+    "word": "магази́н",
+    "translation": "shop, store",
+    "dictionaryTranslations": [
+      "shop, store, magazine"
+    ]
+  },
+  {
+    "rank": 304,
+    "word": "прое́кт",
+    "translation": "project",
+    "dictionaryTranslations": [
+      "project, design, scheme, draft"
+    ]
+  },
+  {
+    "rank": 305,
+    "word": "ста́рый",
+    "translation": "old",
+    "dictionaryTranslations": [
+      "old, ancient, the old, the past"
+    ]
+  },
+  {
+    "rank": 306,
+    "word": "у́мный",
+    "translation": "clever, smart",
+    "dictionaryTranslations": [
+      "smart, intelligent, clever, sensible; inteligente"
+    ]
+  },
+  {
+    "rank": 307,
+    "word": "случи́ться",
+    "translation": "to happen (perfective)",
+    "dictionaryTranslations": [
+      "happen"
+    ]
+  },
+  {
+    "rank": 308,
+    "word": "помо́чь",
+    "translation": "to help (perfective)",
+    "dictionaryTranslations": [
+      "help, assist, aid"
+    ]
+  },
+  {
+    "rank": 309,
+    "word": "вспо́мнить",
+    "translation": "to recall, to remember",
+    "dictionaryTranslations": [
+      "remember, recollect, recall, think of"
+    ]
+  },
+  {
+    "rank": 310,
+    "word": "ме́сяц",
+    "translation": "month; moon",
+    "dictionaryTranslations": [
+      "month, moon"
+    ]
+  },
+  {
+    "rank": 311,
+    "word": "встать",
+    "translation": "to stand up, to get up",
+    "dictionaryTranslations": [
+      "get up, stand up, rise"
+    ]
+  },
+  {
+    "rank": 312,
+    "word": "оши́бка",
+    "translation": "mistake, error",
+    "dictionaryTranslations": [
+      "mistake, error, blunder"
+    ]
+  },
+  {
+    "rank": 313,
+    "word": "зелёный",
+    "translation": "green",
+    "dictionaryTranslations": [
+      "green"
+    ]
+  },
+  {
+    "rank": 314,
+    "word": "молча́ть",
+    "translation": "to be silent",
+    "dictionaryTranslations": [
+      "be silent, keep quiet"
+    ]
+  },
+  {
+    "rank": 315,
+    "word": "откры́ть",
+    "translation": "to open (perfective)",
+    "dictionaryTranslations": [
+      "open, clear, uncover, bare, inaugurate, discover, let out, reveal"
+    ]
+  },
+  {
+    "rank": 316,
+    "word": "нести́",
+    "translation": "to carry (one direction)",
+    "dictionaryTranslations": [
+      "to carry, bear, bring; to lay eggs"
+    ]
+  },
+  {
+    "rank": 317,
+    "word": "компа́ния",
+    "translation": "company; group of friends",
+    "dictionaryTranslations": [
+      "company"
+    ]
+  },
+  {
+    "rank": 318,
+    "word": "зна́чит",
+    "translation": "so, that means (particle)"
+  },
+  {
+    "rank": 319,
+    "word": "бе́лый",
+    "translation": "white",
+    "dictionaryTranslations": [
+      "white"
+    ]
+  },
+  {
+    "rank": 320,
+    "word": "кровь",
+    "translation": "blood",
+    "dictionaryTranslations": [
+      "blood"
+    ]
+  },
+  {
+    "rank": 321,
+    "word": "де́рево",
+    "translation": "tree; wood",
+    "dictionaryTranslations": [
+      "tree, wood"
+    ]
+  },
+  {
+    "rank": 322,
+    "word": "зави́сеть",
+    "translation": "to depend",
+    "dictionaryTranslations": [
+      "depend"
+    ]
+  },
+  {
+    "rank": 323,
+    "word": "террито́рия",
+    "translation": "territory",
+    "dictionaryTranslations": [
+      "territory"
+    ]
+  },
+  {
+    "rank": 324,
+    "word": "поду́мать",
+    "translation": "to think, to have a think (perfective)",
+    "dictionaryTranslations": [
+      "think a little, for a while"
+    ]
+  },
+  {
+    "rank": 325,
+    "word": "сле́дующий",
+    "translation": "next, following",
+    "dictionaryTranslations": [
+      "next, following"
+    ]
+  },
+  {
+    "rank": 326,
+    "word": "смысл",
+    "translation": "sense, meaning; point",
+    "dictionaryTranslations": [
+      "sense, meaning"
+    ]
+  },
+  {
+    "rank": 327,
+    "word": "обы́чно",
+    "translation": "usually",
+    "dictionaryTranslations": [
+      "usually, generally, commonly, as a rule"
+    ]
+  },
+  {
+    "rank": 328,
+    "word": "необходи́мый",
+    "translation": "necessary, essential",
+    "dictionaryTranslations": [
+      "necessary, indispensable"
+    ]
+  },
+  {
+    "rank": 329,
+    "word": "собы́тие",
+    "translation": "event",
+    "dictionaryTranslations": [
+      "event, occurrence, incident"
+    ]
+  },
+  {
+    "rank": 330,
+    "word": "доста́точно",
+    "translation": "enough, sufficiently",
+    "dictionaryTranslations": [
+      "it is enough, sufficiently, enough"
+    ]
+  },
+  {
+    "rank": 331,
+    "word": "информа́ция",
+    "translation": "information",
+    "dictionaryTranslations": [
+      "information"
+    ]
+  },
+  {
+    "rank": 332,
+    "word": "испо́льзование",
+    "translation": "use, usage",
+    "dictionaryTranslations": [
+      "utilization, use, -ing"
+    ]
+  },
+  {
+    "rank": 333,
+    "word": "моро́з",
+    "translation": "frost",
+    "dictionaryTranslations": [
+      "frost, freezing weather"
+    ]
+  },
+  {
+    "rank": 334,
+    "word": "хлеб",
+    "translation": "bread",
+    "dictionaryTranslations": [
+      "bread, loaf, corn, crops, cereals, grain, living, means of subsistence, daily bread"
+    ]
+  },
+  {
+    "rank": 335,
+    "word": "улыба́ться",
+    "translation": "to smile",
+    "dictionaryTranslations": [
+      "smile"
+    ]
+  },
+  {
+    "rank": 336,
+    "word": "цвет",
+    "translation": "color",
+    "dictionaryTranslations": [
+      "color, colour"
+    ]
+  },
+  {
+    "rank": 337,
+    "word": "встреча́ть",
+    "translation": "to meet (imperfective)",
+    "dictionaryTranslations": [
+      "meet"
+    ]
+  },
+  {
+    "rank": 338,
+    "word": "учёный",
+    "translation": "scientist; scholarly",
+    "dictionaryTranslations": [
+      "scientist"
+    ]
+  },
+  {
+    "rank": 339,
+    "word": "де́вушка",
+    "translation": "girl; young woman",
+    "dictionaryTranslations": [
+      "girl, lass, miss"
+    ]
+  },
+  {
+    "rank": 340,
+    "word": "ве́чером",
+    "translation": "in the evening",
+    "dictionaryTranslations": [
+      "in the evening"
+    ]
+  },
+  {
+    "rank": 341,
+    "word": "холо́дный",
+    "translation": "cold",
+    "dictionaryTranslations": [
+      "cold, cool"
+    ]
+  },
+  {
+    "rank": 342,
+    "word": "муж",
+    "translation": "husband",
+    "dictionaryTranslations": [
+      "husband, man"
+    ]
+  },
+  {
+    "rank": 343,
+    "word": "реша́ть",
+    "translation": "to decide; to solve (imperfective)",
+    "dictionaryTranslations": [
+      "decide, determine, resolve, be determined, solve"
+    ]
+  },
+  {
+    "rank": 344,
+    "word": "па́лец",
+    "translation": "finger; toe",
+    "dictionaryTranslations": [
+      "finger, toe, pin, cam"
+    ]
+  },
+  {
+    "rank": 345,
+    "word": "страни́ца",
+    "translation": "page",
+    "dictionaryTranslations": [
+      "page"
+    ]
+  },
+  {
+    "rank": 346,
+    "word": "тёплый",
+    "translation": "warm",
+    "dictionaryTranslations": [
+      "warm, mild, cordial, kindly, affectionate"
+    ]
+  },
+  {
+    "rank": 347,
+    "word": "не́бо",
+    "translation": "sky; heaven",
+    "dictionaryTranslations": [
+      "sky, heaven"
+    ]
+  },
+  {
+    "rank": 348,
+    "word": "снег",
+    "translation": "snow",
+    "dictionaryTranslations": [
+      "snow"
+    ]
+  },
+  {
+    "rank": 349,
+    "word": "зима́",
+    "translation": "winter",
+    "dictionaryTranslations": [
+      "winter"
+    ]
+  },
+  {
+    "rank": 350,
+    "word": "ве́тер",
+    "translation": "wind",
+    "dictionaryTranslations": [
+      "wind, breeze"
+    ]
+  },
+  {
+    "rank": 351,
+    "word": "лес",
+    "translation": "forest",
+    "dictionaryTranslations": [
+      "wood, forest; timber, lumber"
+    ]
+  },
+  {
+    "rank": 352,
+    "word": "гора́",
+    "translation": "mountain",
+    "dictionaryTranslations": [
+      "mountain, hill"
+    ]
+  },
+  {
+    "rank": 353,
+    "word": "река́",
+    "translation": "river",
+    "dictionaryTranslations": [
+      "river, stream"
+    ]
+  },
+  {
+    "rank": 354,
+    "word": "сча́стье",
+    "translation": "happiness; luck",
+    "dictionaryTranslations": [
+      "happiness, luck, good fortune"
+    ]
+  },
+  {
+    "rank": 355,
+    "word": "ра́дость",
+    "translation": "joy, gladness",
+    "dictionaryTranslations": [
+      "gladness, joy"
+    ]
+  },
+  {
+    "rank": 356,
+    "word": "любо́вь",
+    "translation": "love",
+    "dictionaryTranslations": [
+      "love"
+    ]
+  },
+  {
+    "rank": 357,
+    "word": "страх",
+    "translation": "fear",
+    "dictionaryTranslations": [
+      "fear, fright, terrors, risk, responsibility, terribly"
+    ]
+  },
+  {
+    "rank": 358,
+    "word": "петь",
+    "translation": "to sing",
+    "dictionaryTranslations": [
+      "sing, chant, intone"
+    ]
+  },
+  {
+    "rank": 359,
+    "word": "танцева́ть",
+    "translation": "to dance",
+    "dictionaryTranslations": [
+      "dance"
+    ]
+  },
+  {
+    "rank": 360,
+    "word": "бежа́ть",
+    "translation": "to run (one direction)",
+    "dictionaryTranslations": [
+      "run"
+    ]
+  },
+  {
+    "rank": 361,
+    "word": "лежа́ть",
+    "translation": "to lie, to be lying",
+    "dictionaryTranslations": [
+      "lay; be situated"
+    ]
+  },
+  {
+    "rank": 362,
+    "word": "спать",
+    "translation": "to sleep",
+    "dictionaryTranslations": [
+      "sleep"
+    ]
+  },
+  {
+    "rank": 363,
+    "word": "есть",
+    "translation": "to eat; there is",
+    "dictionaryTranslations": [
+      "eat",
+      "there is, there are"
+    ]
+  },
+  {
+    "rank": 364,
+    "word": "пить",
+    "translation": "to drink",
+    "dictionaryTranslations": [
+      "drink"
+    ]
+  },
+  {
+    "rank": 365,
+    "word": "купи́ть",
+    "translation": "to buy (perfective)",
+    "dictionaryTranslations": [
+      "buy, purchase"
+    ]
+  },
+  {
+    "rank": 366,
+    "word": "продава́ть",
+    "translation": "to sell",
+    "dictionaryTranslations": [
+      "sell, sell out"
+    ]
+  },
+  {
+    "rank": 367,
+    "word": "открыва́ть",
+    "translation": "to open (imperfective)",
+    "dictionaryTranslations": [
+      "open, clear, uncover, bare, inaugurate, discover, let out, reveal"
+    ]
+  },
+  {
+    "rank": 368,
+    "word": "закры́ть",
+    "translation": "to close, to shut (perfective)",
+    "dictionaryTranslations": [
+      "shut, close, shut off, turn off, cover, shut down, suppress, close down"
+    ]
+  },
+  {
+    "rank": 369,
+    "word": "носи́ть",
+    "translation": "to carry; to wear",
+    "dictionaryTranslations": [
+      "wear, carry"
+    ]
+  },
+  {
+    "rank": 370,
+    "word": "бро́сить",
+    "translation": "to throw; to quit",
+    "dictionaryTranslations": [
+      "to throw; to send urgently; to give up, to quit, to leave off; to abandon, to forsake"
+    ]
+  },
+  {
+    "rank": 371,
+    "word": "подня́ть",
+    "translation": "to lift, to raise (perfective)",
+    "dictionaryTranslations": [
+      "lift, raise, lift up, heave, pick up"
+    ]
+  },
+  {
+    "rank": 372,
+    "word": "упа́сть",
+    "translation": "to fall (perfective)",
+    "dictionaryTranslations": [
+      "to fall, drop; to sink, decline"
+    ]
+  },
+  {
+    "rank": 373,
+    "word": "держа́ть",
+    "translation": "to hold, to keep",
+    "dictionaryTranslations": [
+      "keep; hold"
+    ]
+  },
+  {
+    "rank": 374,
+    "word": "теря́ть",
+    "translation": "to lose (imperfective)",
+    "dictionaryTranslations": [
+      "to lose, to waste; to shed"
+    ]
+  },
+  {
+    "rank": 375,
+    "word": "иска́ть",
+    "translation": "to look for, to search",
+    "dictionaryTranslations": [
+      "look for, search, seek"
+    ]
+  },
+  {
+    "rank": 376,
+    "word": "ма́ма",
+    "translation": "mom, mommy",
+    "dictionaryTranslations": [
+      "mom, mama, mommy, mummy"
+    ]
+  },
+  {
+    "rank": 377,
+    "word": "па́па",
+    "translation": "dad, daddy",
+    "dictionaryTranslations": [
+      "dad; Pope"
+    ]
+  },
+  {
+    "rank": 378,
+    "word": "брат",
+    "translation": "brother",
+    "dictionaryTranslations": [
+      "brother"
+    ]
+  },
+  {
+    "rank": 379,
+    "word": "сестра́",
+    "translation": "sister",
+    "dictionaryTranslations": [
+      "sister; nurse"
+    ]
+  },
+  {
+    "rank": 380,
+    "word": "дя́дя",
+    "translation": "uncle",
+    "dictionaryTranslations": [
+      "uncle, Mister, man, fellow"
+    ]
+  },
+  {
+    "rank": 381,
+    "word": "де́душка",
+    "translation": "grandfather",
+    "dictionaryTranslations": [
+      "grandfather, grandad, grand-dad, grandpa, old man"
+    ]
+  },
+  {
+    "rank": 382,
+    "word": "ба́бушка",
+    "translation": "grandmother",
+    "dictionaryTranslations": [
+      "grandmother, grandmamma, grandma, granny"
+    ]
+  },
+  {
+    "rank": 383,
+    "word": "дочь",
+    "translation": "daughter",
+    "dictionaryTranslations": [
+      "daughter"
+    ]
+  },
+  {
+    "rank": 384,
+    "word": "ребя́та",
+    "translation": "guys, kids (colloquial pl.)",
+    "dictionaryTranslations": [
+      "lads, boys; children, kids"
+    ]
+  },
+  {
+    "rank": 385,
+    "word": "учени́к",
+    "translation": "pupil, student",
+    "dictionaryTranslations": [
+      "pupil, apprentice, learner, disciple, follower"
+    ]
+  },
+  {
+    "rank": 386,
+    "word": "врач",
+    "translation": "doctor, physician",
+    "dictionaryTranslations": [
+      "physician, doctor"
+    ]
+  },
+  {
+    "rank": 387,
+    "word": "студе́нт",
+    "translation": "student (university)",
+    "dictionaryTranslations": [
+      "student"
+    ]
+  },
+  {
+    "rank": 388,
+    "word": "шко́ла",
+    "translation": "school",
+    "dictionaryTranslations": [
+      "school, schoolhouse"
+    ]
+  },
+  {
+    "rank": 389,
+    "word": "университе́т",
+    "translation": "university",
+    "dictionaryTranslations": [
+      "university"
+    ]
+  },
+  {
+    "rank": 390,
+    "word": "уро́к",
+    "translation": "lesson",
+    "dictionaryTranslations": [
+      "lesson, homework, task"
+    ]
+  },
+  {
+    "rank": 391,
+    "word": "ру́чка",
+    "translation": "pen; handle",
+    "dictionaryTranslations": [
+      "pen, ballpoint; handle, knob, grip"
+    ]
+  },
+  {
+    "rank": 392,
+    "word": "ко́мната",
+    "translation": "room",
+    "dictionaryTranslations": [
+      "room"
+    ]
+  },
+  {
+    "rank": 393,
+    "word": "ку́хня",
+    "translation": "kitchen; cuisine",
+    "dictionaryTranslations": [
+      "kitchen, cook-house, galley, cooking, cuisine, machinations"
+    ]
+  },
+  {
+    "rank": 394,
+    "word": "стул",
+    "translation": "chair",
+    "dictionaryTranslations": [
+      "chair, stool"
+    ]
+  },
+  {
+    "rank": 395,
+    "word": "крова́ть",
+    "translation": "bed",
+    "dictionaryTranslations": [
+      "bed; bedstead"
+    ]
+  },
+  {
+    "rank": 396,
+    "word": "пол",
+    "translation": "floor; gender",
+    "dictionaryTranslations": [
+      "floor, sex"
+    ]
+  },
+  {
+    "rank": 397,
+    "word": "стена́",
+    "translation": "wall",
+    "dictionaryTranslations": [
+      "wall"
+    ]
+  },
+  {
+    "rank": 398,
+    "word": "телефо́н",
+    "translation": "telephone, phone",
+    "dictionaryTranslations": [
+      "telephone, phone"
+    ]
+  },
+  {
+    "rank": 399,
+    "word": "компью́тер",
+    "translation": "computer",
+    "dictionaryTranslations": [
+      "computer"
+    ]
+  },
+  {
+    "rank": 400,
+    "word": "фотогра́фия",
+    "translation": "photograph; photography",
+    "dictionaryTranslations": [
+      "photography, photograph, photo, picture"
+    ]
+  },
+  {
+    "rank": 401,
+    "word": "за́втра",
+    "translation": "tomorrow",
+    "dictionaryTranslations": [
+      "tomorrow"
+    ]
+  },
+  {
+    "rank": 402,
+    "word": "вчера́",
+    "translation": "yesterday",
+    "dictionaryTranslations": [
+      "yesterday"
+    ]
+  },
+  {
+    "rank": 403,
+    "word": "у́тром",
+    "translation": "in the morning",
+    "dictionaryTranslations": [
+      "in the morning"
+    ]
+  },
+  {
+    "rank": 404,
+    "word": "всегда́",
+    "translation": "always",
+    "dictionaryTranslations": [
+      "always"
+    ]
+  },
+  {
+    "rank": 405,
+    "word": "никогда́",
+    "translation": "never",
+    "dictionaryTranslations": [
+      "never, ever"
+    ]
+  },
+  {
+    "rank": 406,
+    "word": "иногда́",
+    "translation": "sometimes",
+    "dictionaryTranslations": [
+      "sometimes, at times"
+    ]
+  },
+  {
+    "rank": 407,
+    "word": "ча́сто",
+    "translation": "often",
+    "dictionaryTranslations": [
+      "often, frequently; closely together, thickly"
+    ]
+  },
+  {
+    "rank": 408,
+    "word": "ре́дко",
+    "translation": "rarely, seldom",
+    "dictionaryTranslations": [
+      "rarely"
+    ]
+  },
+  {
+    "rank": 409,
+    "word": "ра́но",
+    "translation": "early",
+    "dictionaryTranslations": [
+      "it is early, it is too early, early"
+    ]
+  },
+  {
+    "rank": 410,
+    "word": "по́здно",
+    "translation": "late",
+    "dictionaryTranslations": [
+      "it is late, late"
+    ]
+  },
+  {
+    "rank": 411,
+    "word": "бы́стро",
+    "translation": "quickly, fast",
+    "dictionaryTranslations": [
+      "fast, quickly, rapidly, with speed"
+    ]
+  },
+  {
+    "rank": 412,
+    "word": "ме́дленно",
+    "translation": "slowly",
+    "dictionaryTranslations": [
+      "slowly"
+    ]
+  },
+  {
+    "rank": 413,
+    "word": "гро́мко",
+    "translation": "loudly",
+    "dictionaryTranslations": [
+      "loud, aloud"
+    ]
+  },
+  {
+    "rank": 414,
+    "word": "ти́хо",
+    "translation": "quietly; softly",
+    "dictionaryTranslations": [
+      "quietly, it is calm, it is quiet, softly, gently, faintly, silently; calmly, peacefully, slowly"
+    ]
+  },
+  {
+    "rank": 415,
+    "word": "здесь",
+    "translation": "here",
+    "dictionaryTranslations": [
+      "here, with us, in this country, about it, in it, at this point"
+    ]
+  },
+  {
+    "rank": 416,
+    "word": "везде́",
+    "translation": "everywhere",
+    "dictionaryTranslations": [
+      "everywhere"
+    ]
+  },
+  {
+    "rank": 417,
+    "word": "домо́й",
+    "translation": "home (motion homeward)",
+    "dictionaryTranslations": [
+      "homeward, to ones home"
+    ]
+  },
+  {
+    "rank": 418,
+    "word": "вперёд",
+    "translation": "forward, ahead",
+    "dictionaryTranslations": [
+      "forward, ahead, in the future, henceforward, henceforth, in advance; to the front"
+    ]
+  },
+  {
+    "rank": 419,
+    "word": "наза́д",
+    "translation": "back, backwards; ago",
+    "dictionaryTranslations": [
+      "ago; back, backwards"
+    ]
+  },
+  {
+    "rank": 420,
+    "word": "вокру́г",
+    "translation": "around",
+    "dictionaryTranslations": [
+      "around"
+    ]
+  },
+  {
+    "rank": 421,
+    "word": "сле́ва",
+    "translation": "on the left",
+    "dictionaryTranslations": [
+      "to the left"
+    ]
+  },
+  {
+    "rank": 422,
+    "word": "спра́ва",
+    "translation": "on the right",
+    "dictionaryTranslations": [
+      "to the right"
+    ]
+  },
+  {
+    "rank": 423,
+    "word": "наверху́",
+    "translation": "above, upstairs",
+    "dictionaryTranslations": [
+      "above, upstairs"
+    ]
+  },
+  {
+    "rank": 424,
+    "word": "внизу́",
+    "translation": "below, downstairs",
+    "dictionaryTranslations": [
+      "below, underneath, downstairs, at the foot, at the bottom"
+    ]
+  },
+  {
+    "rank": 425,
+    "word": "мо́жет",
+    "translation": "maybe (может быть)"
+  },
+  {
+    "rank": 426,
+    "word": "коне́чно",
+    "translation": "of course, certainly",
+    "dictionaryTranslations": [
+      "certainly; of course"
+    ]
+  },
+  {
+    "rank": 427,
+    "word": "наприме́р",
+    "translation": "for example",
+    "dictionaryTranslations": [
+      "for example, for instance"
+    ]
+  },
+  {
+    "rank": 428,
+    "word": "кста́ти",
+    "translation": "by the way",
+    "dictionaryTranslations": [
+      "by the way, incidentally, besides, in fact"
+    ]
+  },
+  {
+    "rank": 429,
+    "word": "почти́",
+    "translation": "almost, nearly",
+    "dictionaryTranslations": [
+      "almost, nearly"
+    ]
+  },
+  {
+    "rank": 430,
+    "word": "совсе́м",
+    "translation": "completely, quite",
+    "dictionaryTranslations": [
+      "completely; at all"
+    ]
+  },
+  {
+    "rank": 431,
+    "word": "соверше́нно",
+    "translation": "absolutely, entirely",
+    "dictionaryTranslations": [
+      "totally"
+    ]
+  },
+  {
+    "rank": 432,
+    "word": "и́менно",
+    "translation": "exactly, precisely",
+    "dictionaryTranslations": [
+      "exactly, namely, to wit, that is, just"
+    ]
+  },
+  {
+    "rank": 433,
+    "word": "осо́бенно",
+    "translation": "especially",
+    "dictionaryTranslations": [
+      "especially, particularly, unusually, more than usual"
+    ]
+  },
+  {
+    "rank": 434,
+    "word": "вдруг",
+    "translation": "suddenly",
+    "dictionaryTranslations": [
+      "suddenly, all of a sudden"
+    ]
+  },
+  {
+    "rank": 435,
+    "word": "снару́жи",
+    "translation": "outside",
+    "dictionaryTranslations": [
+      "outside"
+    ]
+  },
+  {
+    "rank": 436,
+    "word": "внутри́",
+    "translation": "inside",
+    "dictionaryTranslations": [
+      "inside, within"
+    ]
+  },
+  {
+    "rank": 437,
+    "word": "тепло́",
+    "translation": "warmth; it is warm",
+    "dictionaryTranslations": [
+      "heat, warmth, cordiality, warmly, cordially"
+    ]
+  },
+  {
+    "rank": 438,
+    "word": "хо́лод",
+    "translation": "cold (n.)",
+    "dictionaryTranslations": [
+      "cold, coldness, cold weather"
+    ]
+  },
+  {
+    "rank": 439,
+    "word": "дождь",
+    "translation": "rain",
+    "dictionaryTranslations": [
+      "rain"
+    ]
+  },
+  {
+    "rank": 440,
+    "word": "о́блако",
+    "translation": "cloud",
+    "dictionaryTranslations": [
+      "cloud"
+    ]
+  },
+  {
+    "rank": 441,
+    "word": "весна́",
+    "translation": "spring (season)",
+    "dictionaryTranslations": [
+      "spring, springtime"
+    ]
+  },
+  {
+    "rank": 442,
+    "word": "ле́то",
+    "translation": "summer",
+    "dictionaryTranslations": [
+      "summer"
+    ]
+  },
+  {
+    "rank": 443,
+    "word": "о́сень",
+    "translation": "autumn, fall",
+    "dictionaryTranslations": [
+      "autumn, fall"
+    ]
+  },
+  {
+    "rank": 444,
+    "word": "пого́да",
+    "translation": "weather",
+    "dictionaryTranslations": [
+      "weather"
+    ]
+  },
+  {
+    "rank": 445,
+    "word": "цвето́к",
+    "translation": "flower",
+    "dictionaryTranslations": [
+      "flower, blossom"
+    ]
+  },
+  {
+    "rank": 446,
+    "word": "трава́",
+    "translation": "grass",
+    "dictionaryTranslations": [
+      "grass; weed; herb"
+    ]
+  },
+  {
+    "rank": 447,
+    "word": "живо́тное",
+    "translation": "animal",
+    "dictionaryTranslations": [
+      "animal, beast, brute"
+    ]
+  },
+  {
+    "rank": 448,
+    "word": "соба́ка",
+    "translation": "dog",
+    "dictionaryTranslations": [
+      "dog"
+    ]
+  },
+  {
+    "rank": 449,
+    "word": "ко́шка",
+    "translation": "cat",
+    "dictionaryTranslations": [
+      "cat, grapnel, drag, climbing-irons"
+    ]
+  },
+  {
+    "rank": 450,
+    "word": "пти́ца",
+    "translation": "bird",
+    "dictionaryTranslations": [
+      "bird"
+    ]
+  },
+  {
+    "rank": 451,
+    "word": "ры́ба",
+    "translation": "fish",
+    "dictionaryTranslations": [
+      "fish"
+    ]
+  },
+  {
+    "rank": 452,
+    "word": "ло́шадь",
+    "translation": "horse",
+    "dictionaryTranslations": [
+      "horse"
+    ]
+  },
+  {
+    "rank": 453,
+    "word": "коро́ва",
+    "translation": "cow",
+    "dictionaryTranslations": [
+      "cow"
+    ]
+  },
+  {
+    "rank": 454,
+    "word": "молоко́",
+    "translation": "milk",
+    "dictionaryTranslations": [
+      "milk"
+    ]
+  },
+  {
+    "rank": 455,
+    "word": "мя́со",
+    "translation": "meat",
+    "dictionaryTranslations": [
+      "flesh, meat"
+    ]
+  },
+  {
+    "rank": 456,
+    "word": "яйцо́",
+    "translation": "egg",
+    "dictionaryTranslations": [
+      "egg, ovum"
+    ]
+  },
+  {
+    "rank": 457,
+    "word": "сыр",
+    "translation": "cheese",
+    "dictionaryTranslations": [
+      "cheese"
+    ]
+  },
+  {
+    "rank": 458,
+    "word": "ма́сло",
+    "translation": "butter; oil",
+    "dictionaryTranslations": [
+      "butter, oil; oil painting"
+    ]
+  },
+  {
+    "rank": 459,
+    "word": "суп",
+    "translation": "soup",
+    "dictionaryTranslations": [
+      "soup"
+    ]
+  },
+  {
+    "rank": 460,
+    "word": "чай",
+    "translation": "tea",
+    "dictionaryTranslations": [
+      "tea, tea-party, methinks, maybe"
+    ]
+  },
+  {
+    "rank": 461,
+    "word": "ко́фе",
+    "translation": "coffee",
+    "dictionaryTranslations": [
+      "coffee"
+    ]
+  },
+  {
+    "rank": 462,
+    "word": "са́хар",
+    "translation": "sugar",
+    "dictionaryTranslations": [
+      "sugar"
+    ]
+  },
+  {
+    "rank": 463,
+    "word": "соль",
+    "translation": "salt",
+    "dictionaryTranslations": [
+      "salt, gist, G, sol"
+    ]
+  },
+  {
+    "rank": 464,
+    "word": "фрукт",
+    "translation": "fruit",
+    "dictionaryTranslations": [
+      "fruit"
+    ]
+  },
+  {
+    "rank": 465,
+    "word": "о́вощ",
+    "translation": "vegetable",
+    "dictionaryTranslations": [
+      "vegetable"
+    ]
+  },
+  {
+    "rank": 466,
+    "word": "я́блоко",
+    "translation": "apple",
+    "dictionaryTranslations": [
+      "apple"
+    ]
+  },
+  {
+    "rank": 467,
+    "word": "обе́д",
+    "translation": "lunch; dinner",
+    "dictionaryTranslations": [
+      "lunch, dinner, lunch-time"
+    ]
+  },
+  {
+    "rank": 468,
+    "word": "за́втрак",
+    "translation": "breakfast",
+    "dictionaryTranslations": [
+      "breakfast, lunch, luncheon"
+    ]
+  },
+  {
+    "rank": 469,
+    "word": "у́жин",
+    "translation": "supper, dinner",
+    "dictionaryTranslations": [
+      "supper"
+    ]
+  },
+  {
+    "rank": 470,
+    "word": "оде́жда",
+    "translation": "clothes, clothing",
+    "dictionaryTranslations": [
+      "clothes, garments, surfacing, top dressing"
+    ]
+  },
+  {
+    "rank": 471,
+    "word": "пла́тье",
+    "translation": "dress",
+    "dictionaryTranslations": [
+      "dress, gown; clothes, clothing"
+    ]
+  },
+  {
+    "rank": 472,
+    "word": "руба́шка",
+    "translation": "shirt",
+    "dictionaryTranslations": [
+      "shirt, chemise, jacket, casing, back"
+    ]
+  },
+  {
+    "rank": 473,
+    "word": "о́бувь",
+    "translation": "footwear, shoes",
+    "dictionaryTranslations": [
+      "footwear, foot-gear, boots, shoes"
+    ]
+  },
+  {
+    "rank": 474,
+    "word": "ша́пка",
+    "translation": "hat, cap",
+    "dictionaryTranslations": [
+      "cap, banner headline; winter cotton warmer hat"
+    ]
+  },
+  {
+    "rank": 475,
+    "word": "су́мка",
+    "translation": "bag",
+    "dictionaryTranslations": [
+      "bag, pouch"
+    ]
+  },
+  {
+    "rank": 476,
+    "word": "кошелёк",
+    "translation": "wallet, purse",
+    "dictionaryTranslations": [
+      "wallet; purse"
+    ]
+  },
+  {
+    "rank": 477,
+    "word": "цена́",
+    "translation": "price",
+    "dictionaryTranslations": [
+      "price, worth, value, cost"
+    ]
+  },
+  {
+    "rank": 478,
+    "word": "рубль",
+    "translation": "ruble",
+    "dictionaryTranslations": [
+      "rouble (Russian currency), ruble"
+    ]
+  },
+  {
+    "rank": 479,
+    "word": "копе́йка",
+    "translation": "kopeck",
+    "dictionaryTranslations": [
+      "copeck; penny"
+    ]
+  },
+  {
+    "rank": 480,
+    "word": "банк",
+    "translation": "bank",
+    "dictionaryTranslations": [
+      "bank, faro"
+    ]
+  },
+  {
+    "rank": 481,
+    "word": "биле́т",
+    "translation": "ticket",
+    "dictionaryTranslations": [
+      "ticket, card"
+    ]
+  },
+  {
+    "rank": 482,
+    "word": "по́езд",
+    "translation": "train",
+    "dictionaryTranslations": [
+      "train"
+    ]
+  },
+  {
+    "rank": 483,
+    "word": "авто́бус",
+    "translation": "bus",
+    "dictionaryTranslations": [
+      "bus, coach"
+    ]
+  },
+  {
+    "rank": 484,
+    "word": "метро́",
+    "translation": "metro, subway",
+    "dictionaryTranslations": [
+      "metro; subway; underground"
+    ]
+  },
+  {
+    "rank": 485,
+    "word": "аэропо́рт",
+    "translation": "airport",
+    "dictionaryTranslations": [
+      "airport"
+    ]
+  },
+  {
+    "rank": 486,
+    "word": "вокза́л",
+    "translation": "railway station",
+    "dictionaryTranslations": [
+      "station building; terminal"
+    ]
+  },
+  {
+    "rank": 487,
+    "word": "остано́вка",
+    "translation": "stop (bus stop)",
+    "dictionaryTranslations": [
+      "stop, stoppage, station"
+    ]
+  },
+  {
+    "rank": 488,
+    "word": "путеше́ствие",
+    "translation": "trip, journey",
+    "dictionaryTranslations": [
+      "journey, voyage, trip, travels"
+    ]
+  },
+  {
+    "rank": 489,
+    "word": "гости́ница",
+    "translation": "hotel",
+    "dictionaryTranslations": [
+      "hotel, inn"
+    ]
+  },
+  {
+    "rank": 490,
+    "word": "больни́ца",
+    "translation": "hospital",
+    "dictionaryTranslations": [
+      "hospital"
+    ]
+  },
+  {
+    "rank": 491,
+    "word": "апте́ка",
+    "translation": "pharmacy",
+    "dictionaryTranslations": [
+      "pharmacy, drug-store"
+    ]
+  },
+  {
+    "rank": 492,
+    "word": "здоро́вье",
+    "translation": "health",
+    "dictionaryTranslations": [
+      "health"
+    ]
+  },
+  {
+    "rank": 493,
+    "word": "боле́знь",
+    "translation": "illness, disease",
+    "dictionaryTranslations": [
+      "illness"
+    ]
+  },
+  {
+    "rank": 494,
+    "word": "боль",
+    "translation": "pain",
+    "dictionaryTranslations": [
+      "pain, pang, stab"
+    ]
+  },
+  {
+    "rank": 495,
+    "word": "те́ло",
+    "translation": "body",
+    "dictionaryTranslations": [
+      "body"
+    ]
+  },
+  {
+    "rank": 496,
+    "word": "зуб",
+    "translation": "tooth",
+    "dictionaryTranslations": [
+      "tooth"
+    ]
+  },
+  {
+    "rank": 497,
+    "word": "во́лос",
+    "translation": "hair",
+    "dictionaryTranslations": [
+      "hair"
+    ]
+  },
+  {
+    "rank": 498,
+    "word": "нос",
+    "translation": "nose",
+    "dictionaryTranslations": [
+      "nose, beak, bow, head, prow"
+    ]
+  },
+  {
+    "rank": 499,
+    "word": "у́хо",
+    "translation": "ear",
+    "dictionaryTranslations": [
+      "ear"
+    ]
+  },
+  {
+    "rank": 500,
+    "word": "рот",
+    "translation": "mouth",
+    "dictionaryTranslations": [
+      "mouth"
+    ]
+  },
+  {
+    "rank": 501,
+    "word": "спина́",
+    "translation": "back (body)",
+    "dictionaryTranslations": [
+      "back"
+    ]
+  },
+  {
+    "rank": 502,
+    "word": "рабо́тник",
+    "translation": "worker, employee",
+    "dictionaryTranslations": [
+      "worker, farm-hand"
+    ]
+  },
+  {
+    "rank": 503,
+    "word": "нача́льник",
+    "translation": "boss, chief",
+    "dictionaryTranslations": [
+      "boss, chief, head, superior"
+    ]
+  },
+  {
+    "rank": 504,
+    "word": "дире́ктор",
+    "translation": "director, manager",
+    "dictionaryTranslations": [
+      "director, manager, head, principal, head master, head mistress"
+    ]
+  },
+  {
+    "rank": 505,
+    "word": "инжене́р",
+    "translation": "engineer",
+    "dictionaryTranslations": [
+      "engineer"
+    ]
+  },
+  {
+    "rank": 506,
+    "word": "продаве́ц",
+    "translation": "salesperson",
+    "dictionaryTranslations": [
+      "seller, vendor, salesman, shop assistant"
+    ]
+  },
+  {
+    "rank": 507,
+    "word": "писа́тель",
+    "translation": "writer",
+    "dictionaryTranslations": [
+      "writer, author"
+    ]
+  },
+  {
+    "rank": 508,
+    "word": "худо́жник",
+    "translation": "artist, painter",
+    "dictionaryTranslations": [
+      "artist, painter"
+    ]
+  },
+  {
+    "rank": 509,
+    "word": "музыка́нт",
+    "translation": "musician",
+    "dictionaryTranslations": [
+      "musician"
+    ]
+  },
+  {
+    "rank": 510,
+    "word": "актёр",
+    "translation": "actor",
+    "dictionaryTranslations": [
+      "actor, player"
+    ]
+  },
+  {
+    "rank": 511,
+    "word": "му́зыка",
+    "translation": "music",
+    "dictionaryTranslations": [
+      "music"
+    ]
+  },
+  {
+    "rank": 512,
+    "word": "пе́сня",
+    "translation": "song",
+    "dictionaryTranslations": [
+      "song"
+    ]
+  },
+  {
+    "rank": 513,
+    "word": "фильм",
+    "translation": "film, movie",
+    "dictionaryTranslations": [
+      "movie, film"
+    ]
+  },
+  {
+    "rank": 514,
+    "word": "теа́тр",
+    "translation": "theater",
+    "dictionaryTranslations": [
+      "theatre, play-house, dramatic works, plays"
+    ]
+  },
+  {
+    "rank": 515,
+    "word": "иску́сство",
+    "translation": "art",
+    "dictionaryTranslations": [
+      "art, skill, proficiency, craftsmanship"
+    ]
+  },
+  {
+    "rank": 516,
+    "word": "карти́на",
+    "translation": "painting, picture",
+    "dictionaryTranslations": [
+      "picture, painting, canvas, scene"
+    ]
+  },
+  {
+    "rank": 517,
+    "word": "спорт",
+    "translation": "sport",
+    "dictionaryTranslations": [
+      "sport"
+    ]
+  },
+  {
+    "rank": 518,
+    "word": "игра́",
+    "translation": "game; play",
+    "dictionaryTranslations": [
+      "play, acting, performance, playing, game"
+    ]
+  },
+  {
+    "rank": 519,
+    "word": "мяч",
+    "translation": "ball",
+    "dictionaryTranslations": [
+      "ball"
+    ]
+  },
+  {
+    "rank": 520,
+    "word": "кома́нда",
+    "translation": "team; command",
+    "dictionaryTranslations": [
+      "team, crew, party; command, order, detachment"
+    ]
+  },
+  {
+    "rank": 521,
+    "word": "побе́да",
+    "translation": "victory",
+    "dictionaryTranslations": [
+      "victory, triumph"
+    ]
+  },
+  {
+    "rank": 522,
+    "word": "пра́здник",
+    "translation": "holiday, celebration",
+    "dictionaryTranslations": [
+      "holiday, feast, a festive occasion"
+    ]
+  },
+  {
+    "rank": 523,
+    "word": "пода́рок",
+    "translation": "gift, present",
+    "dictionaryTranslations": [
+      "present, gift"
+    ]
+  },
+  {
+    "rank": 524,
+    "word": "гость",
+    "translation": "guest",
+    "dictionaryTranslations": [
+      "visitor, guest"
+    ]
+  },
+  {
+    "rank": 525,
+    "word": "сосе́д",
+    "translation": "neighbor",
+    "dictionaryTranslations": [
+      "neighbour"
+    ]
+  },
+  {
+    "rank": 526,
+    "word": "челове́чество",
+    "translation": "humanity, mankind",
+    "dictionaryTranslations": [
+      "humanity, mankind"
+    ]
+  },
+  {
+    "rank": 527,
+    "word": "наро́д",
+    "translation": "people, nation",
+    "dictionaryTranslations": [
+      "people, nation"
+    ]
+  },
+  {
+    "rank": 528,
+    "word": "власть",
+    "translation": "power, authority",
+    "dictionaryTranslations": [
+      "power, authority, rule"
+    ]
+  },
+  {
+    "rank": 529,
+    "word": "президе́нт",
+    "translation": "president",
+    "dictionaryTranslations": [
+      "president"
+    ]
+  },
+  {
+    "rank": 530,
+    "word": "поли́тика",
+    "translation": "politics; policy",
+    "dictionaryTranslations": [
+      "politics, policy"
+    ]
+  },
+  {
+    "rank": 531,
+    "word": "культу́ра",
+    "translation": "culture",
+    "dictionaryTranslations": [
+      "culture"
+    ]
+  },
+  {
+    "rank": 532,
+    "word": "рели́гия",
+    "translation": "religion",
+    "dictionaryTranslations": [
+      "religion"
+    ]
+  },
+  {
+    "rank": 533,
+    "word": "це́рковь",
+    "translation": "church",
+    "dictionaryTranslations": [
+      "church"
+    ]
+  },
+  {
+    "rank": 534,
+    "word": "суд",
+    "translation": "court; trial",
+    "dictionaryTranslations": [
+      "law-court, court, justice, judgment, trial, the judges, the bench; hearing, legal hearing"
+    ]
+  },
+  {
+    "rank": 535,
+    "word": "поли́ция",
+    "translation": "police",
+    "dictionaryTranslations": [
+      "police"
+    ]
+  },
+  {
+    "rank": 536,
+    "word": "а́рмия",
+    "translation": "army",
+    "dictionaryTranslations": [
+      "army, forces, host"
+    ]
+  },
+  {
+    "rank": 537,
+    "word": "солда́т",
+    "translation": "soldier",
+    "dictionaryTranslations": [
+      "soldier, regular, private"
+    ]
+  },
+  {
+    "rank": 538,
+    "word": "ору́жие",
+    "translation": "weapon(s)",
+    "dictionaryTranslations": [
+      "weapon, gun, firearm"
+    ]
+  },
+  {
+    "rank": 539,
+    "word": "грани́ца",
+    "translation": "border, boundary",
+    "dictionaryTranslations": [
+      "abroad"
+    ]
+  },
+  {
+    "rank": 540,
+    "word": "нау́ка",
+    "translation": "science",
+    "dictionaryTranslations": [
+      "science, study, knowledge"
+    ]
+  },
+  {
+    "rank": 541,
+    "word": "приро́да",
+    "translation": "nature",
+    "dictionaryTranslations": [
+      "nature, countryside, character"
+    ]
+  },
+  {
+    "rank": 542,
+    "word": "во́здух",
+    "translation": "air",
+    "dictionaryTranslations": [
+      "air, veil"
+    ]
+  },
+  {
+    "rank": 543,
+    "word": "ого́нь",
+    "translation": "fire",
+    "dictionaryTranslations": [
+      "fire, light"
+    ]
+  },
+  {
+    "rank": 544,
+    "word": "ка́мень",
+    "translation": "stone",
+    "dictionaryTranslations": [
+      "stone, rock"
+    ]
+  },
+  {
+    "rank": 545,
+    "word": "песо́к",
+    "translation": "sand",
+    "dictionaryTranslations": [
+      "sand, sands, gravel"
+    ]
+  },
+  {
+    "rank": 546,
+    "word": "зо́лото",
+    "translation": "gold",
+    "dictionaryTranslations": [
+      "gold, or"
+    ]
+  },
+  {
+    "rank": 547,
+    "word": "желе́зо",
+    "translation": "iron (metal)",
+    "dictionaryTranslations": [
+      "iron, ironmongery, hardware"
+    ]
+  },
+  {
+    "rank": 548,
+    "word": "у́голь",
+    "translation": "coal",
+    "dictionaryTranslations": [
+      "coal"
+    ]
+  },
+  {
+    "rank": 549,
+    "word": "нефть",
+    "translation": "oil, petroleum",
+    "dictionaryTranslations": [
+      "oil, petroleum, mineral oil, naphtha; crude"
+    ]
+  },
+  {
+    "rank": 550,
+    "word": "газ",
+    "translation": "gas",
+    "dictionaryTranslations": [
+      "gas, wind, gauze, gossamer"
+    ]
+  },
+  {
+    "rank": 551,
+    "word": "эне́ргия",
+    "translation": "energy",
+    "dictionaryTranslations": [
+      "energy"
+    ]
+  },
+  {
+    "rank": 552,
+    "word": "ско́рость",
+    "translation": "speed",
+    "dictionaryTranslations": [
+      "speed, rate, velocity"
+    ]
+  },
+  {
+    "rank": 553,
+    "word": "вес",
+    "translation": "weight",
+    "dictionaryTranslations": [
+      "weight, influence, authority"
+    ]
+  },
+  {
+    "rank": 554,
+    "word": "разме́р",
+    "translation": "size",
+    "dictionaryTranslations": [
+      "dimensions, size, rate, degree, extent, scale, metre, measure, time"
+    ]
+  },
+  {
+    "rank": 555,
+    "word": "длина́",
+    "translation": "length",
+    "dictionaryTranslations": [
+      "length"
+    ]
+  },
+  {
+    "rank": 556,
+    "word": "высота́",
+    "translation": "height",
+    "dictionaryTranslations": [
+      "height, altitude, pitch, loftiness, elevation, eminence, ridge, hill"
+    ]
+  },
+  {
+    "rank": 557,
+    "word": "ширина́",
+    "translation": "width",
+    "dictionaryTranslations": [
+      "width, breadth"
+    ]
+  },
+  {
+    "rank": 558,
+    "word": "глубина́",
+    "translation": "depth",
+    "dictionaryTranslations": [
+      "depth, intensity, profundity, heart, interior"
+    ]
+  },
+  {
+    "rank": 559,
+    "word": "температу́ра",
+    "translation": "temperature",
+    "dictionaryTranslations": [
+      "temperature, high temperature"
+    ]
+  },
+  {
+    "rank": 560,
+    "word": "коли́чество",
+    "translation": "quantity, amount",
+    "dictionaryTranslations": [
+      "quantity, amount, number"
+    ]
+  },
+  {
+    "rank": 561,
+    "word": "ка́чество",
+    "translation": "quality",
+    "dictionaryTranslations": [
+      "quality, exchange"
+    ]
+  },
+  {
+    "rank": 562,
+    "word": "цель",
+    "translation": "goal, aim; target",
+    "dictionaryTranslations": [
+      "aim, goal, object, end, purpose, objective, target, mark"
+    ]
+  },
+  {
+    "rank": 563,
+    "word": "причи́на",
+    "translation": "cause, reason",
+    "dictionaryTranslations": [
+      "reason"
+    ]
+  },
+  {
+    "rank": 564,
+    "word": "результа́т",
+    "translation": "result",
+    "dictionaryTranslations": [
+      "result, outcome"
+    ]
+  },
+  {
+    "rank": 565,
+    "word": "спо́соб",
+    "translation": "way, method",
+    "dictionaryTranslations": [
+      "method"
+    ]
+  },
+  {
+    "rank": 566,
+    "word": "о́пыт",
+    "translation": "experience; experiment",
+    "dictionaryTranslations": [
+      "experience; experiment, test, trial"
+    ]
+  },
+  {
+    "rank": 567,
+    "word": "зна́ние",
+    "translation": "knowledge",
+    "dictionaryTranslations": [
+      "knowledge, erudition, accomplishments"
+    ]
+  },
+  {
+    "rank": 568,
+    "word": "иде́я",
+    "translation": "idea",
+    "dictionaryTranslations": [
+      "idea, notion, concept"
+    ]
+  },
+  {
+    "rank": 569,
+    "word": "пра́вда",
+    "translation": "truth",
+    "dictionaryTranslations": [
+      "truth"
+    ]
+  },
+  {
+    "rank": 570,
+    "word": "ложь",
+    "translation": "lie, falsehood",
+    "dictionaryTranslations": [
+      "lie, falsehood"
+    ]
+  },
+  {
+    "rank": 571,
+    "word": "секре́т",
+    "translation": "secret",
+    "dictionaryTranslations": [
+      "secret, listening post, secretion"
+    ]
+  },
+  {
+    "rank": 572,
+    "word": "слух",
+    "translation": "hearing; rumor",
+    "dictionaryTranslations": [
+      "rumour, hearsay; hearing, sense of hearing"
+    ]
+  },
+  {
+    "rank": 573,
+    "word": "звук",
+    "translation": "sound",
+    "dictionaryTranslations": [
+      "sound"
+    ]
+  },
+  {
+    "rank": 574,
+    "word": "го́лос",
+    "translation": "voice; vote",
+    "dictionaryTranslations": [
+      "voice, part, vote"
+    ]
+  },
+  {
+    "rank": 575,
+    "word": "за́пах",
+    "translation": "smell, odor",
+    "dictionaryTranslations": [
+      "smell; wrap over"
+    ]
+  },
+  {
+    "rank": 576,
+    "word": "вкус",
+    "translation": "taste",
+    "dictionaryTranslations": [
+      "taste, manner, style"
+    ]
+  },
+  {
+    "rank": 577,
+    "word": "чу́вство",
+    "translation": "feeling, sense",
+    "dictionaryTranslations": [
+      "feeling"
+    ]
+  },
+  {
+    "rank": 578,
+    "word": "настрое́ние",
+    "translation": "mood",
+    "dictionaryTranslations": [
+      "mood, humour, sentiments, mindset"
+    ]
+  },
+  {
+    "rank": 579,
+    "word": "мечта́",
+    "translation": "dream (aspiration)",
+    "dictionaryTranslations": [
+      "dream, day-dream, waking dream"
+    ]
+  },
+  {
+    "rank": 580,
+    "word": "сон",
+    "translation": "dream (sleep); sleep",
+    "dictionaryTranslations": [
+      "dream; sleep"
+    ]
+  },
+  {
+    "rank": 581,
+    "word": "наде́жда",
+    "translation": "hope",
+    "dictionaryTranslations": [
+      "hope"
+    ]
+  },
+  {
+    "rank": 582,
+    "word": "жа́лость",
+    "translation": "pity",
+    "dictionaryTranslations": [
+      "compassion, pity"
+    ]
+  },
+  {
+    "rank": 583,
+    "word": "гнев",
+    "translation": "anger, wrath",
+    "dictionaryTranslations": [
+      "anger, ire, wrath"
+    ]
+  },
+  {
+    "rank": 584,
+    "word": "смех",
+    "translation": "laughter",
+    "dictionaryTranslations": [
+      "laughter, laugh"
+    ]
+  },
+  {
+    "rank": 585,
+    "word": "слеза́",
+    "translation": "tear (crying)",
+    "dictionaryTranslations": [
+      "tear"
+    ]
+  },
+  {
+    "rank": 586,
+    "word": "хара́ктер",
+    "translation": "character, temperament",
+    "dictionaryTranslations": [
+      "character, temper, disposition; type; nature"
+    ]
+  },
+  {
+    "rank": 587,
+    "word": "добро́",
+    "translation": "good, kindness",
+    "dictionaryTranslations": [
+      "good, property, junk, all right, OK"
+    ]
+  },
+  {
+    "rank": 588,
+    "word": "зло",
+    "translation": "evil",
+    "dictionaryTranslations": [
+      "evil, harm, maliciously"
+    ]
+  },
+  {
+    "rank": 589,
+    "word": "ошиба́ться",
+    "translation": "to be mistaken",
+    "dictionaryTranslations": [
+      "make mistakes, be mistaken, make a mistake, err, be wrong, be at fault"
+    ]
+  },
+  {
+    "rank": 590,
+    "word": "мечта́ть",
+    "translation": "to dream (aspire)",
+    "dictionaryTranslations": [
+      "dream"
+    ]
+  },
+  {
+    "rank": 591,
+    "word": "наде́яться",
+    "translation": "to hope",
+    "dictionaryTranslations": [
+      "to hope, rely"
+    ]
+  },
+  {
+    "rank": 592,
+    "word": "ненави́деть",
+    "translation": "to hate",
+    "dictionaryTranslations": [
+      "hate, loathe, detest, abhor, execrate"
+    ]
+  },
+  {
+    "rank": 593,
+    "word": "ра́доваться",
+    "translation": "to rejoice, to be glad",
+    "dictionaryTranslations": [
+      "rejoice"
+    ]
+  },
+  {
+    "rank": 594,
+    "word": "пла́кать",
+    "translation": "to cry, to weep",
+    "dictionaryTranslations": [
+      "weep, cry, mourn"
+    ]
+  },
+  {
+    "rank": 595,
+    "word": "смея́ться",
+    "translation": "to laugh",
+    "dictionaryTranslations": [
+      "to laugh; to laugh at; to mock, to deride"
+    ]
+  },
+  {
+    "rank": 596,
+    "word": "чу́вствовать",
+    "translation": "to feel",
+    "dictionaryTranslations": [
+      "feel, have a sensation, sense"
+    ]
+  },
+  {
+    "rank": 597,
+    "word": "боле́ть",
+    "translation": "to be ill; to ache",
+    "dictionaryTranslations": [
+      "be ill; be sick; be painful"
+    ]
+  },
+  {
+    "rank": 598,
+    "word": "отдыха́ть",
+    "translation": "to rest, to relax",
+    "dictionaryTranslations": [
+      "rest, be resting, be on holiday"
+    ]
+  },
+  {
+    "rank": 599,
+    "word": "путеше́ствовать",
+    "translation": "to travel",
+    "dictionaryTranslations": [
+      "travel, go on travels, voyage"
+    ]
+  },
+  {
+    "rank": 600,
+    "word": "гото́вить",
+    "translation": "to cook; to prepare",
+    "dictionaryTranslations": [
+      "cook"
+    ]
+  },
+  {
+    "rank": 601,
+    "word": "плохо́й",
+    "translation": "bad",
+    "dictionaryTranslations": [
+      "bad"
+    ]
+  },
+  {
+    "rank": 602,
+    "word": "хоро́ший",
+    "translation": "good",
+    "dictionaryTranslations": [
+      "good, beautiful, handsome"
+    ]
+  },
+  {
+    "rank": 603,
+    "word": "до́брый",
+    "translation": "kind, good",
+    "dictionaryTranslations": [
+      "good; kind"
+    ]
+  },
+  {
+    "rank": 604,
+    "word": "злой",
+    "translation": "angry; evil, mean",
+    "dictionaryTranslations": [
+      "wicked, malicious, vicious, evil; angry"
+    ]
+  },
+  {
+    "rank": 605,
+    "word": "весёлый",
+    "translation": "cheerful, merry",
+    "dictionaryTranslations": [
+      "merry, cheerful, happy; funny"
+    ]
+  },
+  {
+    "rank": 606,
+    "word": "гру́стный",
+    "translation": "sad",
+    "dictionaryTranslations": [
+      "sad, sorrowful"
+    ]
+  },
+  {
+    "rank": 607,
+    "word": "счастли́вый",
+    "translation": "happy",
+    "dictionaryTranslations": [
+      "happy, fortunate, lucky"
+    ]
+  },
+  {
+    "rank": 608,
+    "word": "глу́пый",
+    "translation": "stupid, silly",
+    "dictionaryTranslations": [
+      "foolish, stupid, silly, inane"
+    ]
+  },
+  {
+    "rank": 609,
+    "word": "си́льный",
+    "translation": "strong",
+    "dictionaryTranslations": [
+      "strong, powerful, fierce, keen, intense, violent, towering, potent, impressive, hard, heavy, good"
+    ]
+  },
+  {
+    "rank": 610,
+    "word": "сла́бый",
+    "translation": "weak",
+    "dictionaryTranslations": [
+      "weak, faint, feeble, loose, slack, poor"
+    ]
+  },
+  {
+    "rank": 611,
+    "word": "здоро́вый",
+    "translation": "healthy",
+    "dictionaryTranslations": [
+      "healthy, strong, robust, sound, wholesome, huge"
+    ]
+  },
+  {
+    "rank": 612,
+    "word": "бога́тый",
+    "translation": "rich, wealthy",
+    "dictionaryTranslations": [
+      "rich, wealthy, rich man, the rich"
+    ]
+  },
+  {
+    "rank": 613,
+    "word": "бе́дный",
+    "translation": "poor",
+    "dictionaryTranslations": [
+      "poor"
+    ]
+  },
+  {
+    "rank": 614,
+    "word": "ста́рший",
+    "translation": "older, senior",
+    "dictionaryTranslations": [
+      "elder, oldest, eldest, senior, chief, man in charge, elders"
+    ]
+  },
+  {
+    "rank": 615,
+    "word": "мла́дший",
+    "translation": "younger, junior",
+    "dictionaryTranslations": [
+      "younger, youngest, junior"
+    ]
+  },
+  {
+    "rank": 616,
+    "word": "дли́нный",
+    "translation": "long",
+    "dictionaryTranslations": [
+      "long, lengthy"
+    ]
+  },
+  {
+    "rank": 617,
+    "word": "коро́ткий",
+    "translation": "short",
+    "dictionaryTranslations": [
+      "short"
+    ]
+  },
+  {
+    "rank": 618,
+    "word": "широ́кий",
+    "translation": "wide, broad",
+    "dictionaryTranslations": [
+      "wide, broad"
+    ]
+  },
+  {
+    "rank": 619,
+    "word": "у́зкий",
+    "translation": "narrow",
+    "dictionaryTranslations": [
+      "narrow, tight"
+    ]
+  },
+  {
+    "rank": 620,
+    "word": "глубо́кий",
+    "translation": "deep",
+    "dictionaryTranslations": [
+      "deep, profound"
+    ]
+  },
+  {
+    "rank": 621,
+    "word": "ни́зкий",
+    "translation": "low",
+    "dictionaryTranslations": [
+      "low, base, mean"
+    ]
+  },
+  {
+    "rank": 622,
+    "word": "тяжёлый",
+    "translation": "heavy; difficult",
+    "dictionaryTranslations": [
+      "heavy; hard, difficult, severe"
+    ]
+  },
+  {
+    "rank": 623,
+    "word": "лёгкий",
+    "translation": "light (weight); easy",
+    "dictionaryTranslations": [
+      "light, easy, slight; lung"
+    ]
+  },
+  {
+    "rank": 624,
+    "word": "тру́дный",
+    "translation": "difficult, hard",
+    "dictionaryTranslations": [
+      "difficult, hard, arduous"
+    ]
+  },
+  {
+    "rank": 625,
+    "word": "бы́стрый",
+    "translation": "fast, quick",
+    "dictionaryTranslations": [
+      "fast, quick, rapid, prompt"
+    ]
+  },
+  {
+    "rank": 626,
+    "word": "ме́дленный",
+    "translation": "slow",
+    "dictionaryTranslations": [
+      "slow"
+    ]
+  },
+  {
+    "rank": 627,
+    "word": "чи́стый",
+    "translation": "clean; pure",
+    "dictionaryTranslations": [
+      "clean, neat, tidy, pure, straight, clear, net, mere, sheer, blank"
+    ]
+  },
+  {
+    "rank": 628,
+    "word": "гря́зный",
+    "translation": "dirty",
+    "dictionaryTranslations": [
+      "dirty, muddy, miry, filthy, sordid"
+    ]
+  },
+  {
+    "rank": 629,
+    "word": "горя́чий",
+    "translation": "hot (to touch)",
+    "dictionaryTranslations": [
+      "hot, heated; hot-tempered, passionate"
+    ]
+  },
+  {
+    "rank": 630,
+    "word": "све́тлый",
+    "translation": "light, bright",
+    "dictionaryTranslations": [
+      "light, bright"
+    ]
+  },
+  {
+    "rank": 631,
+    "word": "тёмный",
+    "translation": "dark",
+    "dictionaryTranslations": [
+      "dark, obscure, shady; ignorant"
+    ]
+  },
+  {
+    "rank": 632,
+    "word": "чёрный",
+    "translation": "black",
+    "dictionaryTranslations": [
+      "black"
+    ]
+  },
+  {
+    "rank": 633,
+    "word": "си́ний",
+    "translation": "blue (dark blue)",
+    "dictionaryTranslations": [
+      "dark blue"
+    ]
+  },
+  {
+    "rank": 634,
+    "word": "голубо́й",
+    "translation": "light blue",
+    "dictionaryTranslations": [
+      "gay",
+      "blue, pale blue, sky-blue, azure; idealised"
+    ]
+  },
+  {
+    "rank": 635,
+    "word": "се́рый",
+    "translation": "gray",
+    "dictionaryTranslations": [
+      "grey, dull, dim"
+    ]
+  },
+  {
+    "rank": 636,
+    "word": "кори́чневый",
+    "translation": "brown",
+    "dictionaryTranslations": [
+      "brown"
+    ]
+  },
+  {
+    "rank": 637,
+    "word": "ро́зовый",
+    "translation": "pink",
+    "dictionaryTranslations": [
+      "pink, rose-coloured, rosy"
+    ]
+  },
+  {
+    "rank": 638,
+    "word": "ора́нжевый",
+    "translation": "orange (color)",
+    "dictionaryTranslations": [
+      "orange"
+    ]
+  },
+  {
+    "rank": 639,
+    "word": "све́жий",
+    "translation": "fresh",
+    "dictionaryTranslations": [
+      "fresh, latest"
+    ]
+  },
+  {
+    "rank": 640,
+    "word": "вку́сный",
+    "translation": "tasty, delicious",
+    "dictionaryTranslations": [
+      "tasty, delicious, palatable, savoury"
+    ]
+  },
+  {
+    "rank": 641,
+    "word": "сла́дкий",
+    "translation": "sweet",
+    "dictionaryTranslations": [
+      "sweet, honeyed, honied"
+    ]
+  },
+  {
+    "rank": 642,
+    "word": "го́рький",
+    "translation": "bitter",
+    "dictionaryTranslations": [
+      "bitter, miserable"
+    ]
+  },
+  {
+    "rank": 643,
+    "word": "о́стрый",
+    "translation": "sharp; spicy",
+    "dictionaryTranslations": [
+      "sharp"
+    ]
+  },
+  {
+    "rank": 644,
+    "word": "ки́слый",
+    "translation": "sour",
+    "dictionaryTranslations": [
+      "sour, acid"
+    ]
+  },
+  {
+    "rank": 645,
+    "word": "интере́сный",
+    "translation": "interesting",
+    "dictionaryTranslations": [
+      "interesting, prepossessing, attractive"
+    ]
+  },
+  {
+    "rank": 646,
+    "word": "ску́чный",
+    "translation": "boring",
+    "dictionaryTranslations": [
+      "boring"
+    ]
+  },
+  {
+    "rank": 647,
+    "word": "стра́нный",
+    "translation": "strange, odd",
+    "dictionaryTranslations": [
+      "strange, queer, odd, funny, rum"
+    ]
+  },
+  {
+    "rank": 648,
+    "word": "обы́чный",
+    "translation": "usual, ordinary",
+    "dictionaryTranslations": [
+      "usual, customary; ordinary"
+    ]
+  },
+  {
+    "rank": 649,
+    "word": "настоя́щий",
+    "translation": "real, genuine; present",
+    "dictionaryTranslations": [
+      "real, genuine, true, complete, utter"
+    ]
+  },
+  {
+    "rank": 650,
+    "word": "гла́вный",
+    "translation": "main, chief",
+    "dictionaryTranslations": [
+      "main, chief, principal, head"
+    ]
+  },
+  {
+    "rank": 651,
+    "word": "опа́сный",
+    "translation": "dangerous",
+    "dictionaryTranslations": [
+      "dangerous, perilous"
+    ]
+  },
+  {
+    "rank": 652,
+    "word": "свобо́дный",
+    "translation": "free; vacant",
+    "dictionaryTranslations": [
+      "free, natural, easy, vacant, loose, loose-fitting, spare, uncombined"
+    ]
+  },
+  {
+    "rank": 653,
+    "word": "за́нятый",
+    "translation": "busy; occupied",
+    "dictionaryTranslations": [
+      "busy"
+    ]
+  },
+  {
+    "rank": 654,
+    "word": "гото́вый",
+    "translation": "ready",
+    "dictionaryTranslations": [
+      "ready, prepared, willing, on the point, finished, ready-made"
+    ]
+  },
+  {
+    "rank": 655,
+    "word": "возмо́жный",
+    "translation": "possible",
+    "dictionaryTranslations": [
+      "possible, feasible"
+    ]
+  },
+  {
+    "rank": 656,
+    "word": "уве́ренный",
+    "translation": "confident, sure",
+    "dictionaryTranslations": [
+      "assured, sure, confident, positive, certain"
+    ]
+  },
+  {
+    "rank": 657,
+    "word": "похо́жий",
+    "translation": "similar, alike",
+    "dictionaryTranslations": [
+      "similar, resembling, alike"
+    ]
+  },
+  {
+    "rank": 658,
+    "word": "одина́ковый",
+    "translation": "identical, the same",
+    "dictionaryTranslations": [
+      "identical, the same"
+    ]
+  },
+  {
+    "rank": 659,
+    "word": "це́лый",
+    "translation": "whole, entire",
+    "dictionaryTranslations": [
+      "whole, entire"
+    ]
+  },
+  {
+    "rank": 660,
+    "word": "пусто́й",
+    "translation": "empty",
+    "dictionaryTranslations": [
+      "empty, hollow, void"
+    ]
+  },
+  {
+    "rank": 661,
+    "word": "знако́мый",
+    "translation": "familiar; an acquaintance",
+    "dictionaryTranslations": [
+      "familiar, acquainted; acquaintance, friend"
+    ]
+  },
+  {
+    "rank": 662,
+    "word": "иностра́нный",
+    "translation": "foreign",
+    "dictionaryTranslations": [
+      "foreign"
+    ]
+  },
+  {
+    "rank": 663,
+    "word": "родно́й",
+    "translation": "native; dear",
+    "dictionaryTranslations": [
+      "native, home, dear, darling, relatives, relations, kinsfolk, kin"
+    ]
+  },
+  {
+    "rank": 664,
+    "word": "люби́мый",
+    "translation": "favorite; beloved",
+    "dictionaryTranslations": [
+      "favorite"
+    ]
+  },
+  {
+    "rank": 665,
+    "word": "еди́нственный",
+    "translation": "only, sole",
+    "dictionaryTranslations": [
+      "only, sole"
+    ]
+  },
+  {
+    "rank": 666,
+    "word": "про́шлый",
+    "translation": "last, previous",
+    "dictionaryTranslations": [
+      "past; last"
+    ]
+  },
+  {
+    "rank": 667,
+    "word": "бу́дущий",
+    "translation": "future (adj.)",
+    "dictionaryTranslations": [
+      "future, to be, to come, next"
+    ]
+  },
+  {
+    "rank": 668,
+    "word": "ра́нний",
+    "translation": "early (adj.)",
+    "dictionaryTranslations": [
+      "early"
+    ]
+  },
+  {
+    "rank": 669,
+    "word": "по́здний",
+    "translation": "late (adj.)",
+    "dictionaryTranslations": [
+      "late, tardy"
+    ]
+  },
+  {
+    "rank": 670,
+    "word": "ча́стый",
+    "translation": "frequent",
+    "dictionaryTranslations": [
+      "frequent; close, thick; quick, rapid"
+    ]
+  },
+  {
+    "rank": 671,
+    "word": "ли́чный",
+    "translation": "personal, private",
+    "dictionaryTranslations": [
+      "personal, private"
+    ]
+  },
+  {
+    "rank": 672,
+    "word": "обще́ственный",
+    "translation": "public, social",
+    "dictionaryTranslations": [
+      "public, social, sociable"
+    ]
+  },
+  {
+    "rank": 673,
+    "word": "культу́рный",
+    "translation": "cultural; cultured",
+    "dictionaryTranslations": [
+      "cultural, cultured, cultivated, educated"
+    ]
+  },
+  {
+    "rank": 674,
+    "word": "нау́чный",
+    "translation": "scientific",
+    "dictionaryTranslations": [
+      "scientific"
+    ]
+  },
+  {
+    "rank": 675,
+    "word": "вое́нный",
+    "translation": "military",
+    "dictionaryTranslations": [
+      "military, soldier, military man, serviceman, the military"
+    ]
+  },
+  {
+    "rank": 676,
+    "word": "полити́ческий",
+    "translation": "political",
+    "dictionaryTranslations": [
+      "political"
+    ]
+  },
+  {
+    "rank": 677,
+    "word": "экономи́ческий",
+    "translation": "economic",
+    "dictionaryTranslations": [
+      "economic"
+    ]
+  },
+  {
+    "rank": 678,
+    "word": "национа́льный",
+    "translation": "national",
+    "dictionaryTranslations": [
+      "national, State"
+    ]
+  },
+  {
+    "rank": 679,
+    "word": "междунаро́дный",
+    "translation": "international",
+    "dictionaryTranslations": [
+      "international"
+    ]
+  },
+  {
+    "rank": 680,
+    "word": "ме́стный",
+    "translation": "local",
+    "dictionaryTranslations": [
+      "local"
+    ]
+  },
+  {
+    "rank": 681,
+    "word": "центра́льный",
+    "translation": "central",
+    "dictionaryTranslations": [
+      "central, metropolitan"
+    ]
+  },
+  {
+    "rank": 682,
+    "word": "обяза́тельно",
+    "translation": "definitely, without fail",
+    "dictionaryTranslations": [
+      "necessarily, without fail"
+    ]
+  },
+  {
+    "rank": 683,
+    "word": "возмо́жно",
+    "translation": "possibly, maybe",
+    "dictionaryTranslations": [
+      "it is possible, it may be, it is not unlikely, possibly, perhaps"
+    ]
+  },
+  {
+    "rank": 684,
+    "word": "действи́тельно",
+    "translation": "really, indeed",
+    "dictionaryTranslations": [
+      "really, actually"
+    ]
+  },
+  {
+    "rank": 685,
+    "word": "абсолю́тно",
+    "translation": "absolutely",
+    "dictionaryTranslations": [
+      "absolutely, perfectly, utterly"
+    ]
+  },
+  {
+    "rank": 686,
+    "word": "пря́мо",
+    "translation": "straight; directly",
+    "dictionaryTranslations": [
+      "straight, frankly, openly, bluntly, real, really, exactly, downright"
+    ]
+  },
+  {
+    "rank": 687,
+    "word": "то́чно",
+    "translation": "exactly; precisely",
+    "dictionaryTranslations": [
+      "exact"
+    ]
+  },
+  {
+    "rank": 688,
+    "word": "вме́сто",
+    "translation": "instead of",
+    "dictionaryTranslations": [
+      "instead of"
+    ]
+  },
+  {
+    "rank": 689,
+    "word": "кро́ме",
+    "translation": "except, besides",
+    "dictionaryTranslations": [
+      "except, besides"
+    ]
+  },
+  {
+    "rank": 690,
+    "word": "о́коло",
+    "translation": "near; about",
+    "dictionaryTranslations": [
+      "by, near, around, about"
+    ]
+  },
+  {
+    "rank": 691,
+    "word": "среди́",
+    "translation": "among, amid",
+    "dictionaryTranslations": [
+      "among, amongst, amidst, in the middle"
+    ]
+  },
+  {
+    "rank": 692,
+    "word": "благодаря́",
+    "translation": "thanks to",
+    "dictionaryTranslations": [
+      "thanks to, owing to, because of"
+    ]
+  },
+  {
+    "rank": 693,
+    "word": "несмотря́",
+    "translation": "despite (несмотря на)",
+    "dictionaryTranslations": [
+      "despite, in spite of"
+    ]
+  },
+  {
+    "rank": 694,
+    "word": "поэ́тому",
+    "translation": "therefore, that is why",
+    "dictionaryTranslations": [
+      "so, therefore, that is why"
+    ]
+  },
+  {
+    "rank": 695,
+    "word": "зато́",
+    "translation": "but then, on the other hand",
+    "dictionaryTranslations": [
+      "but, but then, but on the other hand, for it, in return"
+    ]
+  },
+  {
+    "rank": 696,
+    "word": "одна́ко",
+    "translation": "however",
+    "dictionaryTranslations": [
+      "however, though, but"
+    ]
+  },
+  {
+    "rank": 697,
+    "word": "что́бы",
+    "translation": "in order to; that",
+    "dictionaryTranslations": [
+      "so that; in order to"
+    ]
+  },
+  {
+    "rank": 698,
+    "word": "пока́",
+    "translation": "while; for now; bye",
+    "dictionaryTranslations": [
+      "bye (informal); while"
+    ]
+  },
+  {
+    "rank": 699,
+    "word": "бу́дто",
+    "translation": "as if, as though",
+    "dictionaryTranslations": [
+      "as if, as though"
+    ]
+  },
+  {
+    "rank": 700,
+    "word": "сло́вно",
+    "translation": "like, as if",
+    "dictionaryTranslations": [
+      "as if, like"
+    ]
+  },
+  {
+    "rank": 701,
+    "word": "та́кже",
+    "translation": "also, as well",
+    "dictionaryTranslations": [
+      "also, as well, too, either"
+    ]
+  },
+  {
+    "rank": 702,
+    "word": "причём",
+    "translation": "moreover; and what is more",
+    "dictionaryTranslations": [
+      "Moreover, in addition, and, at that, with; How is that relevant"
+    ]
+  },
+  {
+    "rank": 703,
+    "word": "и́бо",
+    "translation": "for, because (bookish)",
+    "dictionaryTranslations": [
+      "for"
+    ]
+  },
+  {
+    "rank": 704,
+    "word": "ли́бо",
+    "translation": "either, or",
+    "dictionaryTranslations": [
+      "or"
+    ]
+  },
+  {
+    "rank": 705,
+    "word": "нибу́дь",
+    "translation": "-ever (кто-нибудь: anyone)"
+  },
+  {
+    "rank": 706,
+    "word": "ра́зве",
+    "translation": "really? (interrogative particle)",
+    "dictionaryTranslations": [
+      "perhaps, unless; indeed, really"
+    ]
+  },
+  {
+    "rank": 707,
+    "word": "неуже́ли",
+    "translation": "really?, is it possible? (particle)",
+    "dictionaryTranslations": [
+      "really, actually"
+    ]
+  },
+  {
+    "rank": 708,
+    "word": "лишь",
+    "translation": "only, merely",
+    "dictionaryTranslations": [
+      "only, as soon as"
+    ]
+  },
+  {
+    "rank": 709,
+    "word": "мол",
+    "translation": "reportedly, he says (particle)",
+    "dictionaryTranslations": [
+      "(s)he sayss, they say"
+    ]
+  },
+  {
+    "rank": 710,
+    "word": "де́скать",
+    "translation": "supposedly, they say (particle)",
+    "dictionaryTranslations": [
+      "they say"
+    ]
+  },
+  {
+    "rank": 711,
+    "word": "ага́",
+    "translation": "aha, yeah (interjection)",
+    "dictionaryTranslations": [
+      "cane toad",
+      "yep, yeah, aha, uh-huh"
+    ]
+  },
+  {
+    "rank": 712,
+    "word": "ой",
+    "translation": "oh! (interjection)",
+    "dictionaryTranslations": [
+      "Oh"
+    ]
+  },
+  {
+    "rank": 713,
+    "word": "ах",
+    "translation": "ah! (interjection)"
+  },
+  {
+    "rank": 714,
+    "word": "ура́",
+    "translation": "hurrah! (interjection)",
+    "dictionaryTranslations": [
+      "hurrah"
+    ]
+  },
+  {
+    "rank": 715,
+    "word": "алло́",
+    "translation": "hello (on the phone)",
+    "dictionaryTranslations": [
+      "hello on the phone"
+    ]
+  },
+  {
+    "rank": 716,
+    "word": "приве́т",
+    "translation": "hi, hello (informal)",
+    "dictionaryTranslations": [
+      "hello (informal), hi (informal)"
+    ]
+  },
+  {
+    "rank": 717,
+    "word": "здра́вствуйте",
+    "translation": "hello (formal)",
+    "dictionaryTranslations": [
+      "hello"
+    ]
+  },
+  {
+    "rank": 718,
+    "word": "пожа́луйста",
+    "translation": "please; you are welcome",
+    "dictionaryTranslations": [
+      "please; you are welcome; here you go"
+    ]
+  },
+  {
+    "rank": 719,
+    "word": "извини́те",
+    "translation": "excuse me, sorry (formal)",
+    "dictionaryTranslations": [
+      "sorry!"
+    ]
+  },
+  {
+    "rank": 720,
+    "word": "чёрт",
+    "translation": "damn; devil (mild expletive)",
+    "dictionaryTranslations": [
+      "devil, deuce"
+    ]
+  },
+  {
+    "rank": 721,
+    "word": "блин",
+    "translation": "darn (euphemistic); pancake",
+    "dictionaryTranslations": [
+      "pancake"
+    ]
+  },
+  {
+    "rank": 722,
+    "word": "полага́ть",
+    "translation": "to suppose, to believe",
+    "dictionaryTranslations": [
+      "suppose, assume; think, believe"
+    ]
+  },
+  {
+    "rank": 723,
+    "word": "узна́ть",
+    "translation": "to find out; to recognize",
+    "dictionaryTranslations": [
+      "know, recognize, discover; learn, find out; get to know"
+    ]
+  },
+  {
+    "rank": 724,
+    "word": "забы́ть",
+    "translation": "to forget (perfective)",
+    "dictionaryTranslations": [
+      "forget"
+    ]
+  },
+  {
+    "rank": 725,
+    "word": "учи́ть",
+    "translation": "to teach; to learn (memorize)",
+    "dictionaryTranslations": [
+      "study, learn; teach, instruct, drill"
+    ]
+  },
+  {
+    "rank": 726,
+    "word": "изуча́ть",
+    "translation": "to study (a subject)",
+    "dictionaryTranslations": [
+      "study, learn, examine"
+    ]
+  },
+  {
+    "rank": 727,
+    "word": "объясни́ть",
+    "translation": "to explain (perfective)",
+    "dictionaryTranslations": [
+      "explain, account"
+    ]
+  },
+  {
+    "rank": 728,
+    "word": "показа́ть",
+    "translation": "to show (perfective)",
+    "dictionaryTranslations": [
+      "show, display, point"
+    ]
+  },
+  {
+    "rank": 729,
+    "word": "заме́тить",
+    "translation": "to notice (perfective)",
+    "dictionaryTranslations": [
+      "notice, note, observe, sight, catch sight, pay heed, remark"
+    ]
+  },
+  {
+    "rank": 730,
+    "word": "происходи́ть",
+    "translation": "to happen, to occur",
+    "dictionaryTranslations": [
+      "happen, occur, take place, be going on, go on, come, be descended, descend, be the result, spring, arise"
+    ]
+  },
+  {
+    "rank": 731,
+    "word": "станови́ться",
+    "translation": "to become (imperfective)",
+    "dictionaryTranslations": [
+      "become"
+    ]
+  },
+  {
+    "rank": 732,
+    "word": "остава́ться",
+    "translation": "to remain, to stay",
+    "dictionaryTranslations": [
+      "remain, stay, be left"
+    ]
+  },
+  {
+    "rank": 733,
+    "word": "оста́вить",
+    "translation": "to leave (behind); to keep",
+    "dictionaryTranslations": [
+      "leave"
+    ]
+  },
+  {
+    "rank": 734,
+    "word": "получа́ть",
+    "translation": "to receive (imperfective)",
+    "dictionaryTranslations": [
+      "receive, get, obtain"
+    ]
+  },
+  {
+    "rank": 735,
+    "word": "потеря́ть",
+    "translation": "to lose (perfective)",
+    "dictionaryTranslations": [
+      "lose, shed"
+    ]
+  },
+  {
+    "rank": 736,
+    "word": "находи́ть",
+    "translation": "to find (imperfective)",
+    "dictionaryTranslations": [
+      "to find; to come across; to happen to have"
+    ]
+  },
+  {
+    "rank": 737,
+    "word": "выбира́ть",
+    "translation": "to choose (imperfective)",
+    "dictionaryTranslations": [
+      "choose, select, pick out, elect, take out, take everything out, haul, haul in, pull"
+    ]
+  },
+  {
+    "rank": 738,
+    "word": "вы́брать",
+    "translation": "to choose (perfective)",
+    "dictionaryTranslations": [
+      "choose, select, pick out, elect, take out, take everything out, haul, haul in, pull"
+    ]
+  },
+  {
+    "rank": 739,
+    "word": "про́бовать",
+    "translation": "to try, to attempt; to taste",
+    "dictionaryTranslations": [
+      "tried to"
+    ]
+  },
+  {
+    "rank": 740,
+    "word": "пыта́ться",
+    "translation": "to try, to attempt",
+    "dictionaryTranslations": [
+      "try to"
+    ]
+  },
+  {
+    "rank": 741,
+    "word": "уме́ть",
+    "translation": "to know how, to be able",
+    "dictionaryTranslations": [
+      "be able, know, can, be good, be a good hand"
+    ]
+  },
+  {
+    "rank": 742,
+    "word": "продолжа́ть",
+    "translation": "to continue (imperfective)",
+    "dictionaryTranslations": [
+      "continue, go on, proceed, keep on, extend, prolong"
+    ]
+  },
+  {
+    "rank": 743,
+    "word": "ко́нчить",
+    "translation": "to finish (perfective)",
+    "dictionaryTranslations": [
+      "finish, end; ejaculate, cum, have an orgasm"
+    ]
+  },
+  {
+    "rank": 744,
+    "word": "зака́нчивать",
+    "translation": "to finish (imperfective)",
+    "dictionaryTranslations": [
+      "finish, end"
+    ]
+  },
+  {
+    "rank": 745,
+    "word": "отдохну́ть",
+    "translation": "to rest (perfective)",
+    "dictionaryTranslations": [
+      "rest, be resting, be on holiday"
+    ]
+  },
+  {
+    "rank": 746,
+    "word": "засну́ть",
+    "translation": "to fall asleep",
+    "dictionaryTranslations": [
+      "fall asleep"
+    ]
+  },
+  {
+    "rank": 747,
+    "word": "просну́ться",
+    "translation": "to wake up (perfective)",
+    "dictionaryTranslations": [
+      "wake up, awake"
+    ]
+  },
+  {
+    "rank": 748,
+    "word": "мыть",
+    "translation": "to wash",
+    "dictionaryTranslations": [
+      "wash"
+    ]
+  },
+  {
+    "rank": 749,
+    "word": "чи́стить",
+    "translation": "to clean; to brush",
+    "dictionaryTranslations": [
+      "to clean, to brush, to scour, to peel"
+    ]
+  },
+  {
+    "rank": 750,
+    "word": "убира́ть",
+    "translation": "to tidy up; to remove",
+    "dictionaryTranslations": [
+      "take away, remove; tidy, clean up; decorate, adorn; harvest"
+    ]
+  },
+  {
+    "rank": 751,
+    "word": "стро́ить",
+    "translation": "to build",
+    "dictionaryTranslations": [
+      "build, construct"
+    ]
+  },
+  {
+    "rank": 752,
+    "word": "создава́ть",
+    "translation": "to create (imperfective)",
+    "dictionaryTranslations": [
+      "create, found, originate, set up, establish"
+    ]
+  },
+  {
+    "rank": 753,
+    "word": "измени́ть",
+    "translation": "to change (perfective)",
+    "dictionaryTranslations": [
+      "change, alter, vary; betray"
+    ]
+  },
+  {
+    "rank": 754,
+    "word": "меня́ться",
+    "translation": "to change (intransitive)",
+    "dictionaryTranslations": [
+      "change, exchange"
+    ]
+  },
+  {
+    "rank": 755,
+    "word": "расти́",
+    "translation": "to grow",
+    "dictionaryTranslations": [
+      "increase, grow, rise"
+    ]
+  },
+  {
+    "rank": 756,
+    "word": "увели́чить",
+    "translation": "to increase (perfective)",
+    "dictionaryTranslations": [
+      "increase, enlarge, extend, augment, magnify; zoom"
+    ]
+  },
+  {
+    "rank": 757,
+    "word": "уме́ньшить",
+    "translation": "to reduce, to decrease",
+    "dictionaryTranslations": [
+      "diminish, decrease, lessen, reduce, abate, cut down, extenuate"
+    ]
+  },
+  {
+    "rank": 758,
+    "word": "закрыва́ть",
+    "translation": "to close (imperfective)",
+    "dictionaryTranslations": [
+      "close"
+    ]
+  },
+  {
+    "rank": 759,
+    "word": "входи́ть",
+    "translation": "to enter (imperfective)",
+    "dictionaryTranslations": [
+      "enter, go in, come in, go, come, be a member, take part"
+    ]
+  },
+  {
+    "rank": 760,
+    "word": "выходи́ть",
+    "translation": "to go out, to exit",
+    "dictionaryTranslations": [
+      "go out, come out, leave; use up, run out of; get married; be published, be issued",
+      "rear, bring up; nurse, restore to health; go over, go all over, go through"
+    ]
+  },
+  {
+    "rank": 761,
+    "word": "приезжа́ть",
+    "translation": "to arrive (by vehicle)",
+    "dictionaryTranslations": [
+      "arrive, come"
+    ]
+  },
+  {
+    "rank": 762,
+    "word": "уезжа́ть",
+    "translation": "to leave (by vehicle)",
+    "dictionaryTranslations": [
+      "leave, depart"
+    ]
+  },
+  {
+    "rank": 763,
+    "word": "е́хать",
+    "translation": "to go (by vehicle), to ride",
+    "dictionaryTranslations": [
+      "drive"
+    ]
+  },
+  {
+    "rank": 764,
+    "word": "лете́ть",
+    "translation": "to fly (one direction)",
+    "dictionaryTranslations": [
+      "travel; fly"
+    ]
+  },
+  {
+    "rank": 765,
+    "word": "плыть",
+    "translation": "to swim; to sail",
+    "dictionaryTranslations": [
+      "swim; float"
+    ]
+  },
+  {
+    "rank": 766,
+    "word": "па́дать",
+    "translation": "to fall (imperfective)",
+    "dictionaryTranslations": [
+      "fall, drop"
+    ]
+  },
+  {
+    "rank": 767,
+    "word": "броса́ть",
+    "translation": "to throw (imperfective)",
+    "dictionaryTranslations": [
+      "throw, hurl, fling, chuck, throw about, cast, dart, abandon, forsake, relinquish, give up, leave off"
+    ]
+  },
+  {
+    "rank": 768,
+    "word": "лови́ть",
+    "translation": "to catch (imperfective)",
+    "dictionaryTranslations": [
+      "catch, pick up"
+    ]
+  },
+  {
+    "rank": 769,
+    "word": "тяну́ть",
+    "translation": "to pull, to drag",
+    "dictionaryTranslations": [
+      "to pull, draw, haul, drag; to lay a cable; to draw a wire; to drawl, drag out speak slowly; to drag out, delay, protract, procrastinate; to make someone go, force to go; to weigh; to draw up; attracted to"
+    ]
+  },
+  {
+    "rank": 770,
+    "word": "толка́ть",
+    "translation": "to push",
+    "dictionaryTranslations": [
+      "push, shove, jog, push on, incite, instigate"
+    ]
+  },
+  {
+    "rank": 771,
+    "word": "ре́зать",
+    "translation": "to cut",
+    "dictionaryTranslations": [
+      "cut, slice, operate, kill, slaughter, knife, carve, engrave, pluck, chop"
+    ]
+  },
+  {
+    "rank": 772,
+    "word": "лома́ть",
+    "translation": "to break",
+    "dictionaryTranslations": [
+      "break, fracture, quarry"
+    ]
+  },
+  {
+    "rank": 773,
+    "word": "чини́ть",
+    "translation": "to repair, to mend",
+    "dictionaryTranslations": [
+      "repair, mend, point, sharpen, cause, put in the way"
+    ]
+  },
+  {
+    "rank": 774,
+    "word": "кра́сить",
+    "translation": "to paint, to dye",
+    "dictionaryTranslations": [
+      "colour, paint, dye, stain, make up, adorn"
+    ]
+  },
+  {
+    "rank": 775,
+    "word": "рисова́ть",
+    "translation": "to draw",
+    "dictionaryTranslations": [
+      "draw, paint, picture, depict"
+    ]
+  },
+  {
+    "rank": 776,
+    "word": "фотографи́ровать",
+    "translation": "to photograph",
+    "dictionaryTranslations": [
+      "photograph, take a photograph"
+    ]
+  },
+  {
+    "rank": 777,
+    "word": "звони́ть",
+    "translation": "to call, to phone",
+    "dictionaryTranslations": [
+      "(phone)call"
+    ]
+  },
+  {
+    "rank": 778,
+    "word": "отпра́вить",
+    "translation": "to send (perfective)",
+    "dictionaryTranslations": [
+      "send, forward, dispatch, post, mail, perform, exercise"
+    ]
+  },
+  {
+    "rank": 779,
+    "word": "посыла́ть",
+    "translation": "to send (imperfective)",
+    "dictionaryTranslations": [
+      "send, dispatch"
+    ]
+  },
+  {
+    "rank": 780,
+    "word": "дари́ть",
+    "translation": "to give (as a gift)",
+    "dictionaryTranslations": [
+      "give, make a present, grant, present, favour, bestow"
+    ]
+  },
+  {
+    "rank": 781,
+    "word": "брать",
+    "translation": "to take (imperfective)",
+    "dictionaryTranslations": [
+      "take"
+    ]
+  },
+  {
+    "rank": 782,
+    "word": "приноси́ть",
+    "translation": "to bring (on foot)",
+    "dictionaryTranslations": [
+      "bring, fetch, yield, bring in"
+    ]
+  },
+  {
+    "rank": 783,
+    "word": "вози́ть",
+    "translation": "to transport, to carry (by vehicle)",
+    "dictionaryTranslations": [
+      "to transport/carry (by vehicle)"
+    ]
+  },
+  {
+    "rank": 784,
+    "word": "провожа́ть",
+    "translation": "to see off, to accompany",
+    "dictionaryTranslations": [
+      "to escort, to accompany; see off, say goodbye"
+    ]
+  },
+  {
+    "rank": 785,
+    "word": "помога́ть",
+    "translation": "to help (imperfective)",
+    "dictionaryTranslations": [
+      "help, assist, aid"
+    ]
+  },
+  {
+    "rank": 786,
+    "word": "меша́ть",
+    "translation": "to disturb; to stir",
+    "dictionaryTranslations": [
+      "disturb"
+    ]
+  },
+  {
+    "rank": 787,
+    "word": "сове́товать",
+    "translation": "to advise",
+    "dictionaryTranslations": [
+      "advise, counsel"
+    ]
+  },
+  {
+    "rank": 788,
+    "word": "предлага́ть",
+    "translation": "to offer, to suggest",
+    "dictionaryTranslations": [
+      "suggest"
+    ]
+  },
+  {
+    "rank": 789,
+    "word": "обеща́ть",
+    "translation": "to promise",
+    "dictionaryTranslations": [
+      "promise"
+    ]
+  },
+  {
+    "rank": 790,
+    "word": "благодари́ть",
+    "translation": "to thank",
+    "dictionaryTranslations": [
+      "thank"
+    ]
+  },
+  {
+    "rank": 791,
+    "word": "извини́ть",
+    "translation": "to excuse, to forgive",
+    "dictionaryTranslations": [
+      "excuse, pardon"
+    ]
+  },
+  {
+    "rank": 792,
+    "word": "проща́ть",
+    "translation": "to forgive (imperfective)",
+    "dictionaryTranslations": [
+      "to forgive, to excuse, to pardon"
+    ]
+  },
+  {
+    "rank": 793,
+    "word": "руга́ть",
+    "translation": "to scold",
+    "dictionaryTranslations": [
+      "scold, rail, abuse, criticize severely"
+    ]
+  },
+  {
+    "rank": 794,
+    "word": "крича́ть",
+    "translation": "to shout, to cry out",
+    "dictionaryTranslations": [
+      "shout"
+    ]
+  },
+  {
+    "rank": 795,
+    "word": "врать",
+    "translation": "to lie, to tell lies (colloquial)",
+    "dictionaryTranslations": [
+      "lie, tell lies"
+    ]
+  },
+  {
+    "rank": 796,
+    "word": "спра́шивать",
+    "translation": "to ask (imperfective)",
+    "dictionaryTranslations": [
+      "ask, inquire, demand"
+    ]
+  },
+  {
+    "rank": 797,
+    "word": "отвеча́ть",
+    "translation": "to answer (imperfective)",
+    "dictionaryTranslations": [
+      "answer, reply, respond"
+    ]
+  },
+  {
+    "rank": 798,
+    "word": "повторя́ть",
+    "translation": "to repeat",
+    "dictionaryTranslations": [
+      "repeat, reiterate"
+    ]
+  },
+  {
+    "rank": 799,
+    "word": "обсужда́ть",
+    "translation": "to discuss",
+    "dictionaryTranslations": [
+      "discuss, talk over"
+    ]
+  },
+  {
+    "rank": 800,
+    "word": "договори́ться",
+    "translation": "to agree, to arrange",
+    "dictionaryTranslations": [
+      "negotiate; agree, arrange matters, make arrangements"
+    ]
+  },
+  {
+    "rank": 801,
+    "word": "четы́ре",
+    "translation": "four",
+    "dictionaryTranslations": [
+      "four, 4"
+    ]
+  },
+  {
+    "rank": 802,
+    "word": "пять",
+    "translation": "five",
+    "dictionaryTranslations": [
+      "five, 5"
+    ]
+  },
+  {
+    "rank": 803,
+    "word": "шесть",
+    "translation": "six",
+    "dictionaryTranslations": [
+      "six, 6"
+    ]
+  },
+  {
+    "rank": 804,
+    "word": "семь",
+    "translation": "seven",
+    "dictionaryTranslations": [
+      "seven, 7"
+    ]
+  },
+  {
+    "rank": 805,
+    "word": "во́семь",
+    "translation": "eight",
+    "dictionaryTranslations": [
+      "eight, 8"
+    ]
+  },
+  {
+    "rank": 806,
+    "word": "де́вять",
+    "translation": "nine",
+    "dictionaryTranslations": [
+      "nine, 9"
+    ]
+  },
+  {
+    "rank": 807,
+    "word": "де́сять",
+    "translation": "ten",
+    "dictionaryTranslations": [
+      "ten, 10"
+    ]
+  },
+  {
+    "rank": 808,
+    "word": "оди́ннадцать",
+    "translation": "eleven",
+    "dictionaryTranslations": [
+      "eleven"
+    ]
+  },
+  {
+    "rank": 809,
+    "word": "два́дцать",
+    "translation": "twenty",
+    "dictionaryTranslations": [
+      "twenty"
+    ]
+  },
+  {
+    "rank": 810,
+    "word": "три́дцать",
+    "translation": "thirty",
+    "dictionaryTranslations": [
+      "thirty"
+    ]
+  },
+  {
+    "rank": 811,
+    "word": "со́рок",
+    "translation": "forty",
+    "dictionaryTranslations": [
+      "forty"
+    ]
+  },
+  {
+    "rank": 812,
+    "word": "пятьдеся́т",
+    "translation": "fifty",
+    "dictionaryTranslations": [
+      "fifty"
+    ]
+  },
+  {
+    "rank": 813,
+    "word": "сто",
+    "translation": "hundred",
+    "dictionaryTranslations": [
+      "hundred"
+    ]
+  },
+  {
+    "rank": 814,
+    "word": "ты́сяча",
+    "translation": "thousand",
+    "dictionaryTranslations": [
+      "a thousand"
+    ]
+  },
+  {
+    "rank": 815,
+    "word": "миллио́н",
+    "translation": "million",
+    "dictionaryTranslations": [
+      "million"
+    ]
+  },
+  {
+    "rank": 816,
+    "word": "второ́й",
+    "translation": "second",
+    "dictionaryTranslations": [
+      "second, the latter"
+    ]
+  },
+  {
+    "rank": 817,
+    "word": "тре́тий",
+    "translation": "third",
+    "dictionaryTranslations": [
+      "third"
+    ]
+  },
+  {
+    "rank": 818,
+    "word": "полови́на",
+    "translation": "half",
+    "dictionaryTranslations": [
+      "half"
+    ]
+  },
+  {
+    "rank": 819,
+    "word": "че́тверть",
+    "translation": "quarter",
+    "dictionaryTranslations": [
+      "a quarter, a fourth, crotchet, term"
+    ]
+  },
+  {
+    "rank": 820,
+    "word": "па́ра",
+    "translation": "pair; couple",
+    "dictionaryTranslations": [
+      "couple (human); couple (pair)"
+    ]
+  },
+  {
+    "rank": 821,
+    "word": "дю́жина",
+    "translation": "dozen",
+    "dictionaryTranslations": [
+      "dozen"
+    ]
+  },
+  {
+    "rank": 822,
+    "word": "не́сколько",
+    "translation": "several, a few",
+    "dictionaryTranslations": [
+      "some, a few"
+    ]
+  },
+  {
+    "rank": 823,
+    "word": "мно́го",
+    "translation": "many, much",
+    "dictionaryTranslations": [
+      "a lot of, many"
+    ]
+  },
+  {
+    "rank": 824,
+    "word": "ма́ло",
+    "translation": "few, little",
+    "dictionaryTranslations": [
+      "little, few, not enough"
+    ]
+  },
+  {
+    "rank": 825,
+    "word": "ме́ньше",
+    "translation": "less; fewer",
+    "dictionaryTranslations": [
+      "less"
+    ]
+  },
+  {
+    "rank": 826,
+    "word": "весьма́",
+    "translation": "quite, rather (bookish)",
+    "dictionaryTranslations": [
+      "extremely / very, highly, greatly"
+    ]
+  },
+  {
+    "rank": 827,
+    "word": "чересчу́р",
+    "translation": "excessively, too much",
+    "dictionaryTranslations": [
+      "too; way over, too much"
+    ]
+  },
+  {
+    "rank": 828,
+    "word": "сто́лько",
+    "translation": "so much, so many",
+    "dictionaryTranslations": [
+      "so much, so many"
+    ]
+  },
+  {
+    "rank": 829,
+    "word": "отде́льный",
+    "translation": "separate, individual",
+    "dictionaryTranslations": [
+      "separated, detached, independent"
+    ]
+  },
+  {
+    "rank": 830,
+    "word": "ка́ждый",
+    "translation": "each, every",
+    "dictionaryTranslations": [
+      "each, every, everyone"
+    ]
+  },
+  {
+    "rank": 831,
+    "word": "любо́й",
+    "translation": "any, whichever",
+    "dictionaryTranslations": [
+      "any, every, anyone, either"
+    ]
+  },
+  {
+    "rank": 832,
+    "word": "не́который",
+    "translation": "some, certain",
+    "dictionaryTranslations": [
+      "some, some people"
+    ]
+  },
+  {
+    "rank": 833,
+    "word": "ино́й",
+    "translation": "other, different (bookish)",
+    "dictionaryTranslations": [
+      "different, other, some"
+    ]
+  },
+  {
+    "rank": 834,
+    "word": "сама́",
+    "translation": "herself (f.)"
+  },
+  {
+    "rank": 835,
+    "word": "всё",
+    "translation": "everything; all",
+    "dictionaryTranslations": [
+      "always, all the time, the whole time, still, only, all, all the same, however, nevertheless"
+    ]
+  },
+  {
+    "rank": 836,
+    "word": "все",
+    "translation": "everyone, all (people)",
+    "dictionaryTranslations": [
+      "everybody"
+    ]
+  },
+  {
+    "rank": 837,
+    "word": "пра́вильный",
+    "translation": "correct, right",
+    "dictionaryTranslations": [
+      "correct, true; regular, proper, rectilinear; levelling, correcting, straightening"
+    ]
+  },
+  {
+    "rank": 838,
+    "word": "гла́вное",
+    "translation": "the main thing",
+    "dictionaryTranslations": [
+      "chiefly, above all"
+    ]
+  },
+  {
+    "rank": 839,
+    "word": "никто́",
+    "translation": "nobody, no one",
+    "dictionaryTranslations": [
+      "nobody, no one"
+    ]
+  },
+  {
+    "rank": 840,
+    "word": "ничто́",
+    "translation": "nothing",
+    "dictionaryTranslations": [
+      "nothing, nought"
+    ]
+  },
+  {
+    "rank": 841,
+    "word": "не́кто",
+    "translation": "someone (bookish)",
+    "dictionaryTranslations": [
+      "someone"
+    ]
+  },
+  {
+    "rank": 842,
+    "word": "не́что",
+    "translation": "something (bookish)",
+    "dictionaryTranslations": [
+      "something"
+    ]
+  },
+  {
+    "rank": 843,
+    "word": "чей",
+    "translation": "whose",
+    "dictionaryTranslations": [
+      "whose"
+    ]
+  },
+  {
+    "rank": 844,
+    "word": "те́ма",
+    "translation": "topic, theme, subject",
+    "dictionaryTranslations": [
+      "subject, theme, topic, foundation"
+    ]
+  },
+  {
+    "rank": 845,
+    "word": "куда́",
+    "translation": "where (to)",
+    "dictionaryTranslations": [
+      "wherever"
+    ]
+  },
+  {
+    "rank": 846,
+    "word": "отку́да",
+    "translation": "where from",
+    "dictionaryTranslations": [
+      "from where"
+    ]
+  },
+  {
+    "rank": 847,
+    "word": "сюда́",
+    "translation": "here (to here)",
+    "dictionaryTranslations": [
+      "here"
+    ]
+  },
+  {
+    "rank": 848,
+    "word": "туда́",
+    "translation": "there (to there)",
+    "dictionaryTranslations": [
+      "there"
+    ]
+  },
+  {
+    "rank": 849,
+    "word": "зате́м",
+    "translation": "then, after that",
+    "dictionaryTranslations": [
+      "then, after that, thereupon, upon which, subsequently, for that reason"
+    ]
+  },
+  {
+    "rank": 850,
+    "word": "снача́ла",
+    "translation": "at first, first",
+    "dictionaryTranslations": [
+      "firstly, at first, all over again, afresh"
+    ]
+  },
+  {
+    "rank": 851,
+    "word": "вдоба́вок",
+    "translation": "in addition, besides",
+    "dictionaryTranslations": [
+      "in addition, to boot, moreover, into the bargain, on top of everything, as well"
+    ]
+  },
+  {
+    "rank": 852,
+    "word": "вновь",
+    "translation": "anew, again (bookish)",
+    "dictionaryTranslations": [
+      "again, afresh, anew"
+    ]
+  },
+  {
+    "rank": 853,
+    "word": "ско́ро",
+    "translation": "soon",
+    "dictionaryTranslations": [
+      "quickly, fast, soon"
+    ]
+  },
+  {
+    "rank": 854,
+    "word": "давно́",
+    "translation": "long ago; for a long time",
+    "dictionaryTranslations": [
+      "long ago, for a long time"
+    ]
+  },
+  {
+    "rank": 855,
+    "word": "неда́вно",
+    "translation": "recently",
+    "dictionaryTranslations": [
+      "recently"
+    ]
+  },
+  {
+    "rank": 856,
+    "word": "до́лго",
+    "translation": "for a long time",
+    "dictionaryTranslations": [
+      "a long time"
+    ]
+  },
+  {
+    "rank": 857,
+    "word": "постоя́нно",
+    "translation": "constantly",
+    "dictionaryTranslations": [
+      "constantly, continually, always"
+    ]
+  },
+  {
+    "rank": 858,
+    "word": "неме́дленно",
+    "translation": "immediately",
+    "dictionaryTranslations": [
+      "immediately, at once"
+    ]
+  },
+  {
+    "rank": 859,
+    "word": "во́время",
+    "translation": "on time, in time",
+    "dictionaryTranslations": [
+      "on time"
+    ]
+  },
+  {
+    "rank": 860,
+    "word": "наедине́",
+    "translation": "alone (together), privately",
+    "dictionaryTranslations": [
+      "in private, privately, tete-a-tete, a deux"
+    ]
+  },
+  {
+    "rank": 861,
+    "word": "одино́ко",
+    "translation": "lonely, alone",
+    "dictionaryTranslations": [
+      "lonely"
+    ]
+  },
+  {
+    "rank": 862,
+    "word": "середи́на",
+    "translation": "middle",
+    "dictionaryTranslations": [
+      "middle, midst"
+    ]
+  },
+  {
+    "rank": 863,
+    "word": "край",
+    "translation": "edge; region",
+    "dictionaryTranslations": [
+      "border, edge, brim, brink, side, land, country, krai, territory"
+    ]
+  },
+  {
+    "rank": 864,
+    "word": "у́гол",
+    "translation": "corner; angle",
+    "dictionaryTranslations": [
+      "corner, angle, home"
+    ]
+  },
+  {
+    "rank": 865,
+    "word": "центр",
+    "translation": "center",
+    "dictionaryTranslations": [
+      "center, centre"
+    ]
+  },
+  {
+    "rank": 866,
+    "word": "верх",
+    "translation": "top",
+    "dictionaryTranslations": [
+      "top"
+    ]
+  },
+  {
+    "rank": 867,
+    "word": "низ",
+    "translation": "bottom",
+    "dictionaryTranslations": [
+      "bottom"
+    ]
+  },
+  {
+    "rank": 868,
+    "word": "ито́г",
+    "translation": "total; result",
+    "dictionaryTranslations": [
+      "sum, total, result"
+    ]
+  },
+  {
+    "rank": 869,
+    "word": "шту́ка",
+    "translation": "piece, item; thing",
+    "dictionaryTranslations": [
+      "thing"
+    ]
+  },
+  {
+    "rank": 870,
+    "word": "предме́т",
+    "translation": "object; subject",
+    "dictionaryTranslations": [
+      "subject"
+    ]
+  },
+  {
+    "rank": 871,
+    "word": "вещь",
+    "translation": "thing",
+    "dictionaryTranslations": [
+      "thing, things, belongings, clothes, work"
+    ]
+  },
+  {
+    "rank": 872,
+    "word": "аппара́т",
+    "translation": "apparatus, device",
+    "dictionaryTranslations": [
+      "machine, machinery, apparatus; bodies, staff, personnel; organs"
+    ]
+  },
+  {
+    "rank": 873,
+    "word": "инструме́нт",
+    "translation": "tool, instrument",
+    "dictionaryTranslations": [
+      "instrument, tool, tools, implement"
+    ]
+  },
+  {
+    "rank": 874,
+    "word": "нож",
+    "translation": "knife",
+    "dictionaryTranslations": [
+      "knife, table-knife, penknife, clasp-knife"
+    ]
+  },
+  {
+    "rank": 875,
+    "word": "ло́жка",
+    "translation": "spoon",
+    "dictionaryTranslations": [
+      "spoon"
+    ]
+  },
+  {
+    "rank": 876,
+    "word": "ви́лка",
+    "translation": "fork; plug",
+    "dictionaryTranslations": [
+      "fork, bracket"
+    ]
+  },
+  {
+    "rank": 877,
+    "word": "таре́лка",
+    "translation": "plate",
+    "dictionaryTranslations": [
+      "plate, cymbals, disc"
+    ]
+  },
+  {
+    "rank": 878,
+    "word": "ча́шка",
+    "translation": "cup",
+    "dictionaryTranslations": [
+      "cup, cupful, scale, pan"
+    ]
+  },
+  {
+    "rank": 879,
+    "word": "стака́н",
+    "translation": "glass (drinking)",
+    "dictionaryTranslations": [
+      "glass"
+    ]
+  },
+  {
+    "rank": 880,
+    "word": "буты́лка",
+    "translation": "bottle",
+    "dictionaryTranslations": [
+      "bottle"
+    ]
+  },
+  {
+    "rank": 881,
+    "word": "коро́бка",
+    "translation": "box",
+    "dictionaryTranslations": [
+      "box, frame"
+    ]
+  },
+  {
+    "rank": 882,
+    "word": "ключ",
+    "translation": "key",
+    "dictionaryTranslations": [
+      "key, clue, clef, source, spring"
+    ]
+  },
+  {
+    "rank": 883,
+    "word": "замо́к",
+    "translation": "lock (за́мок: castle)",
+    "dictionaryTranslations": [
+      "castle",
+      "lock; keystone, clasp, fastener"
+    ]
+  },
+  {
+    "rank": 884,
+    "word": "часы́",
+    "translation": "clock, watch (pl.)",
+    "dictionaryTranslations": [
+      "watch, wrist-watch, watch"
+    ]
+  },
+  {
+    "rank": 885,
+    "word": "зе́ркало",
+    "translation": "mirror",
+    "dictionaryTranslations": [
+      "looking-glass, glass, mirror, speculum"
+    ]
+  },
+  {
+    "rank": 886,
+    "word": "свеча́",
+    "translation": "candle",
+    "dictionaryTranslations": [
+      "candle, light, taper, candle-power, suppository"
+    ]
+  },
+  {
+    "rank": 887,
+    "word": "ла́мпа",
+    "translation": "lamp",
+    "dictionaryTranslations": [
+      "lamp, valve, tube"
+    ]
+  },
+  {
+    "rank": 888,
+    "word": "ковёр",
+    "translation": "carpet, rug",
+    "dictionaryTranslations": [
+      "carpet, rug"
+    ]
+  },
+  {
+    "rank": 889,
+    "word": "дива́н",
+    "translation": "sofa, couch",
+    "dictionaryTranslations": [
+      "sofa, couch, settee"
+    ]
+  },
+  {
+    "rank": 890,
+    "word": "шкаф",
+    "translation": "wardrobe, cupboard",
+    "dictionaryTranslations": [
+      "cupboard, dresser, wardrobe, locker"
+    ]
+  },
+  {
+    "rank": 891,
+    "word": "по́лка",
+    "translation": "shelf",
+    "dictionaryTranslations": [
+      "shelf, berth, weeding"
+    ]
+  },
+  {
+    "rank": 892,
+    "word": "эта́ж",
+    "translation": "floor, story",
+    "dictionaryTranslations": [
+      "floor, storey"
+    ]
+  },
+  {
+    "rank": 893,
+    "word": "кры́ша",
+    "translation": "roof",
+    "dictionaryTranslations": [
+      "roof, house-top"
+    ]
+  },
+  {
+    "rank": 894,
+    "word": "сад",
+    "translation": "garden",
+    "dictionaryTranslations": [
+      "garden"
+    ]
+  },
+  {
+    "rank": 895,
+    "word": "двор",
+    "translation": "yard, courtyard",
+    "dictionaryTranslations": [
+      "courtyard, yard, court, homestead, farmstead"
+    ]
+  },
+  {
+    "rank": 896,
+    "word": "по́ле",
+    "translation": "field",
+    "dictionaryTranslations": [
+      "field, ground, margin, brim"
+    ]
+  },
+  {
+    "rank": 897,
+    "word": "мост",
+    "translation": "bridge",
+    "dictionaryTranslations": [
+      "bridge"
+    ]
+  },
+  {
+    "rank": 898,
+    "word": "пло́щадь",
+    "translation": "square (place); area",
+    "dictionaryTranslations": [
+      "area (geometry); square; space, living space"
+    ]
+  },
+  {
+    "rank": 899,
+    "word": "парк",
+    "translation": "park",
+    "dictionaryTranslations": [
+      "park, fleet, stock, yard, depot"
+    ]
+  },
+  {
+    "rank": 900,
+    "word": "рестора́н",
+    "translation": "restaurant",
+    "dictionaryTranslations": [
+      "restaurant"
+    ]
+  },
+  {
+    "rank": 901,
+    "word": "кафе́",
+    "translation": "cafe",
+    "dictionaryTranslations": [
+      "café, coffee-house"
+    ]
+  },
+  {
+    "rank": 902,
+    "word": "ры́нок",
+    "translation": "market",
+    "dictionaryTranslations": [
+      "market"
+    ]
+  },
+  {
+    "rank": 903,
+    "word": "о́фис",
+    "translation": "office",
+    "dictionaryTranslations": [
+      "office"
+    ]
+  },
+  {
+    "rank": 904,
+    "word": "заво́д",
+    "translation": "factory, plant",
+    "dictionaryTranslations": [
+      "factory, plant; winding mechanism, winding up"
+    ]
+  },
+  {
+    "rank": 905,
+    "word": "фа́брика",
+    "translation": "factory",
+    "dictionaryTranslations": [
+      "factory"
+    ]
+  },
+  {
+    "rank": 906,
+    "word": "село́",
+    "translation": "village (with a church)",
+    "dictionaryTranslations": [
+      "village"
+    ]
+  },
+  {
+    "rank": 907,
+    "word": "столи́ца",
+    "translation": "capital (city)",
+    "dictionaryTranslations": [
+      "capital, metropolis"
+    ]
+  },
+  {
+    "rank": 908,
+    "word": "респу́блика",
+    "translation": "republic",
+    "dictionaryTranslations": [
+      "republic"
+    ]
+  },
+  {
+    "rank": 909,
+    "word": "райо́н",
+    "translation": "district, area",
+    "dictionaryTranslations": [
+      "region, district, area, vicinity"
+    ]
+  },
+  {
+    "rank": 910,
+    "word": "до́лжность",
+    "translation": "position, post (job)",
+    "dictionaryTranslations": [
+      "post, appointment, position, job"
+    ]
+  },
+  {
+    "rank": 911,
+    "word": "профе́ссия",
+    "translation": "profession",
+    "dictionaryTranslations": [
+      "occupation, profession, trade"
+    ]
+  },
+  {
+    "rank": 912,
+    "word": "би́знес",
+    "translation": "business",
+    "dictionaryTranslations": [
+      "business"
+    ]
+  },
+  {
+    "rank": 913,
+    "word": "зарпла́та",
+    "translation": "salary, wages",
+    "dictionaryTranslations": [
+      "salary, pay"
+    ]
+  },
+  {
+    "rank": 914,
+    "word": "о́тпуск",
+    "translation": "vacation, leave",
+    "dictionaryTranslations": [
+      "holiday, vacation, furlough, issue, delivery, distribution, tempering; holidays for workers"
+    ]
+  },
+  {
+    "rank": 915,
+    "word": "докуме́нт",
+    "translation": "document",
+    "dictionaryTranslations": [
+      "document, deed, instrument"
+    ]
+  },
+  {
+    "rank": 916,
+    "word": "письмо́",
+    "translation": "letter (mail)",
+    "dictionaryTranslations": [
+      "letter, writing, script"
+    ]
+  },
+  {
+    "rank": 917,
+    "word": "сообще́ние",
+    "translation": "message",
+    "dictionaryTranslations": [
+      "message; message"
+    ]
+  },
+  {
+    "rank": 918,
+    "word": "журна́л",
+    "translation": "magazine; journal",
+    "dictionaryTranslations": [
+      "periodical, magazine, journal, diary, register"
+    ]
+  },
+  {
+    "rank": 919,
+    "word": "но́вость",
+    "translation": "news (item)",
+    "dictionaryTranslations": [
+      "news, tidings, novelty"
+    ]
+  },
+  {
+    "rank": 920,
+    "word": "расска́з",
+    "translation": "story, tale",
+    "dictionaryTranslations": [
+      "story"
+    ]
+  },
+  {
+    "rank": 921,
+    "word": "рома́н",
+    "translation": "novel; romance",
+    "dictionaryTranslations": [
+      "novel, romance, love affair"
+    ]
+  },
+  {
+    "rank": 922,
+    "word": "стихи́",
+    "translation": "poems, poetry (pl.)",
+    "dictionaryTranslations": [
+      "poetry"
+    ]
+  },
+  {
+    "rank": 923,
+    "word": "ска́зка",
+    "translation": "fairy tale",
+    "dictionaryTranslations": [
+      "tale, fairy tale, story"
+    ]
+  },
+  {
+    "rank": 924,
+    "word": "зада́ние",
+    "translation": "assignment, task",
+    "dictionaryTranslations": [
+      "task, job; homework"
+    ]
+  },
+  {
+    "rank": 925,
+    "word": "зада́ча",
+    "translation": "task; problem (math)",
+    "dictionaryTranslations": [
+      "task, exercise, problem"
+    ]
+  },
+  {
+    "rank": 926,
+    "word": "посту́пок",
+    "translation": "act, deed",
+    "dictionaryTranslations": [
+      "action, act, deed"
+    ]
+  },
+  {
+    "rank": 927,
+    "word": "тру́дность",
+    "translation": "difficulty",
+    "dictionaryTranslations": [
+      "difficulty, problem"
+    ]
+  },
+  {
+    "rank": 928,
+    "word": "ситуа́ция",
+    "translation": "situation",
+    "dictionaryTranslations": [
+      "situation"
+    ]
+  },
+  {
+    "rank": 929,
+    "word": "положе́ние",
+    "translation": "position; situation",
+    "dictionaryTranslations": [
+      "position, whereabouts, location, posture, attitude, state, status, standing, situation, thesis, clause, regulations, stature"
+    ]
+  },
+  {
+    "rank": 930,
+    "word": "возмо́жность",
+    "translation": "opportunity, possibility",
+    "dictionaryTranslations": [
+      "possibility, opportunity, chance, means, resources"
+    ]
+  },
+  {
+    "rank": 931,
+    "word": "свобо́да",
+    "translation": "freedom, liberty",
+    "dictionaryTranslations": [
+      "freedom, liberty"
+    ]
+  },
+  {
+    "rank": 932,
+    "word": "поря́док",
+    "translation": "order (arrangement)",
+    "dictionaryTranslations": [
+      "In order, sequence, procedure, array, usages, customs"
+    ]
+  },
+  {
+    "rank": 933,
+    "word": "пра́вило",
+    "translation": "rule",
+    "dictionaryTranslations": [
+      "rule, regulations, principle, maxim, straightener, straight edge, reversing rod, guide-bar, strickle, traversing hand spike, tail, brush, helm, rudder"
+    ]
+  },
+  {
+    "rank": 934,
+    "word": "о́браз",
+    "translation": "image; manner, way",
+    "dictionaryTranslations": [
+      "shape, form, appearance, image, mode, manner, icon, sacred image"
+    ]
+  },
+  {
+    "rank": 935,
+    "word": "осно́ва",
+    "translation": "basis, foundation",
+    "dictionaryTranslations": [
+      "base, basis, foundation, principles, fundamentals, warp, stem"
+    ]
+  },
+  {
+    "rank": 936,
+    "word": "су́мма",
+    "translation": "sum, amount",
+    "dictionaryTranslations": [
+      "sum"
+    ]
+  },
+  {
+    "rank": 937,
+    "word": "счёт",
+    "translation": "account; bill; score",
+    "dictionaryTranslations": [
+      "bill; check; account"
+    ]
+  },
+  {
+    "rank": 938,
+    "word": "сто́имость",
+    "translation": "cost, value",
+    "dictionaryTranslations": [
+      "cost, value"
+    ]
+  },
+  {
+    "rank": 939,
+    "word": "проду́кт",
+    "translation": "product; foodstuff",
+    "dictionaryTranslations": [
+      "product, produce, provisions, victuals, foodstuffs"
+    ]
+  },
+  {
+    "rank": 940,
+    "word": "поку́пка",
+    "translation": "purchase",
+    "dictionaryTranslations": [
+      "buying, purchasing, purchase"
+    ]
+  },
+  {
+    "rank": 941,
+    "word": "колесо́",
+    "translation": "wheel",
+    "dictionaryTranslations": [
+      "wheel"
+    ]
+  },
+  {
+    "rank": 942,
+    "word": "пое́здка",
+    "translation": "trip, journey",
+    "dictionaryTranslations": [
+      "journey, trip, excursion, outing, tour"
+    ]
+  },
+  {
+    "rank": 943,
+    "word": "кварта́л",
+    "translation": "block (city); quarter",
+    "dictionaryTranslations": [
+      "quarter, block"
+    ]
+  },
+  {
+    "rank": 944,
+    "word": "уча́сток",
+    "translation": "plot, section",
+    "dictionaryTranslations": [
+      "lot, plot, strip, parcel, part, section, length, area, sector, zone, district, police-station"
+    ]
+  },
+  {
+    "rank": 945,
+    "word": "о́зеро",
+    "translation": "lake",
+    "dictionaryTranslations": [
+      "lake"
+    ]
+  },
+  {
+    "rank": 946,
+    "word": "бе́рег",
+    "translation": "shore, bank, coast",
+    "dictionaryTranslations": [
+      "bank, shore, coast, beach"
+    ]
+  },
+  {
+    "rank": 947,
+    "word": "доли́на",
+    "translation": "valley",
+    "dictionaryTranslations": [
+      "valley, vale, dale"
+    ]
+  },
+  {
+    "rank": 948,
+    "word": "о́стров",
+    "translation": "island",
+    "dictionaryTranslations": [
+      "island, isle"
+    ]
+  },
+  {
+    "rank": 949,
+    "word": "знамени́тость",
+    "translation": "celebrity",
+    "dictionaryTranslations": [
+      "celebrity"
+    ]
+  },
+  {
+    "rank": 950,
+    "word": "луна́",
+    "translation": "moon",
+    "dictionaryTranslations": [
+      "moon"
+    ]
+  },
+  {
+    "rank": 951,
+    "word": "плане́та",
+    "translation": "planet",
+    "dictionaryTranslations": [
+      "planet"
+    ]
+  },
+  {
+    "rank": 952,
+    "word": "ко́смос",
+    "translation": "space, cosmos",
+    "dictionaryTranslations": [
+      "space, cosmos"
+    ]
+  },
+  {
+    "rank": 953,
+    "word": "эпо́ха",
+    "translation": "era, epoch",
+    "dictionaryTranslations": [
+      "epoch, age, era"
+    ]
+  },
+  {
+    "rank": 954,
+    "word": "столе́тие",
+    "translation": "century (anniversary)",
+    "dictionaryTranslations": [
+      "century, centenary, centennial"
+    ]
+  },
+  {
+    "rank": 955,
+    "word": "неде́ля",
+    "translation": "week",
+    "dictionaryTranslations": [
+      "week"
+    ]
+  },
+  {
+    "rank": 956,
+    "word": "су́тки",
+    "translation": "day (24 hours, pl.)",
+    "dictionaryTranslations": [
+      "twenty-four hours"
+    ]
+  },
+  {
+    "rank": 957,
+    "word": "час",
+    "translation": "hour; o'clock",
+    "dictionaryTranslations": [
+      "hour, time, hours"
+    ]
+  },
+  {
+    "rank": 958,
+    "word": "мгнове́ние",
+    "translation": "instant, moment",
+    "dictionaryTranslations": [
+      "instant, moment"
+    ]
+  },
+  {
+    "rank": 959,
+    "word": "срок",
+    "translation": "term, deadline",
+    "dictionaryTranslations": [
+      "deadline; term, period"
+    ]
+  },
+  {
+    "rank": 960,
+    "word": "пери́од",
+    "translation": "period",
+    "dictionaryTranslations": [
+      "period, spell, age"
+    ]
+  },
+  {
+    "rank": 961,
+    "word": "понеде́льник",
+    "translation": "Monday",
+    "dictionaryTranslations": [
+      "Monday"
+    ]
+  },
+  {
+    "rank": 962,
+    "word": "вто́рник",
+    "translation": "Tuesday",
+    "dictionaryTranslations": [
+      "Tuesday"
+    ]
+  },
+  {
+    "rank": 963,
+    "word": "среда́",
+    "translation": "Wednesday; environment",
+    "dictionaryTranslations": [
+      "Wednesday; environment, surroundings, milieu, medium"
+    ]
+  },
+  {
+    "rank": 964,
+    "word": "четве́рг",
+    "translation": "Thursday",
+    "dictionaryTranslations": [
+      "Thursday"
+    ]
+  },
+  {
+    "rank": 965,
+    "word": "пя́тница",
+    "translation": "Friday",
+    "dictionaryTranslations": [
+      "Friday"
+    ]
+  },
+  {
+    "rank": 966,
+    "word": "суббо́та",
+    "translation": "Saturday",
+    "dictionaryTranslations": [
+      "Saturday"
+    ]
+  },
+  {
+    "rank": 967,
+    "word": "воскресе́нье",
+    "translation": "Sunday",
+    "dictionaryTranslations": [
+      "Sunday"
+    ]
+  },
+  {
+    "rank": 968,
+    "word": "янва́рь",
+    "translation": "January",
+    "dictionaryTranslations": [
+      "January"
+    ]
+  },
+  {
+    "rank": 969,
+    "word": "февра́ль",
+    "translation": "February",
+    "dictionaryTranslations": [
+      "February"
+    ]
+  },
+  {
+    "rank": 970,
+    "word": "март",
+    "translation": "March",
+    "dictionaryTranslations": [
+      "March"
+    ]
+  },
+  {
+    "rank": 971,
+    "word": "апре́ль",
+    "translation": "April",
+    "dictionaryTranslations": [
+      "April"
+    ]
+  },
+  {
+    "rank": 972,
+    "word": "май",
+    "translation": "May",
+    "dictionaryTranslations": [
+      "May"
+    ]
+  },
+  {
+    "rank": 973,
+    "word": "ию́нь",
+    "translation": "June",
+    "dictionaryTranslations": [
+      "June"
+    ]
+  },
+  {
+    "rank": 974,
+    "word": "ию́ль",
+    "translation": "July",
+    "dictionaryTranslations": [
+      "July"
+    ]
+  },
+  {
+    "rank": 975,
+    "word": "а́вгуст",
+    "translation": "August",
+    "dictionaryTranslations": [
+      "August"
+    ]
+  },
+  {
+    "rank": 976,
+    "word": "сентя́брь",
+    "translation": "September",
+    "dictionaryTranslations": [
+      "September"
+    ]
+  },
+  {
+    "rank": 977,
+    "word": "октя́брь",
+    "translation": "October",
+    "dictionaryTranslations": [
+      "October"
+    ]
+  },
+  {
+    "rank": 978,
+    "word": "ноя́брь",
+    "translation": "November",
+    "dictionaryTranslations": [
+      "November"
+    ]
+  },
+  {
+    "rank": 979,
+    "word": "дека́брь",
+    "translation": "December",
+    "dictionaryTranslations": [
+      "December"
+    ]
+  },
+  {
+    "rank": 980,
+    "word": "се́вер",
+    "translation": "north",
+    "dictionaryTranslations": [
+      "north"
+    ]
+  },
+  {
+    "rank": 981,
+    "word": "юг",
+    "translation": "south",
+    "dictionaryTranslations": [
+      "south"
+    ]
+  },
+  {
+    "rank": 982,
+    "word": "восто́к",
+    "translation": "east",
+    "dictionaryTranslations": [
+      "east, the East, the Orient"
+    ]
+  },
+  {
+    "rank": 983,
+    "word": "за́пад",
+    "translation": "west",
+    "dictionaryTranslations": [
+      "west, the West, the Occident"
+    ]
+  },
+  {
+    "rank": 984,
+    "word": "англи́йский",
+    "translation": "English (adj.)",
+    "dictionaryTranslations": [
+      "English language",
+      "English, British"
+    ]
+  },
+  {
+    "rank": 985,
+    "word": "ро́дина",
+    "translation": "homeland",
+    "dictionaryTranslations": [
+      "native land, home, homeland, fatherland, birthplace"
+    ]
+  },
+  {
+    "rank": 986,
+    "word": "граждани́н",
+    "translation": "citizen",
+    "dictionaryTranslations": [
+      "citizen"
+    ]
+  },
+  {
+    "rank": 987,
+    "word": "и́мя",
+    "translation": "name (first name)",
+    "dictionaryTranslations": [
+      "name, first name; reputation; noun"
+    ]
+  },
+  {
+    "rank": 988,
+    "word": "фами́лия",
+    "translation": "surname, last name",
+    "dictionaryTranslations": [
+      "last name, family name"
+    ]
+  },
+  {
+    "rank": 989,
+    "word": "во́зраст",
+    "translation": "age",
+    "dictionaryTranslations": [
+      "age"
+    ]
+  },
+  {
+    "rank": 990,
+    "word": "а́дрес",
+    "translation": "address",
+    "dictionaryTranslations": [
+      "address"
+    ]
+  },
+  {
+    "rank": 991,
+    "word": "ху́же",
+    "translation": "worse",
+    "dictionaryTranslations": [
+      "worse, it is worse"
+    ]
+  },
+  {
+    "rank": 992,
+    "word": "мо́жно",
+    "translation": "one may, it is possible",
+    "dictionaryTranslations": [
+      "one can, it is possible; may I, can I"
+    ]
+  },
+  {
+    "rank": 993,
+    "word": "лу́чше",
+    "translation": "better",
+    "dictionaryTranslations": [
+      "better, it is better"
+    ]
+  },
+  {
+    "rank": 994,
+    "word": "на́до",
+    "translation": "need to, must",
+    "dictionaryTranslations": [
+      "it is necessary; need"
+    ]
+  },
+  {
+    "rank": 995,
+    "word": "жаль",
+    "translation": "it is a pity, sorry",
+    "dictionaryTranslations": [
+      "it is a pity"
+    ]
+  },
+  {
+    "rank": 996,
+    "word": "жа́лко",
+    "translation": "it is a pity (colloquial)",
+    "dictionaryTranslations": [
+      "pitifully"
+    ]
+  },
+  {
+    "rank": 997,
+    "word": "пусть",
+    "translation": "let (пусть идёт: let him go)",
+    "dictionaryTranslations": [
+      "Let be"
+    ]
+  },
+  {
+    "rank": 998,
+    "word": "вон",
+    "translation": "over there (particle)",
+    "dictionaryTranslations": [
+      "out, there, over there"
+    ]
+  },
+  {
+    "rank": 999,
+    "word": "аж",
+    "translation": "even, all the way (colloquial)"
+  },
+  {
+    "rank": 1000,
+    "word": "здо́рово",
+    "translation": "great!, cool! (colloquial)",
+    "dictionaryTranslations": [
+      "magnificently, splendidly, superbly, healthily, soundly, wholesomely, fine"
+    ]
+  }
+]

@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f6f4ef">
+    <title>Russian Word Quiz</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <main class="shell">
+      <header class="topbar">
+        <a class="brand" href="/" aria-label="Russian Word Quiz home">
+          <span class="brand-mark" aria-hidden="true">я</span>
+          <span>Russian words</span>
+        </a>
+        <span class="top-note">Practice or take the full test</span>
+      </header>
+
+      <section class="intro" aria-labelledby="page-title">
+        <p class="eyebrow">RUSSIAN VOCABULARY PRACTICE &amp; TEST</p>
+        <h1 id="page-title">Practice a few or test all 1,000</h1>
+        <p class="intro-copy">Translate Russian words into English. Choose a short round or take the full test.</p>
+      </section>
+
+      <section class="quiz-card" aria-live="polite">
+        <div id="start-view" class="start-view">
+          <div class="start-symbol" aria-hidden="true">Aa</div>
+          <div id="resume-prompt" class="resume-prompt" hidden>
+            <p id="resume-copy"></p>
+            <div class="resume-actions">
+              <button id="resume-button" class="button button-secondary" type="button">Resume test</button>
+              <button id="discard-progress-button" class="button button-tertiary" type="button">Start a new test</button>
+            </div>
+          </div>
+          <h2>Choose your test length</h2>
+          <p>Pick a short practice round or test yourself on all 1,000 words. Words are presented in random order.</p>
+          <div class="round-size-control">
+            <label for="round-size">Words in this round</label>
+            <input id="round-size" type="number" min="1" max="1000" step="1" value="10" inputmode="numeric" required aria-describedby="round-size-hint round-size-error">
+            <span id="round-size-hint">Choose 1–1,000 words</span>
+            <span id="round-size-error" class="round-size-error" role="alert" hidden>Choose a whole number from 1 to 1,000.</span>
+          </div>
+          <button id="start-button" class="button button-primary" type="button">Start a round <span aria-hidden="true">→</span></button>
+        </div>
+
+        <div id="question-view" class="question-view" hidden>
+          <div class="progress-row">
+            <span id="question-count">WORD 1 OF 10</span>
+            <span id="score-count">0% correct</span>
+            <span class="elapsed-clock">TIME <time id="elapsed-clock">00:00</time></span>
+          </div>
+          <div class="progress-track" aria-hidden="true"><span id="progress-fill"></span></div>
+          <p class="prompt-label">What does this word mean?</p>
+          <p id="russian-word" class="russian-word" lang="ru"></p>
+          <form id="answer-form" novalidate>
+            <label for="answer-input">Your English translation</label>
+            <div class="answer-row">
+              <input id="answer-input" name="answer" type="text" maxlength="120" autocomplete="off" autocapitalize="off" spellcheck="false" required>
+              <button id="submit-button" class="button button-primary" type="submit">Check</button>
+              <button id="skip-button" class="button button-tertiary" type="button">Skip word</button>
+            </div>
+          </form>
+          <p id="feedback" class="feedback" role="status" aria-live="polite"></p>
+          <div class="answer-actions">
+            <button id="synonym-button" class="button button-tertiary" type="button" hidden>Check for synonym with AI</button>
+            <button id="next-button" class="button button-secondary" type="button" hidden>Next word <span aria-hidden="true">→</span></button>
+          </div>
+        </div>
+
+        <div id="results-view" class="results-view" hidden>
+          <p class="eyebrow">ROUND COMPLETE</p>
+          <h2 id="results-title">Nice work.</h2>
+          <p id="results-score" class="results-score"></p>
+          <p id="results-time" class="results-time"></p>
+          <div id="missed-wrap" class="missed-wrap" hidden>
+            <h3>Words to review</h3>
+            <ul id="missed-list"></ul>
+          </div>
+          <button id="again-button" class="button button-primary" type="button">Set up another round <span aria-hidden="true">↻</span></button>
+        </div>
+      </section>
+
+      <footer>
+        <span>Word list based on <a href="https://www.lenguia.com/tools/most-common-words/russian" target="_blank" rel="noreferrer">Lenguia’s 1,000 most common Russian words</a>.</span>
+        <span>Dictionary translations from <a href="https://github.com/Badestrand/russian-dictionary" target="_blank" rel="noreferrer">OpenRussian’s public dictionary data</a>, licensed CC BY-SA 4.0.</span>
+        <span>Accent marks show pronunciation; they aren’t part of normal Russian spelling.</span>
+      </footer>
+    </main>
+  </body>
+</html>
