@@ -1,8 +1,8 @@
 # Vocabulary Test
 
-A browser quiz for practicing Russian or Spanish vocabulary. Choose a language, then set any round size from 1 to 1,000 words. Russian uses the first 1,000 ranked words and English glosses from [Lenguia](https://www.lenguia.com/tools/most-common-words/russian). Spanish uses 1,000 English-to-Spanish entries from the supplied `english_to_spanish.pdf`. Words appear in random order. Quiz data is bundled locally in `words.json` and `spanish-words.json`; play does not fetch word lists online.
+A browser quiz for practicing Russian or Spanish vocabulary. Choose a language, then set any round size from 1 to 1,000 words. Russian uses the first 1,000 ranked words and English glosses from [Lenguia](https://www.lenguia.com/tools/most-common-words/russian). Spanish uses 1,000 English-to-Spanish entries from the supplied `english_to_spanish.pdf`. Words appear in random order. Quiz data is bundled locally in `russian-words.json` and `spanish-words.json`; play does not fetch word lists online.
 
-Enter an English translation for each prompt. Matching ignores letter case, punctuation, and accent marks, and accepts listed gloss alternatives and small typos. After a locally unmatched answer, you can optionally ask the server to check whether it is a synonym. This requires an `OPENAI_API_KEY`; the check uses the selected language as context. The quiz works without a key, but synonym checking is unavailable.
+Enter an English translation for each prompt. Matching ignores letter case, punctuation, and accent marks, and accepts listed gloss alternatives and small typos. After a locally unmatched answer, you can optionally ask the server to check whether it is a synonym. Synonym checking allows up to 50 requests per quiz, or one per word for rounds shorter than 50 words. It locks for the rest of that quiz after rejected suggestions on 10 consecutive questions. These limits are saved when you resume a quiz. Checking requires an `OPENAI_API_KEY`; the check uses the selected language as context. The quiz works without a key, but synonym checking is unavailable.
 
 ## Run locally
 

@@ -10,7 +10,7 @@ The quiz's 1,000 ranked Russian words and original English glosses are based on 
 
 ## OpenRussian dictionary translations
 
-The `dictionaryTranslations` fields in `words.json` are a selected subset of the `translations_en` fields from the nouns, verbs, adjectives, and others CSV snapshots in [Badestrand/russian-dictionary](https://github.com/Badestrand/russian-dictionary), which publishes data for [OpenRussian.org](https://en.openrussian.org/). The repo says its data may contain errors and that its checked-in CSVs are older backups.
+The `dictionaryTranslations` fields in `russian-words.json` are a selected subset of the `translations_en` fields from the nouns, verbs, adjectives, and others CSV snapshots in [Badestrand/russian-dictionary](https://github.com/Badestrand/russian-dictionary), which publishes data for [OpenRussian.org](https://en.openrussian.org/). The repo says its data may contain errors and that its checked-in CSVs are older backups.
 
 The CSV rows were matched to the quiz's 1,000 entries by the Russian lemma, ignoring stress marks. Matching English translation fields were added to the corresponding quiz records. The source CSV files themselves are not bundled.
 

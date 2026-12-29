@@ -1,5 +1,5 @@
 const dataPromises = {
-  ru: fetch("/words.json"),
+  ru: fetch("/russian-words.json"),
   es: fetch("/spanish-words.json"),
 };
 for (const [language, response] of Object.entries(dataPromises)) {
@@ -24,7 +24,9 @@ const languagePicker = document.querySelector("#language-picker");
 const resumePrompt = document.querySelector("#resume-prompt");
 const resumeCopy = document.querySelector("#resume-copy");
 const PROGRESS_KEY = "russian-word-quiz.progress.v1";
-const PROGRESS_VERSION = 3;
+const PROGRESS_VERSION = 4;
+const MAX_SYNONYM_ATTEMPTS = 50;
+const MAX_SYNONYM_FAILURE_STREAK = 10;
 const languageNames = { ru: "Russian", es: "Spanish" };
 let selectedLanguage = "ru";
 
@@ -35,6 +37,9 @@ let missed = [];
 let answered = false;
 let currentAnswer = "";
 let canCheckSynonym = false;
+let synonymAttempts = 0;
+let synonymFailureStreak = 0;
+let questionHadSynonymFailure = false;
 let phase = "setup";
 let resumableProgress = null;
 let startedAt = null;
@@ -153,6 +158,9 @@ function saveProgress() {
     answered,
     currentAnswer,
     canCheckSynonym,
+    synonymAttempts,
+    synonymFailureStreak,
+    questionHadSynonymFailure,
     startedAt,
     finishedAt,
     savedAt: Date.now(),
@@ -180,6 +188,9 @@ function readProgress(words) {
       ...state,
       version: PROGRESS_VERSION,
       language: "ru",
+      synonymAttempts: 0,
+      synonymFailureStreak: 0,
+      questionHadSynonymFailure: false,
       startedAt: state.savedAt,
       finishedAt: state.phase === "results" ? state.savedAt : null,
     };
@@ -194,6 +205,10 @@ function readProgress(words) {
       !Array.isArray(state.missed) || typeof state.answered !== "boolean" ||
       typeof state.currentAnswer !== "string" || state.currentAnswer.length > 120 ||
       typeof state.canCheckSynonym !== "boolean" || !Number.isFinite(state.startedAt) ||
+      !Number.isInteger(state.synonymAttempts) || state.synonymAttempts < 0 ||
+      (Array.isArray(state.roundRanks) && state.synonymAttempts > Math.min(MAX_SYNONYM_ATTEMPTS, state.roundRanks.length)) ||
+      !Number.isInteger(state.synonymFailureStreak) || state.synonymFailureStreak < 0 || state.synonymFailureStreak > MAX_SYNONYM_FAILURE_STREAK ||
+      typeof state.questionHadSynonymFailure !== "boolean" ||
       !(state.finishedAt === null || Number.isFinite(state.finishedAt)) ||
       (state.finishedAt !== null && state.finishedAt < state.startedAt)) {
     clearProgress();
@@ -250,6 +265,7 @@ function showQuestion() {
   answered = false;
   currentAnswer = "";
   canCheckSynonym = false;
+  questionHadSynonymFailure = false;
   document.querySelector("#question-count").textContent = `WORD ${index + 1} OF ${round.length}`;
   const accuracy = index === 0 ? 0 : Math.round((score / index) * 100);
   document.querySelector("#score-count").textContent = `${accuracy}% correct`;
@@ -312,6 +328,9 @@ async function beginRound() {
   answered = false;
   currentAnswer = "";
   canCheckSynonym = false;
+  synonymAttempts = 0;
+  synonymFailureStreak = 0;
+  questionHadSynonymFailure = false;
   phase = "question";
   startedAt = Date.now();
   finishedAt = null;
@@ -358,9 +377,34 @@ function finishAnswer(isCorrect, answer, note = "", allowSynonymCheck = false) {
   document.querySelector("#score-count").textContent = `${Math.round((score / (index + 1)) * 100)}% correct`;
   nextButton.textContent = index === round.length - 1 ? "See results →" : "Next word →";
   nextButton.hidden = false;
-  synonymButton.hidden = !allowSynonymCheck;
+  updateSynonymButton();
   saveProgress();
   (allowSynonymCheck ? synonymButton : nextButton).focus();
+}
+
+function synonymLockMessage() {
+  if (synonymAttempts >= synonymAttemptLimit()) {
+    return `The ${synonymAttemptLimit()} synonym checks for this quiz have been used.`;
+  }
+  if (synonymFailureStreak >= MAX_SYNONYM_FAILURE_STREAK) {
+    return "Synonym checking is locked after 10 consecutive questions with rejected suggestions.";
+  }
+  return "";
+}
+
+function synonymAttemptLimit() {
+  return Math.min(MAX_SYNONYM_ATTEMPTS, round.length);
+}
+
+function updateSynonymButton() {
+  synonymButton.hidden = !canCheckSynonym;
+  if (!canCheckSynonym) return;
+  const lockMessage = synonymLockMessage();
+  synonymButton.disabled = Boolean(lockMessage);
+  synonymButton.textContent = lockMessage
+    ? "Synonym checking locked"
+    : `Check for synonym with AI (${synonymAttemptLimit() - synonymAttempts} left)`;
+  synonymButton.title = lockMessage;
 }
 
 answerForm.addEventListener("submit", async (event) => {
@@ -379,7 +423,7 @@ answerForm.addEventListener("submit", async (event) => {
     finishAnswer(true, answer);
     return;
   }
-  finishAnswer(false, answer, "\n\nIf you believe this is incorrect, you can ask AI to check whether it is a synonym.", true);
+  finishAnswer(false, answer, "If you believe your answer is a synonym, you can check your answer with AI.", true);
 });
 
 skipButton.addEventListener("click", () => {
@@ -388,9 +432,10 @@ skipButton.addEventListener("click", () => {
 });
 
 synonymButton.addEventListener("click", async () => {
-  if (synonymButton.disabled || missed.at(-1)?.rank !== round[index].rank) return;
+  if (synonymButton.disabled || !canCheckSynonym || synonymLockMessage() || missed.at(-1)?.rank !== round[index].rank) return;
   const item = round[index];
   const answer = missed.at(-1).answer;
+  synonymAttempts += 1;
   synonymButton.disabled = true;
   synonymButton.textContent = "Checking…";
   saveProgress();
@@ -403,15 +448,24 @@ synonymButton.addEventListener("click", async () => {
     if (correct) {
       score += 1;
       missed.pop();
+      synonymFailureStreak = 0;
+      questionHadSynonymFailure = false;
+      canCheckSynonym = false;
       showAnswerFeedback(true, item.translation, " Your answer was accepted as a synonym.");
       document.querySelector("#score-count").textContent = `${Math.round((score / (index + 1)) * 100)}% correct`;
     } else {
-      showAnswerFeedback(false, item.translation, " Your answer was not accepted as a synonym.");
+      if (!questionHadSynonymFailure) synonymFailureStreak += 1;
+      questionHadSynonymFailure = true;
+      const lockMessage = synonymLockMessage();
+      showAnswerFeedback(false, item.translation, lockMessage
+        ? ` Your answer was not accepted. ${lockMessage}`
+        : " Your answer was not accepted as a synonym.");
     }
+    updateSynonymButton();
     saveProgress();
   } catch {
-    synonymButton.disabled = false;
-    synonymButton.textContent = "Retry synonym check";
+    updateSynonymButton();
+    if (!synonymButton.disabled) synonymButton.textContent = `Retry synonym check (${synonymAttemptLimit() - synonymAttempts} left)`;
     showAnswerFeedback(false, item.translation, " Synonym check unavailable. You can retry or continue.");
     saveProgress();
   }
@@ -420,6 +474,7 @@ synonymButton.addEventListener("click", async () => {
 nextButton.addEventListener("click", () => {
   if (!answered) return;
   if (index < round.length - 1) {
+    if (!questionHadSynonymFailure) synonymFailureStreak = 0;
     index += 1;
     showQuestion();
     return;
@@ -476,6 +531,9 @@ document.querySelector("#resume-button").addEventListener("click", async () => {
   answered = saved.answered;
   currentAnswer = saved.currentAnswer;
   canCheckSynonym = saved.canCheckSynonym;
+  synonymAttempts = saved.synonymAttempts;
+  synonymFailureStreak = saved.synonymFailureStreak;
+  questionHadSynonymFailure = saved.questionHadSynonymFailure;
   phase = saved.phase;
   startedAt = saved.startedAt;
   finishedAt = saved.finishedAt;
@@ -490,6 +548,7 @@ document.querySelector("#resume-button").addEventListener("click", async () => {
   questionView.hidden = false;
   startElapsedTimer();
   showQuestion();
+  questionHadSynonymFailure = saved.questionHadSynonymFailure;
   answerInput.value = saved.currentAnswer;
   if (saved.answered) {
     answered = true;
@@ -506,9 +565,7 @@ document.querySelector("#resume-button").addEventListener("click", async () => {
     document.querySelector("#score-count").textContent = `${Math.round((score / (index + 1)) * 100)}% correct`;
     nextButton.textContent = index === round.length - 1 ? "See results →" : "Next word →";
     nextButton.hidden = false;
-    synonymButton.hidden = !canCheckSynonym;
-    synonymButton.disabled = false;
-    synonymButton.textContent = "Check for synonym with AI";
+    updateSynonymButton();
     (canCheckSynonym ? synonymButton : nextButton).focus();
     saveProgress();
   } else {
@@ -554,9 +611,13 @@ function readProgressFromLanguage(language) {
   return dataPromises[language].then((words) => {
     const raw = localStorage.getItem(PROGRESS_KEY);
     const state = raw ? JSON.parse(raw) : null;
-    if (state?.version === 2) {
+    if (state?.version === 2 || state?.version === 3) {
+      const previousVersion = state.version;
       state.version = PROGRESS_VERSION;
-      state.language = "ru";
+      if (previousVersion === 2) state.language = "ru";
+      state.synonymAttempts = 0;
+      state.synonymFailureStreak = 0;
+      state.questionHadSynonymFailure = false;
       localStorage.setItem(PROGRESS_KEY, JSON.stringify(state));
     }
     return readProgress(words);
