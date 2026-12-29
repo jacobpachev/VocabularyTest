@@ -4,24 +4,24 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="theme-color" content="#f6f4ef">
-    <title>Russian Word Quiz</title>
+    <title>Vocabulary Test</title>
     <link rel="stylesheet" href="styles.css">
     <script src="app.js" defer></script>
   </head>
   <body>
     <main class="shell">
       <header class="topbar">
-        <a class="brand" href="/" aria-label="Russian Word Quiz home">
-          <span class="brand-mark" aria-hidden="true">я</span>
-          <span>Russian words</span>
+        <a class="brand" href="/" aria-label="Vocabulary Test home">
+          <span class="brand-mark" aria-hidden="true">Aa</span>
+          <span>Vocabulary test</span>
         </a>
         <span class="top-note">Practice or take the full test</span>
       </header>
 
       <section class="intro" aria-labelledby="page-title">
-        <p class="eyebrow">RUSSIAN VOCABULARY PRACTICE &amp; TEST</p>
-        <h1 id="page-title">Practice a few or test all 1,000</h1>
-        <p class="intro-copy">Translate Russian words into English. Choose a short round or take the full test.</p>
+        <p class="eyebrow">VOCABULARY PRACTICE &amp; TEST</p>
+        <h1 id="page-title">Practice a few or take the full test</h1>
+        <p class="intro-copy">Translate words into English. Choose Russian or Spanish, then pick a short round or take the full test.</p>
       </section>
 
       <section class="quiz-card" aria-live="polite">
@@ -34,13 +34,32 @@
               <button id="discard-progress-button" class="button button-tertiary" type="button">Start a new test</button>
             </div>
           </div>
-          <h2>Choose your test length</h2>
-          <p>Pick a short practice round or test yourself on all 1,000 words. Words are presented in random order.</p>
+          <h2>Choose your language and test length</h2>
+          <fieldset id="language-picker" class="language-picker">
+            <legend>Choose a language</legend>
+            <label class="language-option">
+              <input type="radio" name="language" value="ru" checked>
+              <span class="language-card">
+                <span class="language-icon" aria-hidden="true">я</span>
+                <span class="language-copy"><strong>Russian</strong><small>1,000 words</small></span>
+                <span class="language-check" aria-hidden="true">✓</span>
+              </span>
+            </label>
+            <label class="language-option">
+              <input type="radio" name="language" value="es">
+              <span class="language-card">
+                <span class="language-icon language-icon-spanish" aria-hidden="true">ñ</span>
+                <span class="language-copy"><strong>Spanish</strong><small>1,000 words</small></span>
+                <span class="language-check" aria-hidden="true">✓</span>
+              </span>
+            </label>
+          </fieldset>
+          <p id="language-description">Pick a short practice round or test yourself on all 1,000 Russian words. Words are presented in random order.</p>
           <div class="round-size-control">
             <label for="round-size">Words in this round</label>
             <input id="round-size" type="number" min="1" max="1000" step="1" value="10" inputmode="numeric" required aria-describedby="round-size-hint round-size-error">
             <span id="round-size-hint">Choose 1–1,000 words</span>
-            <span id="round-size-error" class="round-size-error" role="alert" hidden>Choose a whole number from 1 to 1,000.</span>
+            <span id="round-size-error" class="round-size-error" role="alert" hidden>Choose a valid number of words for this language.</span>
           </div>
           <button id="start-button" class="button button-primary" type="button">Start a round <span aria-hidden="true">→</span></button>
         </div>
@@ -53,7 +72,7 @@
           </div>
           <div class="progress-track" aria-hidden="true"><span id="progress-fill"></span></div>
           <p class="prompt-label">What does this word mean?</p>
-          <p id="russian-word" class="russian-word" lang="ru"></p>
+          <p id="quiz-word" class="russian-word"></p>
           <form id="answer-form" novalidate>
             <label for="answer-input">Your English translation</label>
             <div class="answer-row">
@@ -83,9 +102,10 @@
       </section>
 
       <footer>
-        <span>Word list based on <a href="https://www.lenguia.com/tools/most-common-words/russian" target="_blank" rel="noreferrer">Lenguia’s 1,000 most common Russian words</a>.</span>
+        <span>Russian list based on <a href="https://www.lenguia.com/tools/most-common-words/russian" target="_blank" rel="noreferrer">Lenguia’s 1,000 most common Russian words</a>.</span>
+        <span>Spanish words and English translations are from the supplied <code>english_to_spanish.pdf</code> list.</span>
         <span>Dictionary translations from <a href="https://github.com/Badestrand/russian-dictionary" target="_blank" rel="noreferrer">OpenRussian’s public dictionary data</a>, licensed CC BY-SA 4.0.</span>
-        <span>Accent marks show pronunciation; they aren’t part of normal Russian spelling.</span>
+        <span>In Russian, accent marks show pronunciation; they aren’t part of normal spelling.</span>
       </footer>
     </main>
   </body>

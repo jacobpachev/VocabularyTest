@@ -48,6 +48,21 @@ h1 { margin-bottom: 10px; font-size: clamp(34px, 5vw, 48px); font-weight: 600; l
 .start-symbol { display: grid; place-items: center; width: 62px; height: 62px; margin-bottom: 20px; border-radius: 18px; background: #edf4f0; color: var(--green); font-family: Georgia, serif; font-size: 26px; }
 .start-view h2, .results-view h2 { margin-bottom: 8px; font-size: 29px; font-weight: 600; }
 .start-view > p:not(.eyebrow) { max-width: 390px; margin-bottom: 24px; color: var(--muted); line-height: 1.6; }
+.language-picker { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; width: min(100%, 390px); margin: 3px 0 20px; padding: 0; border: 0; text-align: left; }
+.language-picker legend { margin-bottom: 9px; color: #48574f; font-size: 13px; font-weight: 600; }
+.language-option { min-width: 0; cursor: pointer; }
+.language-option input { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.language-card { display: flex; min-height: 70px; align-items: center; gap: 10px; padding: 11px; border: 1px solid #e0e4dd; border-radius: 12px; background: #fff; transition: border-color .15s ease, background .15s ease, box-shadow .15s ease, transform .15s ease; }
+.language-option:hover .language-card { transform: translateY(-1px); border-color: #b9cec2; }
+.language-option input:checked + .language-card { border-color: var(--green); background: #f1f7f3; box-shadow: inset 0 0 0 1px var(--green); }
+.language-option input:focus-visible + .language-card { outline: 3px solid rgba(219, 169, 92, .75); outline-offset: 3px; }
+.language-icon { display: grid; width: 38px; height: 38px; flex: 0 0 auto; place-items: center; border-radius: 10px; background: #e8f0eb; color: var(--green-dark); font-family: Georgia, serif; font-size: 21px; }
+.language-icon-spanish { background: #fbf0df; color: #9a6132; }
+.language-copy { display: grid; min-width: 0; gap: 3px; }
+.language-copy strong { color: var(--ink); font-size: 13px; }
+.language-copy small { color: var(--muted); font-size: 11px; }
+.language-check { display: grid; width: 19px; height: 19px; flex: 0 0 auto; margin-left: auto; place-items: center; border: 1px solid #dce2db; border-radius: 50%; color: transparent; font-size: 12px; }
+.language-option input:checked + .language-card .language-check { border-color: var(--green); background: var(--green); color: white; }
 .resume-prompt { width: min(100%, 390px); margin: -4px 0 24px; padding: 15px; border: 1px solid #d9e5dc; border-radius: 12px; background: #f4f8f4; }
 .resume-prompt p { margin: 0 0 10px; color: #48574f; font-size: 13px; line-height: 1.5; }
 .resume-actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; }

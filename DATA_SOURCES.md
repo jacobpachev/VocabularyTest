@@ -1,5 +1,9 @@
 # Data sources and attribution
 
+## Spanish word list
+
+The 1,000 English-to-Spanish entries in `spanish-words.json` were extracted from the `english_to_spanish.pdf` file supplied in this project directory. The PDF labels the columns English and Spanish and numbers the entries from 1 to 1,000. No author or license information appears in the PDF metadata.
+
 ## Russian word list
 
 The quiz's 1,000 ranked Russian words and original English glosses are based on [Lenguia's 1,000 Most Common Russian Words](https://www.lenguia.com/tools/most-common-words/russian).

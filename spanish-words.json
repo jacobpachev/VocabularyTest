@@ -1,0 +1,5002 @@
+[
+  {
+    "rank": 1,
+    "word": "que",
+    "translation": "that, which"
+  },
+  {
+    "rank": 2,
+    "word": "de",
+    "translation": "of, from"
+  },
+  {
+    "rank": 3,
+    "word": "no",
+    "translation": "no, not"
+  },
+  {
+    "rank": 4,
+    "word": "a",
+    "translation": "to, at"
+  },
+  {
+    "rank": 5,
+    "word": "la",
+    "translation": "the (feminine); her, it"
+  },
+  {
+    "rank": 6,
+    "word": "el",
+    "translation": "the (masculine)"
+  },
+  {
+    "rank": 7,
+    "word": "ser",
+    "translation": "to be"
+  },
+  {
+    "rank": 8,
+    "word": "y",
+    "translation": "and"
+  },
+  {
+    "rank": 9,
+    "word": "en",
+    "translation": "in, on"
+  },
+  {
+    "rank": 10,
+    "word": "haber",
+    "translation": "to have (auxiliary); there is, there are"
+  },
+  {
+    "rank": 11,
+    "word": "lo",
+    "translation": "it, him; the (neuter)"
+  },
+  {
+    "rank": 12,
+    "word": "un",
+    "translation": "a, an"
+  },
+  {
+    "rank": 13,
+    "word": "por",
+    "translation": "for, by, through"
+  },
+  {
+    "rank": 14,
+    "word": "me",
+    "translation": "me, myself"
+  },
+  {
+    "rank": 15,
+    "word": "qué",
+    "translation": "what; how"
+  },
+  {
+    "rank": 16,
+    "word": "estar",
+    "translation": "to be (state, location)"
+  },
+  {
+    "rank": 17,
+    "word": "una",
+    "translation": "a, an (feminine)"
+  },
+  {
+    "rank": 18,
+    "word": "te",
+    "translation": "you, yourself"
+  },
+  {
+    "rank": 19,
+    "word": "se",
+    "translation": "oneself, himself, themselves"
+  },
+  {
+    "rank": 20,
+    "word": "los",
+    "translation": "the (masculine plural); them"
+  },
+  {
+    "rank": 21,
+    "word": "con",
+    "translation": "with"
+  },
+  {
+    "rank": 22,
+    "word": "para",
+    "translation": "for, in order to"
+  },
+  {
+    "rank": 23,
+    "word": "mi",
+    "translation": "my"
+  },
+  {
+    "rank": 24,
+    "word": "tener",
+    "translation": "to have"
+  },
+  {
+    "rank": 25,
+    "word": "sí",
+    "translation": "yes"
+  },
+  {
+    "rank": 26,
+    "word": "como",
+    "translation": "as, like"
+  },
+  {
+    "rank": 27,
+    "word": "pero",
+    "translation": "but"
+  },
+  {
+    "rank": 28,
+    "word": "yo",
+    "translation": "I"
+  },
+  {
+    "rank": 29,
+    "word": "su",
+    "translation": "his, her, your, their"
+  },
+  {
+    "rank": 30,
+    "word": "hacer",
+    "translation": "to do, to make"
+  },
+  {
+    "rank": 31,
+    "word": "si",
+    "translation": "if, whether"
+  },
+  {
+    "rank": 32,
+    "word": "las",
+    "translation": "the (feminine plural); them"
+  },
+  {
+    "rank": 33,
+    "word": "ir",
+    "translation": "to go"
+  },
+  {
+    "rank": 34,
+    "word": "bien",
+    "translation": "well, fine"
+  },
+  {
+    "rank": 35,
+    "word": "eso",
+    "translation": "that"
+  },
+  {
+    "rank": 36,
+    "word": "poder",
+    "translation": "to be able, can; power (noun)"
+  },
+  {
+    "rank": 37,
+    "word": "tu",
+    "translation": "your"
+  },
+  {
+    "rank": 38,
+    "word": "esto",
+    "translation": "this"
+  },
+  {
+    "rank": 39,
+    "word": "más",
+    "translation": "more, most"
+  },
+  {
+    "rank": 40,
+    "word": "aquí",
+    "translation": "here"
+  },
+  {
+    "rank": 41,
+    "word": "querer",
+    "translation": "to want, to love"
+  },
+  {
+    "rank": 42,
+    "word": "muy",
+    "translation": "very"
+  },
+  {
+    "rank": 43,
+    "word": "él",
+    "translation": "he, him"
+  },
+  {
+    "rank": 44,
+    "word": "ya",
+    "translation": "already, now"
+  },
+  {
+    "rank": 45,
+    "word": "saber",
+    "translation": "to know"
+  },
+  {
+    "rank": 46,
+    "word": "decir",
+    "translation": "to say, to tell"
+  },
+  {
+    "rank": 47,
+    "word": "todo",
+    "translation": "all, every; everything"
+  },
+  {
+    "rank": 48,
+    "word": "ver",
+    "translation": "to see"
+  },
+  {
+    "rank": 49,
+    "word": "del",
+    "translation": "of the (contraction of de + el)"
+  },
+  {
+    "rank": 50,
+    "word": "algo",
+    "translation": "something"
+  },
+  {
+    "rank": 51,
+    "word": "cuando",
+    "translation": "when"
+  },
+  {
+    "rank": 52,
+    "word": "usted",
+    "translation": "you (formal)"
+  },
+  {
+    "rank": 53,
+    "word": "ahora",
+    "translation": "now"
+  },
+  {
+    "rank": 54,
+    "word": "al",
+    "translation": "to the (contraction of a + el)"
+  },
+  {
+    "rank": 55,
+    "word": "mí",
+    "translation": "me (after prepositions)"
+  },
+  {
+    "rank": 56,
+    "word": "nada",
+    "translation": "nothing"
+  },
+  {
+    "rank": 57,
+    "word": "así",
+    "translation": "like this, so"
+  },
+  {
+    "rank": 58,
+    "word": "dar",
+    "translation": "to give"
+  },
+  {
+    "rank": 59,
+    "word": "cómo",
+    "translation": "how"
+  },
+  {
+    "rank": 60,
+    "word": "tú",
+    "translation": "you (informal)"
+  },
+  {
+    "rank": 61,
+    "word": "este",
+    "translation": "this"
+  },
+  {
+    "rank": 62,
+    "word": "hola",
+    "translation": "hello, hi"
+  },
+  {
+    "rank": 63,
+    "word": "venir",
+    "translation": "to come"
+  },
+  {
+    "rank": 64,
+    "word": "gracias",
+    "translation": "thanks, thank you"
+  },
+  {
+    "rank": 65,
+    "word": "ese",
+    "translation": "that"
+  },
+  {
+    "rank": 66,
+    "word": "pasar",
+    "translation": "to pass, to happen"
+  },
+  {
+    "rank": 67,
+    "word": "o",
+    "translation": "or"
+  },
+  {
+    "rank": 68,
+    "word": "le",
+    "translation": "him, her, you (indirect object)"
+  },
+  {
+    "rank": 69,
+    "word": "sé",
+    "translation": "I know (from saber); be (imperative of ser)"
+  },
+  {
+    "rank": 70,
+    "word": "bueno",
+    "translation": "good; well, okay"
+  },
+  {
+    "rank": 71,
+    "word": "poco",
+    "translation": "little, not much; few"
+  },
+  {
+    "rank": 72,
+    "word": "creer",
+    "translation": "to believe, to think"
+  },
+  {
+    "rank": 73,
+    "word": "entonces",
+    "translation": "then, so"
+  },
+  {
+    "rank": 74,
+    "word": "mucho",
+    "translation": "much, a lot"
+  },
+  {
+    "rank": 75,
+    "word": "llamar",
+    "translation": "to call"
+  },
+  {
+    "rank": 76,
+    "word": "hablar",
+    "translation": "to speak, to talk"
+  },
+  {
+    "rank": 77,
+    "word": "favor",
+    "translation": "favor (por favor: please)"
+  },
+  {
+    "rank": 78,
+    "word": "casa",
+    "translation": "house, home"
+  },
+  {
+    "rank": 79,
+    "word": "quién",
+    "translation": "who (question)"
+  },
+  {
+    "rank": 80,
+    "word": "día",
+    "translation": "day"
+  },
+  {
+    "rank": 81,
+    "word": "solo",
+    "translation": "only, just; alone"
+  },
+  {
+    "rank": 82,
+    "word": "nos",
+    "translation": "us, ourselves"
+  },
+  {
+    "rank": 83,
+    "word": "tiempo",
+    "translation": "time; weather"
+  },
+  {
+    "rank": 84,
+    "word": "mirar",
+    "translation": "to look at, to watch"
+  },
+  {
+    "rank": 85,
+    "word": "ella",
+    "translation": "she, her"
+  },
+  {
+    "rank": 86,
+    "word": "dos",
+    "translation": "two"
+  },
+  {
+    "rank": 87,
+    "word": "señor",
+    "translation": "sir, mister, gentleman"
+  },
+  {
+    "rank": 88,
+    "word": "también",
+    "translation": "also, too"
+  },
+  {
+    "rank": 89,
+    "word": "vida",
+    "translation": "life"
+  },
+  {
+    "rank": 90,
+    "word": "hasta",
+    "translation": "until, up to; even"
+  },
+  {
+    "rank": 91,
+    "word": "desde",
+    "translation": "from, since"
+  },
+  {
+    "rank": 92,
+    "word": "verdad",
+    "translation": "truth; right?"
+  },
+  {
+    "rank": 93,
+    "word": "porque",
+    "translation": "because"
+  },
+  {
+    "rank": 94,
+    "word": "salir",
+    "translation": "to go out, to leave"
+  },
+  {
+    "rank": 95,
+    "word": "cosa",
+    "translation": "thing"
+  },
+  {
+    "rank": 96,
+    "word": "tan",
+    "translation": "so, such"
+  },
+  {
+    "rank": 97,
+    "word": "hombre",
+    "translation": "man"
+  },
+  {
+    "rank": 98,
+    "word": "nunca",
+    "translation": "never"
+  },
+  {
+    "rank": 99,
+    "word": "dónde",
+    "translation": "where (question)"
+  },
+  {
+    "rank": 100,
+    "word": "buscar",
+    "translation": "to look for, to search"
+  },
+  {
+    "rank": 101,
+    "word": "seguro",
+    "translation": "sure, safe; insurance"
+  },
+  {
+    "rank": 102,
+    "word": "año",
+    "translation": "year"
+  },
+  {
+    "rank": 103,
+    "word": "vez",
+    "translation": "time, occasion"
+  },
+  {
+    "rank": 104,
+    "word": "pues",
+    "translation": "well, then"
+  },
+  {
+    "rank": 105,
+    "word": "ni",
+    "translation": "nor, not even"
+  },
+  {
+    "rank": 106,
+    "word": "sin",
+    "translation": "without"
+  },
+  {
+    "rank": 107,
+    "word": "sobre",
+    "translation": "on, about; envelope"
+  },
+  {
+    "rank": 108,
+    "word": "dejar",
+    "translation": "to leave, to let"
+  },
+  {
+    "rank": 109,
+    "word": "grande",
+    "translation": "big, large"
+  },
+  {
+    "rank": 110,
+    "word": "necesitar",
+    "translation": "to need"
+  },
+  {
+    "rank": 111,
+    "word": "mismo",
+    "translation": "same; -self"
+  },
+  {
+    "rank": 112,
+    "word": "siempre",
+    "translation": "always"
+  },
+  {
+    "rank": 113,
+    "word": "menos",
+    "translation": "less; least; minus"
+  },
+  {
+    "rank": 114,
+    "word": "noche",
+    "translation": "night"
+  },
+  {
+    "rank": 115,
+    "word": "momento",
+    "translation": "moment"
+  },
+  {
+    "rank": 116,
+    "word": "tomar",
+    "translation": "to take, to drink"
+  },
+  {
+    "rank": 117,
+    "word": "esperar",
+    "translation": "to wait, to hope"
+  },
+  {
+    "rank": 118,
+    "word": "encontrar",
+    "translation": "to find"
+  },
+  {
+    "rank": 119,
+    "word": "morir",
+    "translation": "to die"
+  },
+  {
+    "rank": 120,
+    "word": "gente",
+    "translation": "people"
+  },
+  {
+    "rank": 121,
+    "word": "lugar",
+    "translation": "place"
+  },
+  {
+    "rank": 122,
+    "word": "alguien",
+    "translation": "someone, somebody"
+  },
+  {
+    "rank": 123,
+    "word": "hora",
+    "translation": "hour, time"
+  },
+  {
+    "rank": 124,
+    "word": "mundo",
+    "translation": "world"
+  },
+  {
+    "rank": 125,
+    "word": "volver",
+    "translation": "to return, to come back"
+  },
+  {
+    "rank": 126,
+    "word": "nadie",
+    "translation": "nobody, no one"
+  },
+  {
+    "rank": 127,
+    "word": "conocer",
+    "translation": "to know (people, places), to meet"
+  },
+  {
+    "rank": 128,
+    "word": "pensar",
+    "translation": "to think"
+  },
+  {
+    "rank": 129,
+    "word": "mejor",
+    "translation": "better, best"
+  },
+  {
+    "rank": 130,
+    "word": "padre",
+    "translation": "father"
+  },
+  {
+    "rank": 131,
+    "word": "trabajar",
+    "translation": "to work"
+  },
+  {
+    "rank": 132,
+    "word": "quien",
+    "translation": "who, whom (relative)"
+  },
+  {
+    "rank": 133,
+    "word": "amigo",
+    "translation": "friend"
+  },
+  {
+    "rank": 134,
+    "word": "después",
+    "translation": "after, afterwards"
+  },
+  {
+    "rank": 135,
+    "word": "donde",
+    "translation": "where (relative)"
+  },
+  {
+    "rank": 136,
+    "word": "parecer",
+    "translation": "to seem, to look like"
+  },
+  {
+    "rank": 137,
+    "word": "mamá",
+    "translation": "mom, mommy"
+  },
+  {
+    "rank": 138,
+    "word": "antes",
+    "translation": "before, earlier"
+  },
+  {
+    "rank": 139,
+    "word": "importar",
+    "translation": "to matter; to import"
+  },
+  {
+    "rank": 140,
+    "word": "ayudar",
+    "translation": "to help"
+  },
+  {
+    "rank": 141,
+    "word": "tres",
+    "translation": "three"
+  },
+  {
+    "rank": 142,
+    "word": "vivir",
+    "translation": "to live"
+  },
+  {
+    "rank": 143,
+    "word": "problema",
+    "translation": "problem"
+  },
+  {
+    "rank": 144,
+    "word": "les",
+    "translation": "them, you (indirect object plural)"
+  },
+  {
+    "rank": 145,
+    "word": "deber",
+    "translation": "must, should; to owe"
+  },
+  {
+    "rank": 146,
+    "word": "hijo",
+    "translation": "son, child"
+  },
+  {
+    "rank": 147,
+    "word": "otro",
+    "translation": "other, another"
+  },
+  {
+    "rank": 148,
+    "word": "nombre",
+    "translation": "name"
+  },
+  {
+    "rank": 149,
+    "word": "mujer",
+    "translation": "woman, wife"
+  },
+  {
+    "rank": 150,
+    "word": "hoy",
+    "translation": "today"
+  },
+  {
+    "rank": 151,
+    "word": "chico",
+    "translation": "boy, kid; small"
+  },
+  {
+    "rank": 152,
+    "word": "caso",
+    "translation": "case"
+  },
+  {
+    "rank": 153,
+    "word": "oír",
+    "translation": "to hear"
+  },
+  {
+    "rank": 154,
+    "word": "idea",
+    "translation": "idea"
+  },
+  {
+    "rank": 155,
+    "word": "ahí",
+    "translation": "there"
+  },
+  {
+    "rank": 156,
+    "word": "cuándo",
+    "translation": "when (question)"
+  },
+  {
+    "rank": 157,
+    "word": "dinero",
+    "translation": "money"
+  },
+  {
+    "rank": 158,
+    "word": "casi",
+    "translation": "almost"
+  },
+  {
+    "rank": 159,
+    "word": "sentir",
+    "translation": "to feel; to be sorry"
+  },
+  {
+    "rank": 160,
+    "word": "papá",
+    "translation": "dad, daddy"
+  },
+  {
+    "rank": 161,
+    "word": "puerta",
+    "translation": "door"
+  },
+  {
+    "rank": 162,
+    "word": "forma",
+    "translation": "form, way, shape"
+  },
+  {
+    "rank": 163,
+    "word": "ellos",
+    "translation": "they, them"
+  },
+  {
+    "rank": 164,
+    "word": "tal",
+    "translation": "such (qué tal: how are you)"
+  },
+  {
+    "rank": 165,
+    "word": "llegar",
+    "translation": "to arrive"
+  },
+  {
+    "rank": 166,
+    "word": "entrar",
+    "translation": "to enter, to go in"
+  },
+  {
+    "rank": 167,
+    "word": "tarde",
+    "translation": "late; afternoon"
+  },
+  {
+    "rank": 168,
+    "word": "malo",
+    "translation": "bad"
+  },
+  {
+    "rank": 169,
+    "word": "quedar",
+    "translation": "to stay, to remain"
+  },
+  {
+    "rank": 170,
+    "word": "escuchar",
+    "translation": "to listen"
+  },
+  {
+    "rank": 171,
+    "word": "poner",
+    "translation": "to put, to place"
+  },
+  {
+    "rank": 172,
+    "word": "hecho",
+    "translation": "fact, deed; done"
+  },
+  {
+    "rank": 173,
+    "word": "razón",
+    "translation": "reason"
+  },
+  {
+    "rank": 174,
+    "word": "seguir",
+    "translation": "to follow, to continue"
+  },
+  {
+    "rank": 175,
+    "word": "tipo",
+    "translation": "type, kind; guy"
+  },
+  {
+    "rank": 176,
+    "word": "cuenta",
+    "translation": "bill, account (darse cuenta: to realize)"
+  },
+  {
+    "rank": 177,
+    "word": "madre",
+    "translation": "mother"
+  },
+  {
+    "rank": 178,
+    "word": "cierto",
+    "translation": "true, certain"
+  },
+  {
+    "rank": 179,
+    "word": "aunque",
+    "translation": "although, even though"
+  },
+  {
+    "rank": 180,
+    "word": "nosotros",
+    "translation": "we, us"
+  },
+  {
+    "rank": 181,
+    "word": "agua",
+    "translation": "water"
+  },
+  {
+    "rank": 182,
+    "word": "fácil",
+    "translation": "easy"
+  },
+  {
+    "rank": 183,
+    "word": "luego",
+    "translation": "later, then"
+  },
+  {
+    "rank": 184,
+    "word": "manera",
+    "translation": "way, manner"
+  },
+  {
+    "rank": 185,
+    "word": "contar",
+    "translation": "to count; to tell"
+  },
+  {
+    "rank": 186,
+    "word": "ustedes",
+    "translation": "you (plural)"
+  },
+  {
+    "rank": 187,
+    "word": "jugar",
+    "translation": "to play"
+  },
+  {
+    "rank": 188,
+    "word": "punto",
+    "translation": "point, dot"
+  },
+  {
+    "rank": 189,
+    "word": "mano",
+    "translation": "hand"
+  },
+  {
+    "rank": 190,
+    "word": "corazón",
+    "translation": "heart"
+  },
+  {
+    "rank": 191,
+    "word": "hermano",
+    "translation": "brother"
+  },
+  {
+    "rank": 192,
+    "word": "perder",
+    "translation": "to lose"
+  },
+  {
+    "rank": 193,
+    "word": "cada",
+    "translation": "each, every"
+  },
+  {
+    "rank": 194,
+    "word": "historia",
+    "translation": "story, history"
+  },
+  {
+    "rank": 195,
+    "word": "país",
+    "translation": "country"
+  },
+  {
+    "rank": 196,
+    "word": "último",
+    "translation": "last, final"
+  },
+  {
+    "rank": 197,
+    "word": "alguno",
+    "translation": "some, any"
+  },
+  {
+    "rank": 198,
+    "word": "empezar",
+    "translation": "to begin, to start"
+  },
+  {
+    "rank": 199,
+    "word": "minuto",
+    "translation": "minute"
+  },
+  {
+    "rank": 200,
+    "word": "claro",
+    "translation": "clear; of course"
+  },
+  {
+    "rank": 201,
+    "word": "ciudad",
+    "translation": "city"
+  },
+  {
+    "rank": 202,
+    "word": "policía",
+    "translation": "police; police officer"
+  },
+  {
+    "rank": 203,
+    "word": "llevar",
+    "translation": "to carry, to take"
+  },
+  {
+    "rank": 204,
+    "word": "comer",
+    "translation": "to eat"
+  },
+  {
+    "rank": 205,
+    "word": "junto",
+    "translation": "together; next to"
+  },
+  {
+    "rank": 206,
+    "word": "pronto",
+    "translation": "soon"
+  },
+  {
+    "rank": 207,
+    "word": "acabar",
+    "translation": "to finish, to end"
+  },
+  {
+    "rank": 208,
+    "word": "preocupar",
+    "translation": "to worry"
+  },
+  {
+    "rank": 209,
+    "word": "servir",
+    "translation": "to serve, to be useful"
+  },
+  {
+    "rank": 210,
+    "word": "niño",
+    "translation": "child, boy"
+  },
+  {
+    "rank": 211,
+    "word": "recordar",
+    "translation": "to remember"
+  },
+  {
+    "rank": 212,
+    "word": "amor",
+    "translation": "love"
+  },
+  {
+    "rank": 213,
+    "word": "nuevo",
+    "translation": "new"
+  },
+  {
+    "rank": 214,
+    "word": "cinco",
+    "translation": "five"
+  },
+  {
+    "rank": 215,
+    "word": "entender",
+    "translation": "to understand"
+  },
+  {
+    "rank": 216,
+    "word": "pequeño",
+    "translation": "small, little"
+  },
+  {
+    "rank": 217,
+    "word": "allí",
+    "translation": "there"
+  },
+  {
+    "rank": 218,
+    "word": "mientras",
+    "translation": "while"
+  },
+  {
+    "rank": 219,
+    "word": "cabeza",
+    "translation": "head"
+  },
+  {
+    "rank": 220,
+    "word": "ojo",
+    "translation": "eye"
+  },
+  {
+    "rank": 221,
+    "word": "palabra",
+    "translation": "word"
+  },
+  {
+    "rank": 222,
+    "word": "coche",
+    "translation": "car"
+  },
+  {
+    "rank": 223,
+    "word": "cambiar",
+    "translation": "to change"
+  },
+  {
+    "rank": 224,
+    "word": "primero",
+    "translation": "first"
+  },
+  {
+    "rank": 225,
+    "word": "demasiado",
+    "translation": "too much, too"
+  },
+  {
+    "rank": 226,
+    "word": "pedir",
+    "translation": "to ask for, to request"
+  },
+  {
+    "rank": 227,
+    "word": "semana",
+    "translation": "week"
+  },
+  {
+    "rank": 228,
+    "word": "mal",
+    "translation": "badly; evil"
+  },
+  {
+    "rank": 229,
+    "word": "bebé",
+    "translation": "baby"
+  },
+  {
+    "rank": 230,
+    "word": "cariño",
+    "translation": "darling; affection"
+  },
+  {
+    "rank": 231,
+    "word": "nuestro",
+    "translation": "our"
+  },
+  {
+    "rank": 232,
+    "word": "arriba",
+    "translation": "up, above"
+  },
+  {
+    "rank": 233,
+    "word": "suerte",
+    "translation": "luck"
+  },
+  {
+    "rank": 234,
+    "word": "usar",
+    "translation": "to use"
+  },
+  {
+    "rank": 235,
+    "word": "escuela",
+    "translation": "school"
+  },
+  {
+    "rank": 236,
+    "word": "medio",
+    "translation": "half, middle; means"
+  },
+  {
+    "rank": 237,
+    "word": "matar",
+    "translation": "to kill"
+  },
+  {
+    "rank": 238,
+    "word": "parte",
+    "translation": "part"
+  },
+  {
+    "rank": 239,
+    "word": "igual",
+    "translation": "equal, same; anyway"
+  },
+  {
+    "rank": 240,
+    "word": "viejo",
+    "translation": "old; old man"
+  },
+  {
+    "rank": 241,
+    "word": "joven",
+    "translation": "young; young person"
+  },
+  {
+    "rank": 242,
+    "word": "dormir",
+    "translation": "to sleep"
+  },
+  {
+    "rank": 243,
+    "word": "tanto",
+    "translation": "so much (tanto como: as much as)"
+  },
+  {
+    "rank": 244,
+    "word": "cuatro",
+    "translation": "four"
+  },
+  {
+    "rank": 245,
+    "word": "número",
+    "translation": "number"
+  },
+  {
+    "rank": 246,
+    "word": "señora",
+    "translation": "madam, lady, Mrs."
+  },
+  {
+    "rank": 247,
+    "word": "quizás",
+    "translation": "maybe, perhaps"
+  },
+  {
+    "rank": 248,
+    "word": "doctor",
+    "translation": "doctor"
+  },
+  {
+    "rank": 249,
+    "word": "par",
+    "translation": "pair, couple"
+  },
+  {
+    "rank": 250,
+    "word": "muerte",
+    "translation": "death"
+  },
+  {
+    "rank": 251,
+    "word": "abrir",
+    "translation": "to open"
+  },
+  {
+    "rank": 252,
+    "word": "supuesto",
+    "translation": "supposed (por supuesto: of course)"
+  },
+  {
+    "rank": 253,
+    "word": "preguntar",
+    "translation": "to ask (a question)"
+  },
+  {
+    "rank": 254,
+    "word": "mañana",
+    "translation": "tomorrow; morning"
+  },
+  {
+    "rank": 255,
+    "word": "dios",
+    "translation": "god"
+  },
+  {
+    "rank": 256,
+    "word": "gustar",
+    "translation": "to like, to be pleasing"
+  },
+  {
+    "rank": 257,
+    "word": "cuánto",
+    "translation": "how much, how many"
+  },
+  {
+    "rank": 258,
+    "word": "tratar",
+    "translation": "to try, to treat"
+  },
+  {
+    "rank": 259,
+    "word": "seis",
+    "translation": "six"
+  },
+  {
+    "rank": 260,
+    "word": "camino",
+    "translation": "road, way"
+  },
+  {
+    "rank": 261,
+    "word": "persona",
+    "translation": "person"
+  },
+  {
+    "rank": 262,
+    "word": "bonito",
+    "translation": "pretty, nice"
+  },
+  {
+    "rank": 263,
+    "word": "conmigo",
+    "translation": "with me"
+  },
+  {
+    "rank": 264,
+    "word": "fuerte",
+    "translation": "strong; loud"
+  },
+  {
+    "rank": 265,
+    "word": "cerca",
+    "translation": "near, close"
+  },
+  {
+    "rank": 266,
+    "word": "contigo",
+    "translation": "with you"
+  },
+  {
+    "rank": 267,
+    "word": "ganar",
+    "translation": "to win, to earn"
+  },
+  {
+    "rank": 268,
+    "word": "comprar",
+    "translation": "to buy"
+  },
+  {
+    "rank": 269,
+    "word": "entre",
+    "translation": "between, among"
+  },
+  {
+    "rank": 270,
+    "word": "terminar",
+    "translation": "to finish, to end"
+  },
+  {
+    "rank": 271,
+    "word": "sacar",
+    "translation": "to take out, to get"
+  },
+  {
+    "rank": 272,
+    "word": "loco",
+    "translation": "crazy"
+  },
+  {
+    "rank": 273,
+    "word": "lado",
+    "translation": "side"
+  },
+  {
+    "rank": 274,
+    "word": "realmente",
+    "translation": "really"
+  },
+  {
+    "rank": 275,
+    "word": "foto",
+    "translation": "photo"
+  },
+  {
+    "rank": 276,
+    "word": "además",
+    "translation": "besides, in addition"
+  },
+  {
+    "rank": 277,
+    "word": "regresar",
+    "translation": "to return, to go back"
+  },
+  {
+    "rank": 278,
+    "word": "leer",
+    "translation": "to read"
+  },
+  {
+    "rank": 279,
+    "word": "mes",
+    "translation": "month"
+  },
+  {
+    "rank": 280,
+    "word": "fiesta",
+    "translation": "party"
+  },
+  {
+    "rank": 281,
+    "word": "muchacho",
+    "translation": "boy, lad"
+  },
+  {
+    "rank": 282,
+    "word": "pagar",
+    "translation": "to pay"
+  },
+  {
+    "rank": 283,
+    "word": "cuarto",
+    "translation": "room; fourth"
+  },
+  {
+    "rank": 284,
+    "word": "conseguir",
+    "translation": "to get, to obtain"
+  },
+  {
+    "rank": 285,
+    "word": "durante",
+    "translation": "during"
+  },
+  {
+    "rank": 286,
+    "word": "luz",
+    "translation": "light"
+  },
+  {
+    "rank": 287,
+    "word": "alto",
+    "translation": "tall, high"
+  },
+  {
+    "rank": 288,
+    "word": "clase",
+    "translation": "class, kind"
+  },
+  {
+    "rank": 289,
+    "word": "baño",
+    "translation": "bathroom, bath"
+  },
+  {
+    "rank": 290,
+    "word": "todavía",
+    "translation": "still, yet"
+  },
+  {
+    "rank": 291,
+    "word": "significar",
+    "translation": "to mean"
+  },
+  {
+    "rank": 292,
+    "word": "llorar",
+    "translation": "to cry"
+  },
+  {
+    "rank": 293,
+    "word": "dentro",
+    "translation": "inside"
+  },
+  {
+    "rank": 294,
+    "word": "ti",
+    "translation": "you (after prepositions)"
+  },
+  {
+    "rank": 295,
+    "word": "perdón",
+    "translation": "sorry, pardon"
+  },
+  {
+    "rank": 296,
+    "word": "caer",
+    "translation": "to fall"
+  },
+  {
+    "rank": 297,
+    "word": "información",
+    "translation": "information"
+  },
+  {
+    "rank": 298,
+    "word": "plan",
+    "translation": "plan"
+  },
+  {
+    "rank": 299,
+    "word": "jefe",
+    "translation": "boss, chief"
+  },
+  {
+    "rank": 300,
+    "word": "cuerpo",
+    "translation": "body"
+  },
+  {
+    "rank": 301,
+    "word": "sangre",
+    "translation": "blood"
+  },
+  {
+    "rank": 302,
+    "word": "juego",
+    "translation": "game"
+  },
+  {
+    "rank": 303,
+    "word": "fuera",
+    "translation": "outside, out"
+  },
+  {
+    "rank": 304,
+    "word": "secreto",
+    "translation": "secret"
+  },
+  {
+    "rank": 305,
+    "word": "aún",
+    "translation": "still, yet"
+  },
+  {
+    "rank": 306,
+    "word": "escribir",
+    "translation": "to write"
+  },
+  {
+    "rank": 307,
+    "word": "posible",
+    "translation": "possible"
+  },
+  {
+    "rank": 308,
+    "word": "tierra",
+    "translation": "earth, land"
+  },
+  {
+    "rank": 309,
+    "word": "pena",
+    "translation": "pity, sorrow (vale la pena: it is worth it)"
+  },
+  {
+    "rank": 310,
+    "word": "importante",
+    "translation": "important"
+  },
+  {
+    "rank": 311,
+    "word": "acuerdo",
+    "translation": "agreement (de acuerdo: okay)"
+  },
+  {
+    "rank": 312,
+    "word": "rápido",
+    "translation": "fast, quick"
+  },
+  {
+    "rank": 313,
+    "word": "difícil",
+    "translation": "difficult, hard"
+  },
+  {
+    "rank": 314,
+    "word": "miedo",
+    "translation": "fear"
+  },
+  {
+    "rank": 315,
+    "word": "ayuda",
+    "translation": "help, aid"
+  },
+  {
+    "rank": 316,
+    "word": "esposa",
+    "translation": "wife"
+  },
+  {
+    "rank": 317,
+    "word": "feliz",
+    "translation": "happy"
+  },
+  {
+    "rank": 318,
+    "word": "listo",
+    "translation": "ready; clever"
+  },
+  {
+    "rank": 319,
+    "word": "música",
+    "translation": "music"
+  },
+  {
+    "rank": 320,
+    "word": "correr",
+    "translation": "to run"
+  },
+  {
+    "rank": 321,
+    "word": "extraño",
+    "translation": "strange, weird"
+  },
+  {
+    "rank": 322,
+    "word": "perfecto",
+    "translation": "perfect"
+  },
+  {
+    "rank": 323,
+    "word": "maldito",
+    "translation": "damn, cursed"
+  },
+  {
+    "rank": 324,
+    "word": "esposo",
+    "translation": "husband"
+  },
+  {
+    "rank": 325,
+    "word": "cielo",
+    "translation": "sky, heaven"
+  },
+  {
+    "rank": 326,
+    "word": "hotel",
+    "translation": "hotel"
+  },
+  {
+    "rank": 327,
+    "word": "pelear",
+    "translation": "to fight"
+  },
+  {
+    "rank": 328,
+    "word": "culpa",
+    "translation": "fault, blame"
+  },
+  {
+    "rank": 329,
+    "word": "idiota",
+    "translation": "idiot"
+  },
+  {
+    "rank": 330,
+    "word": "teléfono",
+    "translation": "telephone, phone"
+  },
+  {
+    "rank": 331,
+    "word": "propio",
+    "translation": "own"
+  },
+  {
+    "rank": 332,
+    "word": "humano",
+    "translation": "human"
+  },
+  {
+    "rank": 333,
+    "word": "error",
+    "translation": "error, mistake"
+  },
+  {
+    "rank": 334,
+    "word": "asunto",
+    "translation": "matter, affair"
+  },
+  {
+    "rank": 335,
+    "word": "vender",
+    "translation": "to sell"
+  },
+  {
+    "rank": 336,
+    "word": "cerrar",
+    "translation": "to close"
+  },
+  {
+    "rank": 337,
+    "word": "responder",
+    "translation": "to answer, to respond"
+  },
+  {
+    "rank": 338,
+    "word": "recibir",
+    "translation": "to receive"
+  },
+  {
+    "rank": 339,
+    "word": "doler",
+    "translation": "to hurt, to ache"
+  },
+  {
+    "rank": 340,
+    "word": "mostrar",
+    "translation": "to show"
+  },
+  {
+    "rank": 341,
+    "word": "aprender",
+    "translation": "to learn"
+  },
+  {
+    "rank": 342,
+    "word": "sueño",
+    "translation": "dream; sleep"
+  },
+  {
+    "rank": 343,
+    "word": "boca",
+    "translation": "mouth"
+  },
+  {
+    "rank": 344,
+    "word": "adiós",
+    "translation": "goodbye"
+  },
+  {
+    "rank": 345,
+    "word": "mentir",
+    "translation": "to lie"
+  },
+  {
+    "rank": 346,
+    "word": "pobre",
+    "translation": "poor"
+  },
+  {
+    "rank": 347,
+    "word": "negocio",
+    "translation": "business"
+  },
+  {
+    "rank": 348,
+    "word": "comenzar",
+    "translation": "to begin, to start"
+  },
+  {
+    "rank": 349,
+    "word": "caballo",
+    "translation": "horse"
+  },
+  {
+    "rank": 350,
+    "word": "pelo",
+    "translation": "hair"
+  },
+  {
+    "rank": 351,
+    "word": "sorpresa",
+    "translation": "surprise"
+  },
+  {
+    "rank": 352,
+    "word": "carta",
+    "translation": "letter, card"
+  },
+  {
+    "rank": 353,
+    "word": "ejemplo",
+    "translation": "example (por ejemplo: for example)"
+  },
+  {
+    "rank": 354,
+    "word": "hambre",
+    "translation": "hunger"
+  },
+  {
+    "rank": 355,
+    "word": "cara",
+    "translation": "face"
+  },
+  {
+    "rank": 356,
+    "word": "subir",
+    "translation": "to go up, to climb"
+  },
+  {
+    "rank": 357,
+    "word": "ninguno",
+    "translation": "none, not any"
+  },
+  {
+    "rank": 358,
+    "word": "aire",
+    "translation": "air"
+  },
+  {
+    "rank": 359,
+    "word": "azul",
+    "translation": "blue"
+  },
+  {
+    "rank": 360,
+    "word": "dulce",
+    "translation": "sweet"
+  },
+  {
+    "rank": 361,
+    "word": "contento",
+    "translation": "happy, glad"
+  },
+  {
+    "rank": 362,
+    "word": "llave",
+    "translation": "key"
+  },
+  {
+    "rank": 363,
+    "word": "reír",
+    "translation": "to laugh"
+  },
+  {
+    "rank": 364,
+    "word": "bajar",
+    "translation": "to go down, to lower"
+  },
+  {
+    "rank": 365,
+    "word": "solamente",
+    "translation": "only"
+  },
+  {
+    "rank": 366,
+    "word": "mesa",
+    "translation": "table"
+  },
+  {
+    "rank": 367,
+    "word": "seguridad",
+    "translation": "security, safety"
+  },
+  {
+    "rank": 368,
+    "word": "cámara",
+    "translation": "camera"
+  },
+  {
+    "rank": 369,
+    "word": "lindo",
+    "translation": "pretty, lovely"
+  },
+  {
+    "rank": 370,
+    "word": "rojo",
+    "translation": "red"
+  },
+  {
+    "rank": 371,
+    "word": "tampoco",
+    "translation": "neither, not either"
+  },
+  {
+    "rank": 372,
+    "word": "vuelta",
+    "translation": "turn, return; walk"
+  },
+  {
+    "rank": 373,
+    "word": "llamada",
+    "translation": "call"
+  },
+  {
+    "rank": 374,
+    "word": "golpe",
+    "translation": "blow, hit"
+  },
+  {
+    "rank": 375,
+    "word": "sentar",
+    "translation": "to sit (sentarse: to sit down)"
+  },
+  {
+    "rank": 376,
+    "word": "partido",
+    "translation": "match, game; (political) party"
+  },
+  {
+    "rank": 377,
+    "word": "estación",
+    "translation": "station; season"
+  },
+  {
+    "rank": 378,
+    "word": "cumpleaños",
+    "translation": "birthday"
+  },
+  {
+    "rank": 379,
+    "word": "gato",
+    "translation": "cat"
+  },
+  {
+    "rank": 380,
+    "word": "perro",
+    "translation": "dog"
+  },
+  {
+    "rank": 381,
+    "word": "general",
+    "translation": "general"
+  },
+  {
+    "rank": 382,
+    "word": "explicar",
+    "translation": "to explain"
+  },
+  {
+    "rank": 383,
+    "word": "oficina",
+    "translation": "office"
+  },
+  {
+    "rank": 384,
+    "word": "personal",
+    "translation": "personal; staff"
+  },
+  {
+    "rank": 385,
+    "word": "banco",
+    "translation": "bank; bench"
+  },
+  {
+    "rank": 386,
+    "word": "pareja",
+    "translation": "couple, partner"
+  },
+  {
+    "rank": 387,
+    "word": "grupo",
+    "translation": "group"
+  },
+  {
+    "rank": 388,
+    "word": "encantar",
+    "translation": "to delight (me encanta: I love it)"
+  },
+  {
+    "rank": 389,
+    "word": "ocurrir",
+    "translation": "to happen, to occur"
+  },
+  {
+    "rank": 390,
+    "word": "necesario",
+    "translation": "necessary"
+  },
+  {
+    "rank": 391,
+    "word": "bienvenido",
+    "translation": "welcome"
+  },
+  {
+    "rank": 392,
+    "word": "varios",
+    "translation": "several, various"
+  },
+  {
+    "rank": 393,
+    "word": "acompañar",
+    "translation": "to accompany"
+  },
+  {
+    "rank": 394,
+    "word": "preparar",
+    "translation": "to prepare"
+  },
+  {
+    "rank": 395,
+    "word": "especial",
+    "translation": "special"
+  },
+  {
+    "rank": 396,
+    "word": "salud",
+    "translation": "health (¡salud!: cheers)"
+  },
+  {
+    "rank": 397,
+    "word": "alegrar",
+    "translation": "to make happy (alegrarse: to be glad)"
+  },
+  {
+    "rank": 398,
+    "word": "hospital",
+    "translation": "hospital"
+  },
+  {
+    "rank": 399,
+    "word": "duro",
+    "translation": "hard, tough"
+  },
+  {
+    "rank": 400,
+    "word": "pie",
+    "translation": "foot"
+  },
+  {
+    "rank": 401,
+    "word": "tren",
+    "translation": "train"
+  },
+  {
+    "rank": 402,
+    "word": "disculpar",
+    "translation": "to excuse (disculpa: sorry)"
+  },
+  {
+    "rank": 403,
+    "word": "arma",
+    "translation": "weapon"
+  },
+  {
+    "rank": 404,
+    "word": "fin",
+    "translation": "end (por fin: finally)"
+  },
+  {
+    "rank": 405,
+    "word": "avión",
+    "translation": "airplane"
+  },
+  {
+    "rank": 406,
+    "word": "sonar",
+    "translation": "to sound, to ring"
+  },
+  {
+    "rank": 407,
+    "word": "gordo",
+    "translation": "fat"
+  },
+  {
+    "rank": 408,
+    "word": "suceder",
+    "translation": "to happen"
+  },
+  {
+    "rank": 409,
+    "word": "comida",
+    "translation": "food, meal"
+  },
+  {
+    "rank": 410,
+    "word": "olvidar",
+    "translation": "to forget"
+  },
+  {
+    "rank": 411,
+    "word": "calle",
+    "translation": "street"
+  },
+  {
+    "rank": 412,
+    "word": "pregunta",
+    "translation": "question"
+  },
+  {
+    "rank": 413,
+    "word": "traer",
+    "translation": "to bring"
+  },
+  {
+    "rank": 414,
+    "word": "trabajo",
+    "translation": "work, job"
+  },
+  {
+    "rank": 415,
+    "word": "tranquilo",
+    "translation": "calm, quiet (¡tranquilo!: relax)"
+  },
+  {
+    "rank": 416,
+    "word": "voz",
+    "translation": "voice"
+  },
+  {
+    "rank": 417,
+    "word": "familia",
+    "translation": "family"
+  },
+  {
+    "rank": 418,
+    "word": "echar",
+    "translation": "to throw; to miss (echar de menos)"
+  },
+  {
+    "rank": 419,
+    "word": "cuál",
+    "translation": "which, what (question)"
+  },
+  {
+    "rank": 420,
+    "word": "cuidado",
+    "translation": "care (¡cuidado!: watch out)"
+  },
+  {
+    "rank": 421,
+    "word": "siete",
+    "translation": "seven"
+  },
+  {
+    "rank": 422,
+    "word": "contra",
+    "translation": "against"
+  },
+  {
+    "rank": 423,
+    "word": "mentira",
+    "translation": "lie"
+  },
+  {
+    "rank": 424,
+    "word": "novio",
+    "translation": "boyfriend, fiancé (novia: girlfriend)"
+  },
+  {
+    "rank": 425,
+    "word": "fuego",
+    "translation": "fire"
+  },
+  {
+    "rank": 426,
+    "word": "cama",
+    "translation": "bed"
+  },
+  {
+    "rank": 427,
+    "word": "final",
+    "translation": "end, ending; final"
+  },
+  {
+    "rank": 428,
+    "word": "ocho",
+    "translation": "eight"
+  },
+  {
+    "rank": 429,
+    "word": "pasado",
+    "translation": "past; last (el año pasado: last year)"
+  },
+  {
+    "rank": 430,
+    "word": "muerto",
+    "translation": "dead"
+  },
+  {
+    "rank": 431,
+    "word": "dolor",
+    "translation": "pain"
+  },
+  {
+    "rank": 432,
+    "word": "médico",
+    "translation": "doctor, physician"
+  },
+  {
+    "rank": 433,
+    "word": "imposible",
+    "translation": "impossible"
+  },
+  {
+    "rank": 434,
+    "word": "salvar",
+    "translation": "to save, to rescue"
+  },
+  {
+    "rank": 435,
+    "word": "futuro",
+    "translation": "future"
+  },
+  {
+    "rank": 436,
+    "word": "guerra",
+    "translation": "war"
+  },
+  {
+    "rank": 437,
+    "word": "estudiar",
+    "translation": "to study"
+  },
+  {
+    "rank": 438,
+    "word": "normal",
+    "translation": "normal"
+  },
+  {
+    "rank": 439,
+    "word": "mar",
+    "translation": "sea"
+  },
+  {
+    "rank": 440,
+    "word": "diez",
+    "translation": "ten"
+  },
+  {
+    "rank": 441,
+    "word": "perdonar",
+    "translation": "to forgive"
+  },
+  {
+    "rank": 442,
+    "word": "casar",
+    "translation": "to marry (casarse: to get married)"
+  },
+  {
+    "rank": 443,
+    "word": "respuesta",
+    "translation": "answer, reply"
+  },
+  {
+    "rank": 444,
+    "word": "cualquiera",
+    "translation": "any, anyone"
+  },
+  {
+    "rank": 445,
+    "word": "beber",
+    "translation": "to drink"
+  },
+  {
+    "rank": 446,
+    "word": "abierto",
+    "translation": "open"
+  },
+  {
+    "rank": 447,
+    "word": "sol",
+    "translation": "sun"
+  },
+  {
+    "rank": 448,
+    "word": "equipo",
+    "translation": "team; equipment"
+  },
+  {
+    "rank": 449,
+    "word": "decidir",
+    "translation": "to decide"
+  },
+  {
+    "rank": 450,
+    "word": "vivo",
+    "translation": "alive; lively"
+  },
+  {
+    "rank": 451,
+    "word": "estúpido",
+    "translation": "stupid"
+  },
+  {
+    "rank": 452,
+    "word": "jamás",
+    "translation": "never (emphatic)"
+  },
+  {
+    "rank": 453,
+    "word": "nueve",
+    "translation": "nine"
+  },
+  {
+    "rank": 454,
+    "word": "caminar",
+    "translation": "to walk"
+  },
+  {
+    "rank": 455,
+    "word": "cambio",
+    "translation": "change"
+  },
+  {
+    "rank": 456,
+    "word": "raro",
+    "translation": "strange, rare"
+  },
+  {
+    "rank": 457,
+    "word": "increíble",
+    "translation": "incredible, amazing"
+  },
+  {
+    "rank": 458,
+    "word": "andar",
+    "translation": "to walk, to go"
+  },
+  {
+    "rank": 459,
+    "word": "hermoso",
+    "translation": "beautiful"
+  },
+  {
+    "rank": 460,
+    "word": "peligro",
+    "translation": "danger"
+  },
+  {
+    "rank": 461,
+    "word": "mensaje",
+    "translation": "message"
+  },
+  {
+    "rank": 462,
+    "word": "real",
+    "translation": "real; royal"
+  },
+  {
+    "rank": 463,
+    "word": "carne",
+    "translation": "meat"
+  },
+  {
+    "rank": 464,
+    "word": "meter",
+    "translation": "to put in, to insert"
+  },
+  {
+    "rank": 465,
+    "word": "serio",
+    "translation": "serious"
+  },
+  {
+    "rank": 466,
+    "word": "robar",
+    "translation": "to steal"
+  },
+  {
+    "rank": 467,
+    "word": "atención",
+    "translation": "attention"
+  },
+  {
+    "rank": 468,
+    "word": "parar",
+    "translation": "to stop"
+  },
+  {
+    "rank": 469,
+    "word": "libro",
+    "translation": "book"
+  },
+  {
+    "rank": 470,
+    "word": "película",
+    "translation": "movie, film"
+  },
+  {
+    "rank": 471,
+    "word": "tonto",
+    "translation": "silly, dumb"
+  },
+  {
+    "rank": 472,
+    "word": "rey",
+    "translation": "king"
+  },
+  {
+    "rank": 473,
+    "word": "detener",
+    "translation": "to stop, to arrest"
+  },
+  {
+    "rank": 474,
+    "word": "piso",
+    "translation": "floor; apartment (Spain)"
+  },
+  {
+    "rank": 475,
+    "word": "profesor",
+    "translation": "teacher, professor"
+  },
+  {
+    "rank": 476,
+    "word": "suelo",
+    "translation": "floor, ground"
+  },
+  {
+    "rank": 477,
+    "word": "volar",
+    "translation": "to fly"
+  },
+  {
+    "rank": 478,
+    "word": "prueba",
+    "translation": "test, proof"
+  },
+  {
+    "rank": 479,
+    "word": "hacia",
+    "translation": "toward"
+  },
+  {
+    "rank": 480,
+    "word": "oportunidad",
+    "translation": "opportunity, chance"
+  },
+  {
+    "rank": 481,
+    "word": "situación",
+    "translation": "situation"
+  },
+  {
+    "rank": 482,
+    "word": "escapar",
+    "translation": "to escape"
+  },
+  {
+    "rank": 483,
+    "word": "vino",
+    "translation": "wine"
+  },
+  {
+    "rank": 484,
+    "word": "ruido",
+    "translation": "noise"
+  },
+  {
+    "rank": 485,
+    "word": "silencio",
+    "translation": "silence"
+  },
+  {
+    "rank": 486,
+    "word": "barco",
+    "translation": "boat, ship"
+  },
+  {
+    "rank": 487,
+    "word": "pan",
+    "translation": "bread"
+  },
+  {
+    "rank": 488,
+    "word": "decisión",
+    "translation": "decision"
+  },
+  {
+    "rank": 489,
+    "word": "marido",
+    "translation": "husband"
+  },
+  {
+    "rank": 490,
+    "word": "río",
+    "translation": "river"
+  },
+  {
+    "rank": 491,
+    "word": "luna",
+    "translation": "moon"
+  },
+  {
+    "rank": 492,
+    "word": "regalo",
+    "translation": "gift, present"
+  },
+  {
+    "rank": 493,
+    "word": "besar",
+    "translation": "to kiss"
+  },
+  {
+    "rank": 494,
+    "word": "pistola",
+    "translation": "gun, pistol"
+  },
+  {
+    "rank": 495,
+    "word": "confiar",
+    "translation": "to trust"
+  },
+  {
+    "rank": 496,
+    "word": "sino",
+    "translation": "but rather"
+  },
+  {
+    "rank": 497,
+    "word": "habitación",
+    "translation": "room, bedroom"
+  },
+  {
+    "rank": 498,
+    "word": "disparar",
+    "translation": "to shoot"
+  },
+  {
+    "rank": 499,
+    "word": "estrella",
+    "translation": "star"
+  },
+  {
+    "rank": 500,
+    "word": "juez",
+    "translation": "judge"
+  },
+  {
+    "rank": 501,
+    "word": "cine",
+    "translation": "cinema, movies"
+  },
+  {
+    "rank": 502,
+    "word": "apenas",
+    "translation": "barely, hardly"
+  },
+  {
+    "rank": 503,
+    "word": "doce",
+    "translation": "twelve"
+  },
+  {
+    "rank": 504,
+    "word": "abogado",
+    "translation": "lawyer"
+  },
+  {
+    "rank": 505,
+    "word": "café",
+    "translation": "coffee; café"
+  },
+  {
+    "rank": 506,
+    "word": "campo",
+    "translation": "countryside, field"
+  },
+  {
+    "rank": 507,
+    "word": "cárcel",
+    "translation": "jail, prison"
+  },
+  {
+    "rank": 508,
+    "word": "cuidar",
+    "translation": "to take care of"
+  },
+  {
+    "rank": 509,
+    "word": "vale",
+    "translation": "okay (Spain)"
+  },
+  {
+    "rank": 510,
+    "word": "alma",
+    "translation": "soul"
+  },
+  {
+    "rank": 511,
+    "word": "frío",
+    "translation": "cold"
+  },
+  {
+    "rank": 512,
+    "word": "ventana",
+    "translation": "window"
+  },
+  {
+    "rank": 513,
+    "word": "según",
+    "translation": "according to"
+  },
+  {
+    "rank": 514,
+    "word": "desear",
+    "translation": "to wish, to desire"
+  },
+  {
+    "rank": 515,
+    "word": "ley",
+    "translation": "law"
+  },
+  {
+    "rank": 516,
+    "word": "visitar",
+    "translation": "to visit"
+  },
+  {
+    "rank": 517,
+    "word": "crimen",
+    "translation": "crime"
+  },
+  {
+    "rank": 518,
+    "word": "universidad",
+    "translation": "university"
+  },
+  {
+    "rank": 519,
+    "word": "leche",
+    "translation": "milk"
+  },
+  {
+    "rank": 520,
+    "word": "proteger",
+    "translation": "to protect"
+  },
+  {
+    "rank": 521,
+    "word": "sonreír",
+    "translation": "to smile"
+  },
+  {
+    "rank": 522,
+    "word": "señorita",
+    "translation": "miss, young lady"
+  },
+  {
+    "rank": 523,
+    "word": "esconder",
+    "translation": "to hide"
+  },
+  {
+    "rank": 524,
+    "word": "mitad",
+    "translation": "half"
+  },
+  {
+    "rank": 525,
+    "word": "principio",
+    "translation": "beginning; principle"
+  },
+  {
+    "rank": 526,
+    "word": "culpable",
+    "translation": "guilty"
+  },
+  {
+    "rank": 527,
+    "word": "caja",
+    "translation": "box"
+  },
+  {
+    "rank": 528,
+    "word": "nariz",
+    "translation": "nose"
+  },
+  {
+    "rank": 529,
+    "word": "elegir",
+    "translation": "to choose"
+  },
+  {
+    "rank": 530,
+    "word": "paz",
+    "translation": "peace"
+  },
+  {
+    "rank": 531,
+    "word": "orden",
+    "translation": "order"
+  },
+  {
+    "rank": 532,
+    "word": "cien",
+    "translation": "one hundred"
+  },
+  {
+    "rank": 533,
+    "word": "saltar",
+    "translation": "to jump"
+  },
+  {
+    "rank": 534,
+    "word": "nervioso",
+    "translation": "nervous"
+  },
+  {
+    "rank": 535,
+    "word": "triste",
+    "translation": "sad"
+  },
+  {
+    "rank": 536,
+    "word": "pierna",
+    "translation": "leg"
+  },
+  {
+    "rank": 537,
+    "word": "interesante",
+    "translation": "interesting"
+  },
+  {
+    "rank": 538,
+    "word": "sistema",
+    "translation": "system"
+  },
+  {
+    "rank": 539,
+    "word": "brazo",
+    "translation": "arm"
+  },
+  {
+    "rank": 540,
+    "word": "soldado",
+    "translation": "soldier"
+  },
+  {
+    "rank": 541,
+    "word": "sonrisa",
+    "translation": "smile"
+  },
+  {
+    "rank": 542,
+    "word": "conducir",
+    "translation": "to drive"
+  },
+  {
+    "rank": 543,
+    "word": "ánimo",
+    "translation": "spirit, mood (¡ánimo!: cheer up)"
+  },
+  {
+    "rank": 544,
+    "word": "pescado",
+    "translation": "fish (food)"
+  },
+  {
+    "rank": 545,
+    "word": "broma",
+    "translation": "joke"
+  },
+  {
+    "rank": 546,
+    "word": "odiar",
+    "translation": "to hate"
+  },
+  {
+    "rank": 547,
+    "word": "inteligente",
+    "translation": "intelligent"
+  },
+  {
+    "rank": 548,
+    "word": "centro",
+    "translation": "center, downtown"
+  },
+  {
+    "rank": 549,
+    "word": "servicio",
+    "translation": "service"
+  },
+  {
+    "rank": 550,
+    "word": "tío",
+    "translation": "uncle; guy (Spain)"
+  },
+  {
+    "rank": 551,
+    "word": "lluvia",
+    "translation": "rain"
+  },
+  {
+    "rank": 552,
+    "word": "piel",
+    "translation": "skin"
+  },
+  {
+    "rank": 553,
+    "word": "vecino",
+    "translation": "neighbor"
+  },
+  {
+    "rank": 554,
+    "word": "divertido",
+    "translation": "fun, funny"
+  },
+  {
+    "rank": 555,
+    "word": "mover",
+    "translation": "to move"
+  },
+  {
+    "rank": 556,
+    "word": "boda",
+    "translation": "wedding"
+  },
+  {
+    "rank": 557,
+    "word": "reina",
+    "translation": "queen"
+  },
+  {
+    "rank": 558,
+    "word": "nacer",
+    "translation": "to be born"
+  },
+  {
+    "rank": 559,
+    "word": "dedo",
+    "translation": "finger"
+  },
+  {
+    "rank": 560,
+    "word": "resto",
+    "translation": "rest, remainder"
+  },
+  {
+    "rank": 561,
+    "word": "tirar",
+    "translation": "to throw, to pull"
+  },
+  {
+    "rank": 562,
+    "word": "espalda",
+    "translation": "back (body)"
+  },
+  {
+    "rank": 563,
+    "word": "golpear",
+    "translation": "to hit, to knock"
+  },
+  {
+    "rank": 564,
+    "word": "maestro",
+    "translation": "teacher, master"
+  },
+  {
+    "rank": 565,
+    "word": "mierda",
+    "translation": "shit (vulgar)"
+  },
+  {
+    "rank": 566,
+    "word": "zapato",
+    "translation": "shoe"
+  },
+  {
+    "rank": 567,
+    "word": "ropa",
+    "translation": "clothes, clothing"
+  },
+  {
+    "rank": 568,
+    "word": "invitar",
+    "translation": "to invite"
+  },
+  {
+    "rank": 569,
+    "word": "tarjeta",
+    "translation": "card"
+  },
+  {
+    "rank": 570,
+    "word": "baile",
+    "translation": "dance"
+  },
+  {
+    "rank": 571,
+    "word": "bailar",
+    "translation": "to dance"
+  },
+  {
+    "rank": 572,
+    "word": "cantar",
+    "translation": "to sing"
+  },
+  {
+    "rank": 573,
+    "word": "canción",
+    "translation": "song"
+  },
+  {
+    "rank": 574,
+    "word": "prometer",
+    "translation": "to promise"
+  },
+  {
+    "rank": 575,
+    "word": "oro",
+    "translation": "gold"
+  },
+  {
+    "rank": 576,
+    "word": "viaje",
+    "translation": "trip, journey"
+  },
+  {
+    "rank": 577,
+    "word": "viajar",
+    "translation": "to travel"
+  },
+  {
+    "rank": 578,
+    "word": "isla",
+    "translation": "island"
+  },
+  {
+    "rank": 579,
+    "word": "pelota",
+    "translation": "ball"
+  },
+  {
+    "rank": 580,
+    "word": "enemigo",
+    "translation": "enemy"
+  },
+  {
+    "rank": 581,
+    "word": "plaza",
+    "translation": "square, plaza"
+  },
+  {
+    "rank": 582,
+    "word": "iglesia",
+    "translation": "church"
+  },
+  {
+    "rank": 583,
+    "word": "apartamento",
+    "translation": "apartment"
+  },
+  {
+    "rank": 584,
+    "word": "dueño",
+    "translation": "owner"
+  },
+  {
+    "rank": 585,
+    "word": "negro",
+    "translation": "black"
+  },
+  {
+    "rank": 586,
+    "word": "blanco",
+    "translation": "white"
+  },
+  {
+    "rank": 587,
+    "word": "verde",
+    "translation": "green"
+  },
+  {
+    "rank": 588,
+    "word": "comprender",
+    "translation": "to understand, to comprehend"
+  },
+  {
+    "rank": 589,
+    "word": "sábado",
+    "translation": "Saturday"
+  },
+  {
+    "rank": 590,
+    "word": "aeropuerto",
+    "translation": "airport"
+  },
+  {
+    "rank": 591,
+    "word": "domingo",
+    "translation": "Sunday"
+  },
+  {
+    "rank": 592,
+    "word": "estudiante",
+    "translation": "student"
+  },
+  {
+    "rank": 593,
+    "word": "empresa",
+    "translation": "company, business"
+  },
+  {
+    "rank": 594,
+    "word": "experiencia",
+    "translation": "experience"
+  },
+  {
+    "rank": 595,
+    "word": "chocolate",
+    "translation": "chocolate"
+  },
+  {
+    "rank": 596,
+    "word": "acordar",
+    "translation": "to agree (acordarse: to remember)"
+  },
+  {
+    "rank": 597,
+    "word": "cerdo",
+    "translation": "pig, pork"
+  },
+  {
+    "rank": 598,
+    "word": "caro",
+    "translation": "expensive"
+  },
+  {
+    "rank": 599,
+    "word": "fuerza",
+    "translation": "strength, force"
+  },
+  {
+    "rank": 600,
+    "word": "destino",
+    "translation": "destiny, destination"
+  },
+  {
+    "rank": 601,
+    "word": "pieza",
+    "translation": "piece, part"
+  },
+  {
+    "rank": 602,
+    "word": "flor",
+    "translation": "flower"
+  },
+  {
+    "rank": 603,
+    "word": "árbol",
+    "translation": "tree"
+  },
+  {
+    "rank": 604,
+    "word": "escena",
+    "translation": "scene"
+  },
+  {
+    "rank": 605,
+    "word": "sed",
+    "translation": "thirst"
+  },
+  {
+    "rank": 606,
+    "word": "montaña",
+    "translation": "mountain"
+  },
+  {
+    "rank": 607,
+    "word": "gobierno",
+    "translation": "government"
+  },
+  {
+    "rank": 608,
+    "word": "ayer",
+    "translation": "yesterday"
+  },
+  {
+    "rank": 609,
+    "word": "lejos",
+    "translation": "far, far away"
+  },
+  {
+    "rank": 610,
+    "word": "mío",
+    "translation": "mine"
+  },
+  {
+    "rank": 611,
+    "word": "allá",
+    "translation": "there, over there"
+  },
+  {
+    "rank": 612,
+    "word": "peor",
+    "translation": "worse, worst"
+  },
+  {
+    "rank": 613,
+    "word": "mayor",
+    "translation": "older, bigger; main"
+  },
+  {
+    "rank": 614,
+    "word": "color",
+    "translation": "color"
+  },
+  {
+    "rank": 615,
+    "word": "libre",
+    "translation": "free"
+  },
+  {
+    "rank": 616,
+    "word": "pueblo",
+    "translation": "town, village; people"
+  },
+  {
+    "rank": 617,
+    "word": "papel",
+    "translation": "paper; role"
+  },
+  {
+    "rank": 618,
+    "word": "costar",
+    "translation": "to cost"
+  },
+  {
+    "rank": 619,
+    "word": "faltar",
+    "translation": "to be missing, to lack"
+  },
+  {
+    "rank": 620,
+    "word": "único",
+    "translation": "only, unique"
+  },
+  {
+    "rank": 621,
+    "word": "aparecer",
+    "translation": "to appear"
+  },
+  {
+    "rank": 622,
+    "word": "cita",
+    "translation": "date, appointment"
+  },
+  {
+    "rank": 623,
+    "word": "largo",
+    "translation": "long"
+  },
+  {
+    "rank": 624,
+    "word": "playa",
+    "translation": "beach"
+  },
+  {
+    "rank": 625,
+    "word": "cansado",
+    "translation": "tired"
+  },
+  {
+    "rank": 626,
+    "word": "presidente",
+    "translation": "president"
+  },
+  {
+    "rank": 627,
+    "word": "recuerdo",
+    "translation": "memory, souvenir"
+  },
+  {
+    "rank": 628,
+    "word": "intentar",
+    "translation": "to try, to attempt"
+  },
+  {
+    "rank": 629,
+    "word": "bajo",
+    "translation": "under, below; short, low"
+  },
+  {
+    "rank": 630,
+    "word": "cumplir",
+    "translation": "to fulfill; to turn (an age)"
+  },
+  {
+    "rank": 631,
+    "word": "cocinar",
+    "translation": "to cook"
+  },
+  {
+    "rank": 632,
+    "word": "atrás",
+    "translation": "back, behind"
+  },
+  {
+    "rank": 633,
+    "word": "aceptar",
+    "translation": "to accept"
+  },
+  {
+    "rank": 634,
+    "word": "mente",
+    "translation": "mind"
+  },
+  {
+    "rank": 635,
+    "word": "probar",
+    "translation": "to try, to taste, to test"
+  },
+  {
+    "rank": 636,
+    "word": "tienda",
+    "translation": "store, shop"
+  },
+  {
+    "rank": 637,
+    "word": "mil",
+    "translation": "thousand"
+  },
+  {
+    "rank": 638,
+    "word": "tocar",
+    "translation": "to touch; to play (an instrument)"
+  },
+  {
+    "rank": 639,
+    "word": "deporte",
+    "translation": "sport"
+  },
+  {
+    "rank": 640,
+    "word": "levantar",
+    "translation": "to raise, to lift (levantarse: to get up)"
+  },
+  {
+    "rank": 641,
+    "word": "abajo",
+    "translation": "down, below"
+  },
+  {
+    "rank": 642,
+    "word": "capitán",
+    "translation": "captain"
+  },
+  {
+    "rank": 643,
+    "word": "suyo",
+    "translation": "his, hers, yours, theirs"
+  },
+  {
+    "rank": 644,
+    "word": "justo",
+    "translation": "fair, just; exactly"
+  },
+  {
+    "rank": 645,
+    "word": "soñar",
+    "translation": "to dream"
+  },
+  {
+    "rank": 646,
+    "word": "terrible",
+    "translation": "terrible"
+  },
+  {
+    "rank": 647,
+    "word": "despertar",
+    "translation": "to wake up"
+  },
+  {
+    "rank": 648,
+    "word": "fútbol",
+    "translation": "soccer, football"
+  },
+  {
+    "rank": 649,
+    "word": "aquel",
+    "translation": "that (over there)"
+  },
+  {
+    "rank": 650,
+    "word": "batalla",
+    "translation": "battle"
+  },
+  {
+    "rank": 651,
+    "word": "permitir",
+    "translation": "to allow, to permit"
+  },
+  {
+    "rank": 652,
+    "word": "celular",
+    "translation": "cell phone (LatAm)"
+  },
+  {
+    "rank": 653,
+    "word": "quitar",
+    "translation": "to take away, to remove"
+  },
+  {
+    "rank": 654,
+    "word": "precio",
+    "translation": "price"
+  },
+  {
+    "rank": 655,
+    "word": "lograr",
+    "translation": "to achieve, to manage to"
+  },
+  {
+    "rank": 656,
+    "word": "anoche",
+    "translation": "last night"
+  },
+  {
+    "rank": 657,
+    "word": "enfermo",
+    "translation": "sick, ill"
+  },
+  {
+    "rank": 658,
+    "word": "cuento",
+    "translation": "tale, story"
+  },
+  {
+    "rank": 659,
+    "word": "medicina",
+    "translation": "medicine"
+  },
+  {
+    "rank": 660,
+    "word": "guardar",
+    "translation": "to keep, to save"
+  },
+  {
+    "rank": 661,
+    "word": "cuchillo",
+    "translation": "knife"
+  },
+  {
+    "rank": 662,
+    "word": "viento",
+    "translation": "wind"
+  },
+  {
+    "rank": 663,
+    "word": "enfermera",
+    "translation": "nurse"
+  },
+  {
+    "rank": 664,
+    "word": "romper",
+    "translation": "to break"
+  },
+  {
+    "rank": 665,
+    "word": "ejército",
+    "translation": "army"
+  },
+  {
+    "rank": 666,
+    "word": "rico",
+    "translation": "rich; delicious"
+  },
+  {
+    "rank": 667,
+    "word": "exactamente",
+    "translation": "exactly"
+  },
+  {
+    "rank": 668,
+    "word": "agente",
+    "translation": "agent, officer"
+  },
+  {
+    "rank": 669,
+    "word": "gritar",
+    "translation": "to shout, to scream"
+  },
+  {
+    "rank": 670,
+    "word": "pantalla",
+    "translation": "screen"
+  },
+  {
+    "rank": 671,
+    "word": "famoso",
+    "translation": "famous"
+  },
+  {
+    "rank": 672,
+    "word": "mercado",
+    "translation": "market"
+  },
+  {
+    "rank": 673,
+    "word": "encender",
+    "translation": "to turn on, to light"
+  },
+  {
+    "rank": 674,
+    "word": "apagar",
+    "translation": "to turn off"
+  },
+  {
+    "rank": 675,
+    "word": "vestido",
+    "translation": "dress"
+  },
+  {
+    "rank": 676,
+    "word": "delgado",
+    "translation": "thin, slim"
+  },
+  {
+    "rank": 677,
+    "word": "espíritu",
+    "translation": "spirit"
+  },
+  {
+    "rank": 678,
+    "word": "imaginar",
+    "translation": "to imagine"
+  },
+  {
+    "rank": 679,
+    "word": "taxi",
+    "translation": "taxi"
+  },
+  {
+    "rank": 680,
+    "word": "lleno",
+    "translation": "full"
+  },
+  {
+    "rank": 681,
+    "word": "vacío",
+    "translation": "empty"
+  },
+  {
+    "rank": 682,
+    "word": "herida",
+    "translation": "wound, injury"
+  },
+  {
+    "rank": 683,
+    "word": "saludar",
+    "translation": "to greet"
+  },
+  {
+    "rank": 684,
+    "word": "nube",
+    "translation": "cloud"
+  },
+  {
+    "rank": 685,
+    "word": "probablemente",
+    "translation": "probably"
+  },
+  {
+    "rank": 686,
+    "word": "diablo",
+    "translation": "devil"
+  },
+  {
+    "rank": 687,
+    "word": "ofrecer",
+    "translation": "to offer"
+  },
+  {
+    "rank": 688,
+    "word": "lavar",
+    "translation": "to wash"
+  },
+  {
+    "rank": 689,
+    "word": "limpiar",
+    "translation": "to clean"
+  },
+  {
+    "rank": 690,
+    "word": "cruzar",
+    "translation": "to cross"
+  },
+  {
+    "rank": 691,
+    "word": "bosque",
+    "translation": "forest"
+  },
+  {
+    "rank": 692,
+    "word": "caliente",
+    "translation": "hot"
+  },
+  {
+    "rank": 693,
+    "word": "puente",
+    "translation": "bridge"
+  },
+  {
+    "rank": 694,
+    "word": "reunión",
+    "translation": "meeting"
+  },
+  {
+    "rank": 695,
+    "word": "falso",
+    "translation": "false, fake"
+  },
+  {
+    "rank": 696,
+    "word": "colegio",
+    "translation": "school (primary/secondary)"
+  },
+  {
+    "rank": 697,
+    "word": "tarea",
+    "translation": "homework, task"
+  },
+  {
+    "rank": 698,
+    "word": "piedra",
+    "translation": "stone, rock"
+  },
+  {
+    "rank": 699,
+    "word": "español",
+    "translation": "Spanish (language); Spaniard"
+  },
+  {
+    "rank": 700,
+    "word": "débil",
+    "translation": "weak"
+  },
+  {
+    "rank": 701,
+    "word": "luchar",
+    "translation": "to fight, to struggle"
+  },
+  {
+    "rank": 702,
+    "word": "sombra",
+    "translation": "shadow, shade"
+  },
+  {
+    "rank": 703,
+    "word": "verano",
+    "translation": "summer"
+  },
+  {
+    "rank": 704,
+    "word": "once",
+    "translation": "eleven"
+  },
+  {
+    "rank": 705,
+    "word": "té",
+    "translation": "tea"
+  },
+  {
+    "rank": 706,
+    "word": "desaparecer",
+    "translation": "to disappear"
+  },
+  {
+    "rank": 707,
+    "word": "tras",
+    "translation": "after, behind"
+  },
+  {
+    "rank": 708,
+    "word": "cuello",
+    "translation": "neck"
+  },
+  {
+    "rank": 709,
+    "word": "camión",
+    "translation": "truck; bus (Mexico)"
+  },
+  {
+    "rank": 710,
+    "word": "horrible",
+    "translation": "horrible"
+  },
+  {
+    "rank": 711,
+    "word": "estómago",
+    "translation": "stomach"
+  },
+  {
+    "rank": 712,
+    "word": "marchar",
+    "translation": "to march (marcharse: to leave)"
+  },
+  {
+    "rank": 713,
+    "word": "excelente",
+    "translation": "excellent"
+  },
+  {
+    "rank": 714,
+    "word": "memoria",
+    "translation": "memory"
+  },
+  {
+    "rank": 715,
+    "word": "diente",
+    "translation": "tooth"
+  },
+  {
+    "rank": 716,
+    "word": "finalmente",
+    "translation": "finally"
+  },
+  {
+    "rank": 717,
+    "word": "partir",
+    "translation": "to leave, to depart; to split"
+  },
+  {
+    "rank": 718,
+    "word": "enviar",
+    "translation": "to send"
+  },
+  {
+    "rank": 719,
+    "word": "computadora",
+    "translation": "computer (LatAm)"
+  },
+  {
+    "rank": 720,
+    "word": "plata",
+    "translation": "silver; money (LatAm)"
+  },
+  {
+    "rank": 721,
+    "word": "inglés",
+    "translation": "English (language)"
+  },
+  {
+    "rank": 722,
+    "word": "quince",
+    "translation": "fifteen"
+  },
+  {
+    "rank": 723,
+    "word": "madera",
+    "translation": "wood"
+  },
+  {
+    "rank": 724,
+    "word": "simplemente",
+    "translation": "simply"
+  },
+  {
+    "rank": 725,
+    "word": "zona",
+    "translation": "zone, area"
+  },
+  {
+    "rank": 726,
+    "word": "sano",
+    "translation": "healthy"
+  },
+  {
+    "rank": 727,
+    "word": "víctima",
+    "translation": "victim"
+  },
+  {
+    "rank": 728,
+    "word": "pecho",
+    "translation": "chest, breast"
+  },
+  {
+    "rank": 729,
+    "word": "curar",
+    "translation": "to cure, to heal"
+  },
+  {
+    "rank": 730,
+    "word": "adelante",
+    "translation": "forward, ahead (¡adelante!: come in)"
+  },
+  {
+    "rank": 731,
+    "word": "mandar",
+    "translation": "to send; to order"
+  },
+  {
+    "rank": 732,
+    "word": "genial",
+    "translation": "great, awesome"
+  },
+  {
+    "rank": 733,
+    "word": "hueso",
+    "translation": "bone"
+  },
+  {
+    "rank": 734,
+    "word": "ladrón",
+    "translation": "thief"
+  },
+  {
+    "rank": 735,
+    "word": "bala",
+    "translation": "bullet"
+  },
+  {
+    "rank": 736,
+    "word": "cerebro",
+    "translation": "brain"
+  },
+  {
+    "rank": 737,
+    "word": "revista",
+    "translation": "magazine"
+  },
+  {
+    "rank": 738,
+    "word": "oreja",
+    "translation": "ear"
+  },
+  {
+    "rank": 739,
+    "word": "verdadero",
+    "translation": "true, real"
+  },
+  {
+    "rank": 740,
+    "word": "maravilloso",
+    "translation": "wonderful, marvelous"
+  },
+  {
+    "rank": 741,
+    "word": "tormenta",
+    "translation": "storm"
+  },
+  {
+    "rank": 742,
+    "word": "acá",
+    "translation": "here (LatAm)"
+  },
+  {
+    "rank": 743,
+    "word": "defender",
+    "translation": "to defend"
+  },
+  {
+    "rank": 744,
+    "word": "delicioso",
+    "translation": "delicious"
+  },
+  {
+    "rank": 745,
+    "word": "repetir",
+    "translation": "to repeat"
+  },
+  {
+    "rank": 746,
+    "word": "aun",
+    "translation": "even (aun así: even so)"
+  },
+  {
+    "rank": 747,
+    "word": "museo",
+    "translation": "museum"
+  },
+  {
+    "rank": 748,
+    "word": "encima",
+    "translation": "on top, above"
+  },
+  {
+    "rank": 749,
+    "word": "peligroso",
+    "translation": "dangerous"
+  },
+  {
+    "rank": 750,
+    "word": "jugador",
+    "translation": "player"
+  },
+  {
+    "rank": 751,
+    "word": "nieve",
+    "translation": "snow"
+  },
+  {
+    "rank": 752,
+    "word": "preferir",
+    "translation": "to prefer"
+  },
+  {
+    "rank": 753,
+    "word": "fantasma",
+    "translation": "ghost"
+  },
+  {
+    "rank": 754,
+    "word": "enseñar",
+    "translation": "to teach, to show"
+  },
+  {
+    "rank": 755,
+    "word": "sorprender",
+    "translation": "to surprise"
+  },
+  {
+    "rank": 756,
+    "word": "común",
+    "translation": "common"
+  },
+  {
+    "rank": 757,
+    "word": "idioma",
+    "translation": "language"
+  },
+  {
+    "rank": 758,
+    "word": "detrás",
+    "translation": "behind"
+  },
+  {
+    "rank": 759,
+    "word": "teatro",
+    "translation": "theater"
+  },
+  {
+    "rank": 760,
+    "word": "humo",
+    "translation": "smoke"
+  },
+  {
+    "rank": 761,
+    "word": "cortar",
+    "translation": "to cut"
+  },
+  {
+    "rank": 762,
+    "word": "temprano",
+    "translation": "early"
+  },
+  {
+    "rank": 763,
+    "word": "borracho",
+    "translation": "drunk"
+  },
+  {
+    "rank": 764,
+    "word": "veinte",
+    "translation": "twenty"
+  },
+  {
+    "rank": 765,
+    "word": "enojado",
+    "translation": "angry (LatAm)"
+  },
+  {
+    "rank": 766,
+    "word": "examen",
+    "translation": "exam, test"
+  },
+  {
+    "rank": 767,
+    "word": "esquina",
+    "translation": "corner"
+  },
+  {
+    "rank": 768,
+    "word": "discutir",
+    "translation": "to argue, to discuss"
+  },
+  {
+    "rank": 769,
+    "word": "traje",
+    "translation": "suit; costume"
+  },
+  {
+    "rank": 770,
+    "word": "milagro",
+    "translation": "miracle"
+  },
+  {
+    "rank": 771,
+    "word": "dama",
+    "translation": "lady"
+  },
+  {
+    "rank": 772,
+    "word": "arena",
+    "translation": "sand"
+  },
+  {
+    "rank": 773,
+    "word": "autobús",
+    "translation": "bus"
+  },
+  {
+    "rank": 774,
+    "word": "despedir",
+    "translation": "to fire; to say goodbye (despedirse)"
+  },
+  {
+    "rank": 775,
+    "word": "pantalón",
+    "translation": "trousers, pants"
+  },
+  {
+    "rank": 776,
+    "word": "costa",
+    "translation": "coast"
+  },
+  {
+    "rank": 777,
+    "word": "apoyar",
+    "translation": "to support"
+  },
+  {
+    "rank": 778,
+    "word": "sabor",
+    "translation": "taste, flavor"
+  },
+  {
+    "rank": 779,
+    "word": "monstruo",
+    "translation": "monster"
+  },
+  {
+    "rank": 780,
+    "word": "valer",
+    "translation": "to be worth"
+  },
+  {
+    "rank": 781,
+    "word": "grave",
+    "translation": "serious, grave"
+  },
+  {
+    "rank": 782,
+    "word": "contestar",
+    "translation": "to answer"
+  },
+  {
+    "rank": 783,
+    "word": "torre",
+    "translation": "tower"
+  },
+  {
+    "rank": 784,
+    "word": "alcanzar",
+    "translation": "to reach"
+  },
+  {
+    "rank": 785,
+    "word": "ángel",
+    "translation": "angel"
+  },
+  {
+    "rank": 786,
+    "word": "gastar",
+    "translation": "to spend"
+  },
+  {
+    "rank": 787,
+    "word": "infierno",
+    "translation": "hell"
+  },
+  {
+    "rank": 788,
+    "word": "paciente",
+    "translation": "patient"
+  },
+  {
+    "rank": 789,
+    "word": "camisa",
+    "translation": "shirt"
+  },
+  {
+    "rank": 790,
+    "word": "precioso",
+    "translation": "gorgeous, precious"
+  },
+  {
+    "rank": 791,
+    "word": "ellas",
+    "translation": "they, them (feminine)"
+  },
+  {
+    "rank": 792,
+    "word": "frontera",
+    "translation": "border"
+  },
+  {
+    "rank": 793,
+    "word": "sencillo",
+    "translation": "simple, easy"
+  },
+  {
+    "rank": 794,
+    "word": "empujar",
+    "translation": "to push"
+  },
+  {
+    "rank": 795,
+    "word": "soltar",
+    "translation": "to let go, to release"
+  },
+  {
+    "rank": 796,
+    "word": "recoger",
+    "translation": "to pick up, to collect"
+  },
+  {
+    "rank": 797,
+    "word": "cliente",
+    "translation": "client, customer"
+  },
+  {
+    "rank": 798,
+    "word": "invierno",
+    "translation": "winter"
+  },
+  {
+    "rank": 799,
+    "word": "ojalá",
+    "translation": "hopefully, I hope so"
+  },
+  {
+    "rank": 800,
+    "word": "herir",
+    "translation": "to hurt, to wound"
+  },
+  {
+    "rank": 801,
+    "word": "afuera",
+    "translation": "outside (LatAm)"
+  },
+  {
+    "rank": 802,
+    "word": "celebrar",
+    "translation": "to celebrate"
+  },
+  {
+    "rank": 803,
+    "word": "reloj",
+    "translation": "clock, watch"
+  },
+  {
+    "rank": 804,
+    "word": "suponer",
+    "translation": "to suppose, to assume"
+  },
+  {
+    "rank": 805,
+    "word": "segundo",
+    "translation": "second (time); second (ordinal)"
+  },
+  {
+    "rank": 806,
+    "word": "rato",
+    "translation": "while, moment"
+  },
+  {
+    "rank": 807,
+    "word": "edad",
+    "translation": "age"
+  },
+  {
+    "rank": 808,
+    "word": "bastante",
+    "translation": "quite, enough"
+  },
+  {
+    "rank": 809,
+    "word": "molestar",
+    "translation": "to bother, to annoy"
+  },
+  {
+    "rank": 810,
+    "word": "derecho",
+    "translation": "right; law; straight"
+  },
+  {
+    "rank": 811,
+    "word": "jurar",
+    "translation": "to swear"
+  },
+  {
+    "rank": 812,
+    "word": "cocina",
+    "translation": "kitchen; cooking"
+  },
+  {
+    "rank": 813,
+    "word": "duda",
+    "translation": "doubt"
+  },
+  {
+    "rank": 814,
+    "word": "silla",
+    "translation": "chair"
+  },
+  {
+    "rank": 815,
+    "word": "tema",
+    "translation": "topic, subject"
+  },
+  {
+    "rank": 816,
+    "word": "realidad",
+    "translation": "reality (en realidad: actually)"
+  },
+  {
+    "rank": 817,
+    "word": "plato",
+    "translation": "plate, dish"
+  },
+  {
+    "rank": 818,
+    "word": "cena",
+    "translation": "dinner"
+  },
+  {
+    "rank": 819,
+    "word": "diferente",
+    "translation": "different"
+  },
+  {
+    "rank": 820,
+    "word": "restaurante",
+    "translation": "restaurant"
+  },
+  {
+    "rank": 821,
+    "word": "accidente",
+    "translation": "accident"
+  },
+  {
+    "rank": 822,
+    "word": "cerveza",
+    "translation": "beer"
+  },
+  {
+    "rank": 823,
+    "word": "próximo",
+    "translation": "next"
+  },
+  {
+    "rank": 824,
+    "word": "parque",
+    "translation": "park"
+  },
+  {
+    "rank": 825,
+    "word": "asesino",
+    "translation": "murderer, killer"
+  },
+  {
+    "rank": 826,
+    "word": "animal",
+    "translation": "animal"
+  },
+  {
+    "rank": 827,
+    "word": "calor",
+    "translation": "heat (hace calor: it is hot)"
+  },
+  {
+    "rank": 828,
+    "word": "llover",
+    "translation": "to rain"
+  },
+  {
+    "rank": 829,
+    "word": "estado",
+    "translation": "state, condition"
+  },
+  {
+    "rank": 830,
+    "word": "vaso",
+    "translation": "glass (drinking)"
+  },
+  {
+    "rank": 831,
+    "word": "lunes",
+    "translation": "Monday"
+  },
+  {
+    "rank": 832,
+    "word": "existir",
+    "translation": "to exist"
+  },
+  {
+    "rank": 833,
+    "word": "viernes",
+    "translation": "Friday"
+  },
+  {
+    "rank": 834,
+    "word": "correo",
+    "translation": "mail, post"
+  },
+  {
+    "rank": 835,
+    "word": "consejo",
+    "translation": "advice; council"
+  },
+  {
+    "rank": 836,
+    "word": "opinión",
+    "translation": "opinion"
+  },
+  {
+    "rank": 837,
+    "word": "suficiente",
+    "translation": "enough, sufficient"
+  },
+  {
+    "rank": 838,
+    "word": "pared",
+    "translation": "wall"
+  },
+  {
+    "rank": 839,
+    "word": "permiso",
+    "translation": "permission, permit"
+  },
+  {
+    "rank": 840,
+    "word": "descansar",
+    "translation": "to rest"
+  },
+  {
+    "rank": 841,
+    "word": "enorme",
+    "translation": "huge, enormous"
+  },
+  {
+    "rank": 842,
+    "word": "siguiente",
+    "translation": "next, following"
+  },
+  {
+    "rank": 843,
+    "word": "fecha",
+    "translation": "date (calendar)"
+  },
+  {
+    "rank": 844,
+    "word": "compartir",
+    "translation": "to share"
+  },
+  {
+    "rank": 845,
+    "word": "vergüenza",
+    "translation": "shame, embarrassment"
+  },
+  {
+    "rank": 846,
+    "word": "sala",
+    "translation": "living room; hall"
+  },
+  {
+    "rank": 847,
+    "word": "mantener",
+    "translation": "to maintain, to keep"
+  },
+  {
+    "rank": 848,
+    "word": "escalera",
+    "translation": "stairs, ladder"
+  },
+  {
+    "rank": 849,
+    "word": "miércoles",
+    "translation": "Wednesday"
+  },
+  {
+    "rank": 850,
+    "word": "bolsillo",
+    "translation": "pocket"
+  },
+  {
+    "rank": 851,
+    "word": "alegría",
+    "translation": "joy, happiness"
+  },
+  {
+    "rank": 852,
+    "word": "curioso",
+    "translation": "curious, odd"
+  },
+  {
+    "rank": 853,
+    "word": "espejo",
+    "translation": "mirror"
+  },
+  {
+    "rank": 854,
+    "word": "desayuno",
+    "translation": "breakfast"
+  },
+  {
+    "rank": 855,
+    "word": "evitar",
+    "translation": "to avoid"
+  },
+  {
+    "rank": 856,
+    "word": "humor",
+    "translation": "humor, mood"
+  },
+  {
+    "rank": 857,
+    "word": "fe",
+    "translation": "faith"
+  },
+  {
+    "rank": 858,
+    "word": "esperanza",
+    "translation": "hope"
+  },
+  {
+    "rank": 859,
+    "word": "pájaro",
+    "translation": "bird"
+  },
+  {
+    "rank": 860,
+    "word": "martes",
+    "translation": "Tuesday"
+  },
+  {
+    "rank": 861,
+    "word": "aguantar",
+    "translation": "to put up with, to endure"
+  },
+  {
+    "rank": 862,
+    "word": "deseo",
+    "translation": "wish, desire"
+  },
+  {
+    "rank": 863,
+    "word": "sufrir",
+    "translation": "to suffer"
+  },
+  {
+    "rank": 864,
+    "word": "caballero",
+    "translation": "gentleman, knight"
+  },
+  {
+    "rank": 865,
+    "word": "costumbre",
+    "translation": "custom, habit"
+  },
+  {
+    "rank": 866,
+    "word": "demostrar",
+    "translation": "to prove, to demonstrate"
+  },
+  {
+    "rank": 867,
+    "word": "firmar",
+    "translation": "to sign"
+  },
+  {
+    "rank": 868,
+    "word": "botella",
+    "translation": "bottle"
+  },
+  {
+    "rank": 869,
+    "word": "vacaciones",
+    "translation": "vacation, holidays"
+  },
+  {
+    "rank": 870,
+    "word": "misterio",
+    "translation": "mystery"
+  },
+  {
+    "rank": 871,
+    "word": "aburrido",
+    "translation": "boring, bored"
+  },
+  {
+    "rank": 872,
+    "word": "sombrero",
+    "translation": "hat"
+  },
+  {
+    "rank": 873,
+    "word": "disfrutar",
+    "translation": "to enjoy"
+  },
+  {
+    "rank": 874,
+    "word": "jueves",
+    "translation": "Thursday"
+  },
+  {
+    "rank": 875,
+    "word": "promesa",
+    "translation": "promise"
+  },
+  {
+    "rank": 876,
+    "word": "techo",
+    "translation": "ceiling, roof"
+  },
+  {
+    "rank": 877,
+    "word": "arreglar",
+    "translation": "to fix, to arrange"
+  },
+  {
+    "rank": 878,
+    "word": "respirar",
+    "translation": "to breathe"
+  },
+  {
+    "rank": 879,
+    "word": "motivo",
+    "translation": "reason, motive"
+  },
+  {
+    "rank": 880,
+    "word": "celoso",
+    "translation": "jealous"
+  },
+  {
+    "rank": 881,
+    "word": "descubrir",
+    "translation": "to discover"
+  },
+  {
+    "rank": 882,
+    "word": "gracioso",
+    "translation": "funny"
+  },
+  {
+    "rank": 883,
+    "word": "nivel",
+    "translation": "level"
+  },
+  {
+    "rank": 884,
+    "word": "posibilidad",
+    "translation": "possibility"
+  },
+  {
+    "rank": 885,
+    "word": "Navidad",
+    "translation": "Christmas"
+  },
+  {
+    "rank": 886,
+    "word": "orgulloso",
+    "translation": "proud"
+  },
+  {
+    "rank": 887,
+    "word": "enterar",
+    "translation": "to find out (enterarse)"
+  },
+  {
+    "rank": 888,
+    "word": "maleta",
+    "translation": "suitcase"
+  },
+  {
+    "rank": 889,
+    "word": "huir",
+    "translation": "to flee, to run away"
+  },
+  {
+    "rank": 890,
+    "word": "éxito",
+    "translation": "success"
+  },
+  {
+    "rank": 891,
+    "word": "primavera",
+    "translation": "spring (season)"
+  },
+  {
+    "rank": 892,
+    "word": "inocente",
+    "translation": "innocent"
+  },
+  {
+    "rank": 893,
+    "word": "carretera",
+    "translation": "road, highway"
+  },
+  {
+    "rank": 894,
+    "word": "espada",
+    "translation": "sword"
+  },
+  {
+    "rank": 895,
+    "word": "crear",
+    "translation": "to create"
+  },
+  {
+    "rank": 896,
+    "word": "pastilla",
+    "translation": "pill"
+  },
+  {
+    "rank": 897,
+    "word": "lástima",
+    "translation": "pity, shame"
+  },
+  {
+    "rank": 898,
+    "word": "normalmente",
+    "translation": "normally, usually"
+  },
+  {
+    "rank": 899,
+    "word": "pez",
+    "translation": "fish (live)"
+  },
+  {
+    "rank": 900,
+    "word": "solución",
+    "translation": "solution"
+  },
+  {
+    "rank": 901,
+    "word": "edificio",
+    "translation": "building"
+  },
+  {
+    "rank": 902,
+    "word": "debajo",
+    "translation": "underneath, below"
+  },
+  {
+    "rank": 903,
+    "word": "otoño",
+    "translation": "autumn, fall"
+  },
+  {
+    "rank": 904,
+    "word": "señal",
+    "translation": "signal, sign"
+  },
+  {
+    "rank": 905,
+    "word": "resolver",
+    "translation": "to solve, to resolve"
+  },
+  {
+    "rank": 906,
+    "word": "huevo",
+    "translation": "egg"
+  },
+  {
+    "rank": 907,
+    "word": "juntar",
+    "translation": "to gather, to join"
+  },
+  {
+    "rank": 908,
+    "word": "sal",
+    "translation": "salt"
+  },
+  {
+    "rank": 909,
+    "word": "asustar",
+    "translation": "to scare, to frighten"
+  },
+  {
+    "rank": 910,
+    "word": "felicidad",
+    "translation": "happiness"
+  },
+  {
+    "rank": 911,
+    "word": "cantidad",
+    "translation": "amount, quantity"
+  },
+  {
+    "rank": 912,
+    "word": "vigilar",
+    "translation": "to watch, to guard"
+  },
+  {
+    "rank": 913,
+    "word": "biblioteca",
+    "translation": "library"
+  },
+  {
+    "rank": 914,
+    "word": "extranjero",
+    "translation": "foreigner; foreign, abroad"
+  },
+  {
+    "rank": 915,
+    "word": "regla",
+    "translation": "rule; ruler"
+  },
+  {
+    "rank": 916,
+    "word": "incluso",
+    "translation": "even, including"
+  },
+  {
+    "rank": 917,
+    "word": "valor",
+    "translation": "courage; value"
+  },
+  {
+    "rank": 918,
+    "word": "bolsa",
+    "translation": "bag; stock market"
+  },
+  {
+    "rank": 919,
+    "word": "pollo",
+    "translation": "chicken"
+  },
+  {
+    "rank": 920,
+    "word": "tristeza",
+    "translation": "sadness"
+  },
+  {
+    "rank": 921,
+    "word": "atrapar",
+    "translation": "to catch, to trap"
+  },
+  {
+    "rank": 922,
+    "word": "azúcar",
+    "translation": "sugar"
+  },
+  {
+    "rank": 923,
+    "word": "obtener",
+    "translation": "to obtain, to get"
+  },
+  {
+    "rank": 924,
+    "word": "siquiera",
+    "translation": "even (ni siquiera: not even)"
+  },
+  {
+    "rank": 925,
+    "word": "pesadilla",
+    "translation": "nightmare"
+  },
+  {
+    "rank": 926,
+    "word": "cero",
+    "translation": "zero"
+  },
+  {
+    "rank": 927,
+    "word": "tardar",
+    "translation": "to take (time), to be late"
+  },
+  {
+    "rank": 928,
+    "word": "amistad",
+    "translation": "friendship"
+  },
+  {
+    "rank": 929,
+    "word": "honor",
+    "translation": "honor"
+  },
+  {
+    "rank": 930,
+    "word": "alrededor",
+    "translation": "around"
+  },
+  {
+    "rank": 931,
+    "word": "avisar",
+    "translation": "to warn, to let know"
+  },
+  {
+    "rank": 932,
+    "word": "delante",
+    "translation": "in front"
+  },
+  {
+    "rank": 933,
+    "word": "manzana",
+    "translation": "apple; city block"
+  },
+  {
+    "rank": 934,
+    "word": "castigar",
+    "translation": "to punish"
+  },
+  {
+    "rank": 935,
+    "word": "daño",
+    "translation": "damage, harm"
+  },
+  {
+    "rank": 936,
+    "word": "treinta",
+    "translation": "thirty"
+  },
+  {
+    "rank": 937,
+    "word": "testigo",
+    "translation": "witness"
+  },
+  {
+    "rank": 938,
+    "word": "naturaleza",
+    "translation": "nature"
+  },
+  {
+    "rank": 939,
+    "word": "queso",
+    "translation": "cheese"
+  },
+  {
+    "rank": 940,
+    "word": "sospechoso",
+    "translation": "suspicious; suspect"
+  },
+  {
+    "rank": 941,
+    "word": "acusar",
+    "translation": "to accuse"
+  },
+  {
+    "rank": 942,
+    "word": "vuestro",
+    "translation": "your (plural, Spain)"
+  },
+  {
+    "rank": 943,
+    "word": "época",
+    "translation": "era, time period"
+  },
+  {
+    "rank": 944,
+    "word": "proyecto",
+    "translation": "project"
+  },
+  {
+    "rank": 945,
+    "word": "espacio",
+    "translation": "space"
+  },
+  {
+    "rank": 946,
+    "word": "inútil",
+    "translation": "useless"
+  },
+  {
+    "rank": 947,
+    "word": "tuyo",
+    "translation": "yours"
+  },
+  {
+    "rank": 948,
+    "word": "arroz",
+    "translation": "rice"
+  },
+  {
+    "rank": 949,
+    "word": "investigar",
+    "translation": "to investigate"
+  },
+  {
+    "rank": 950,
+    "word": "cadena",
+    "translation": "chain; TV channel"
+  },
+  {
+    "rank": 951,
+    "word": "convencer",
+    "translation": "to convince"
+  },
+  {
+    "rank": 952,
+    "word": "inmediatamente",
+    "translation": "immediately"
+  },
+  {
+    "rank": 953,
+    "word": "perseguir",
+    "translation": "to chase, to pursue"
+  },
+  {
+    "rank": 954,
+    "word": "libertad",
+    "translation": "freedom, liberty"
+  },
+  {
+    "rank": 955,
+    "word": "completamente",
+    "translation": "completely"
+  },
+  {
+    "rank": 956,
+    "word": "fiebre",
+    "translation": "fever"
+  },
+  {
+    "rank": 957,
+    "word": "ambos",
+    "translation": "both"
+  },
+  {
+    "rank": 958,
+    "word": "escritor",
+    "translation": "writer"
+  },
+  {
+    "rank": 959,
+    "word": "cultura",
+    "translation": "culture"
+  },
+  {
+    "rank": 960,
+    "word": "cincuenta",
+    "translation": "fifty"
+  },
+  {
+    "rank": 961,
+    "word": "temblar",
+    "translation": "to tremble, to shake"
+  },
+  {
+    "rank": 962,
+    "word": "justicia",
+    "translation": "justice"
+  },
+  {
+    "rank": 963,
+    "word": "destruir",
+    "translation": "to destroy"
+  },
+  {
+    "rank": 964,
+    "word": "aventura",
+    "translation": "adventure"
+  },
+  {
+    "rank": 965,
+    "word": "aprobar",
+    "translation": "to pass (an exam), to approve"
+  },
+  {
+    "rank": 966,
+    "word": "droga",
+    "translation": "drug"
+  },
+  {
+    "rank": 967,
+    "word": "dibujar",
+    "translation": "to draw"
+  },
+  {
+    "rank": 968,
+    "word": "sociedad",
+    "translation": "society"
+  },
+  {
+    "rank": 969,
+    "word": "vosotros",
+    "translation": "you (plural, Spain)"
+  },
+  {
+    "rank": 970,
+    "word": "peso",
+    "translation": "weight; peso (currency)"
+  },
+  {
+    "rank": 971,
+    "word": "reconocer",
+    "translation": "to recognize, to admit"
+  },
+  {
+    "rank": 972,
+    "word": "pintar",
+    "translation": "to paint"
+  },
+  {
+    "rank": 973,
+    "word": "lago",
+    "translation": "lake"
+  },
+  {
+    "rank": 974,
+    "word": "admitir",
+    "translation": "to admit"
+  },
+  {
+    "rank": 975,
+    "word": "vaca",
+    "translation": "cow"
+  },
+  {
+    "rank": 976,
+    "word": "sugerir",
+    "translation": "to suggest"
+  },
+  {
+    "rank": 977,
+    "word": "carrera",
+    "translation": "career; race"
+  },
+  {
+    "rank": 978,
+    "word": "negar",
+    "translation": "to deny"
+  },
+  {
+    "rank": 979,
+    "word": "cuadro",
+    "translation": "painting, picture"
+  },
+  {
+    "rank": 980,
+    "word": "soportar",
+    "translation": "to bear, to stand"
+  },
+  {
+    "rank": 981,
+    "word": "actor",
+    "translation": "actor"
+  },
+  {
+    "rank": 982,
+    "word": "rezar",
+    "translation": "to pray"
+  },
+  {
+    "rank": 983,
+    "word": "totalmente",
+    "translation": "totally"
+  },
+  {
+    "rank": 984,
+    "word": "cantante",
+    "translation": "singer"
+  },
+  {
+    "rank": 985,
+    "word": "insistir",
+    "translation": "to insist"
+  },
+  {
+    "rank": 986,
+    "word": "resultar",
+    "translation": "to turn out, to result"
+  },
+  {
+    "rank": 987,
+    "word": "cadáver",
+    "translation": "corpse, dead body"
+  },
+  {
+    "rank": 988,
+    "word": "fruta",
+    "translation": "fruit"
+  },
+  {
+    "rank": 989,
+    "word": "tamaño",
+    "translation": "size"
+  },
+  {
+    "rank": 990,
+    "word": "agradecer",
+    "translation": "to thank, to be grateful"
+  },
+  {
+    "rank": 991,
+    "word": "lastimar",
+    "translation": "to hurt (LatAm)"
+  },
+  {
+    "rank": 992,
+    "word": "condición",
+    "translation": "condition"
+  },
+  {
+    "rank": 993,
+    "word": "os",
+    "translation": "you (plural object, Spain)"
+  },
+  {
+    "rank": 994,
+    "word": "averiguar",
+    "translation": "to find out"
+  },
+  {
+    "rank": 995,
+    "word": "antiguo",
+    "translation": "old, ancient"
+  },
+  {
+    "rank": 996,
+    "word": "desierto",
+    "translation": "desert"
+  },
+  {
+    "rank": 997,
+    "word": "acostar",
+    "translation": "to put to bed (acostarse: to go to bed)"
+  },
+  {
+    "rank": 998,
+    "word": "moderno",
+    "translation": "modern"
+  },
+  {
+    "rank": 999,
+    "word": "amenazar",
+    "translation": "to threaten"
+  },
+  {
+    "rank": 1000,
+    "word": "extraordinario",
+    "translation": "extraordinary"
+  }
+]

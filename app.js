@@ -1,7 +1,13 @@
-const dataPromise = fetch("/words.json").then((response) => {
-  if (!response.ok) throw new Error("Could not load the word list.");
-  return response.json();
-});
+const dataPromises = {
+  ru: fetch("/words.json"),
+  es: fetch("/spanish-words.json"),
+};
+for (const [language, response] of Object.entries(dataPromises)) {
+  dataPromises[language] = response.then((result) => {
+    if (!result.ok) throw new Error(`Could not load the ${language} word list.`);
+    return result.json();
+  });
+}
 
 const startView = document.querySelector("#start-view");
 const questionView = document.querySelector("#question-view");
@@ -14,10 +20,13 @@ const nextButton = document.querySelector("#next-button");
 const synonymButton = document.querySelector("#synonym-button");
 const feedback = document.querySelector("#feedback");
 const roundSizeInput = document.querySelector("#round-size");
+const languagePicker = document.querySelector("#language-picker");
 const resumePrompt = document.querySelector("#resume-prompt");
 const resumeCopy = document.querySelector("#resume-copy");
 const PROGRESS_KEY = "russian-word-quiz.progress.v1";
-const PROGRESS_VERSION = 2;
+const PROGRESS_VERSION = 3;
+const languageNames = { ru: "Russian", es: "Spanish" };
+let selectedLanguage = "ru";
 
 let round = [];
 let index = 0;
@@ -135,6 +144,7 @@ function saveProgress() {
   if (!round.length) return;
   const state = {
     version: PROGRESS_VERSION,
+    language: selectedLanguage,
     phase,
     roundRanks: round.map((item) => item.rank),
     index,
@@ -169,13 +179,14 @@ function readProgress(words) {
     state = {
       ...state,
       version: PROGRESS_VERSION,
+      language: "ru",
       startedAt: state.savedAt,
       finishedAt: state.phase === "results" ? state.savedAt : null,
     };
   }
 
   const wordByRank = new Map(words.map((item) => [item.rank, item]));
-  if (state?.version !== PROGRESS_VERSION ||
+  if (state?.version !== PROGRESS_VERSION || !["ru", "es"].includes(state.language) ||
       !["question", "results"].includes(state.phase) ||
       !Array.isArray(state.roundRanks) || state.roundRanks.length < 1 || state.roundRanks.length > 1000 ||
       !Number.isInteger(state.index) || state.index < 0 || state.index >= state.roundRanks.length ||
@@ -243,7 +254,9 @@ function showQuestion() {
   const accuracy = index === 0 ? 0 : Math.round((score / index) * 100);
   document.querySelector("#score-count").textContent = `${accuracy}% correct`;
   document.querySelector("#progress-fill").style.width = `${((index + 1) / round.length) * 100}%`;
-  document.querySelector("#russian-word").textContent = item.word;
+  const quizWord = document.querySelector("#quiz-word");
+  quizWord.textContent = item.word;
+  quizWord.lang = selectedLanguage;
   answerInput.value = "";
   answerInput.disabled = false;
   submitButton.hidden = false;
@@ -276,8 +289,11 @@ function showAnswerFeedback(isCorrect, correctAnswer, note = "") {
 }
 
 async function beginRound() {
+  selectedLanguage = languagePicker.querySelector('input[name="language"]:checked').value;
+  const words = await dataPromises[selectedLanguage];
+  const maxWords = words.length;
   const requestedSize = roundSizeInput.valueAsNumber;
-  const sizeIsValid = roundSizeInput.value.trim() !== "" && Number.isInteger(requestedSize) && requestedSize >= 1 && requestedSize <= 1000;
+  const sizeIsValid = roundSizeInput.value.trim() !== "" && Number.isInteger(requestedSize) && requestedSize >= 1 && requestedSize <= maxWords;
   const sizeError = document.querySelector("#round-size-error");
   if (!sizeIsValid) {
     roundSizeInput.setAttribute("aria-invalid", "true");
@@ -288,7 +304,6 @@ async function beginRound() {
 
   roundSizeInput.removeAttribute("aria-invalid");
   sizeError.hidden = true;
-  const words = await dataPromise;
   const roundSize = requestedSize;
   round = shuffle(words).slice(0, roundSize);
   index = 0;
@@ -315,6 +330,7 @@ async function modelMatch(item, answer) {
     headers: { "Content-Type": "application/json" },
     body: JSON.stringify({
       word: item.word,
+      language: selectedLanguage,
       answer,
       translations: translationVariants(item),
     }),
@@ -432,6 +448,15 @@ document.querySelector("#again-button").addEventListener("click", () => {
   roundSizeInput.focus();
 });
 
+languagePicker.addEventListener("change", async () => {
+  selectedLanguage = languagePicker.querySelector('input[name="language"]:checked').value;
+  const maxWords = (await dataPromises[selectedLanguage]).length;
+  roundSizeInput.max = String(maxWords);
+  roundSizeInput.value = String(Math.min(Number(roundSizeInput.value) || 10, maxWords));
+  document.querySelector("#round-size-hint").textContent = `Choose 1–${maxWords} words`;
+  document.querySelector("#language-description").textContent = `Pick a short practice round or test yourself on all ${maxWords} ${languageNames[selectedLanguage]} words. Words are presented in random order.`;
+});
+
 answerInput.addEventListener("input", () => {
   if (!answered) {
     currentAnswer = answerInput.value;
@@ -442,6 +467,8 @@ answerInput.addEventListener("input", () => {
 document.querySelector("#resume-button").addEventListener("click", async () => {
   const saved = resumableProgress;
   if (!saved) return;
+  selectedLanguage = saved.language;
+  languagePicker.querySelector(`input[name="language"][value="${selectedLanguage}"]`).checked = true;
   round = saved.round;
   index = saved.index;
   score = saved.score;
@@ -498,10 +525,23 @@ document.querySelector("#discard-progress-button").addEventListener("click", () 
   roundSizeInput.focus();
 });
 
-dataPromise.then((words) => {
-  const saved = readProgress(words);
+Promise.all(Object.values(dataPromises)).then(async () => {
+  let saved;
+  try {
+    const raw = localStorage.getItem(PROGRESS_KEY);
+    const previousLanguage = raw ? JSON.parse(raw)?.language || "ru" : "ru";
+    saved = await readProgressFromLanguage(previousLanguage);
+  } catch {
+    clearProgress();
+  }
   if (!saved) return;
   resumableProgress = saved;
+  selectedLanguage = saved.language;
+  languagePicker.querySelector(`input[name="language"][value="${selectedLanguage}"]`).checked = true;
+  const maxWords = (await dataPromises[selectedLanguage]).length;
+  roundSizeInput.max = String(maxWords);
+  document.querySelector("#round-size-hint").textContent = `Choose 1–${maxWords} words`;
+  document.querySelector("#language-description").textContent = `Pick a short practice round or test yourself on all ${maxWords} ${languageNames[selectedLanguage]} words. Words are presented in random order.`;
   roundSizeInput.value = String(saved.round.length);
   resumeCopy.textContent = saved.phase === "results"
     ? `Your ${saved.round.length}-word test is complete. You can view the results or start a new test.`
@@ -510,7 +550,20 @@ dataPromise.then((words) => {
   resumePrompt.hidden = false;
 }).catch(() => {});
 
-dataPromise.catch(() => {
+function readProgressFromLanguage(language) {
+  return dataPromises[language].then((words) => {
+    const raw = localStorage.getItem(PROGRESS_KEY);
+    const state = raw ? JSON.parse(raw) : null;
+    if (state?.version === 2) {
+      state.version = PROGRESS_VERSION;
+      state.language = "ru";
+      localStorage.setItem(PROGRESS_KEY, JSON.stringify(state));
+    }
+    return readProgress(words);
+  });
+}
+
+Promise.all(Object.values(dataPromises)).catch(() => {
   const button = document.querySelector("#start-button");
   button.disabled = true;
   button.textContent = "Word list unavailable";

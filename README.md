@@ -1,8 +1,8 @@
-# Russian Word Quiz
+# Vocabulary Test
 
-A browser quiz and full test using the first 1,000 Russian words and English glosses from [Lenguia](https://www.lenguia.com/tools/most-common-words/russian). Choose any round size from 1 to 1,000, or take the full list. The list is bundled in `words.json`; quiz play does not fetch from Lenguia.
+A browser quiz for practicing Russian or Spanish vocabulary. Choose a language, then set any round size from 1 to 1,000 words. Russian uses the first 1,000 ranked words and English glosses from [Lenguia](https://www.lenguia.com/tools/most-common-words/russian). Spanish uses 1,000 English-to-Spanish entries from the supplied `english_to_spanish.pdf`. Words appear in random order. Quiz data is bundled locally in `words.json` and `spanish-words.json`; play does not fetch word lists online.
 
-Each matching word also includes `dictionaryTranslations`, imported from the English translation fields in the [Badestrand/russian-dictionary](https://github.com/Badestrand/russian-dictionary) CSV snapshots. The repository describes these as older backups of OpenRussian dictionary data and licenses the dataset under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The imported subset was matched to quiz words by Russian lemma and merged into `words.json`; see [DATA_SOURCES.md](DATA_SOURCES.md) for attribution and modifications.
+Enter an English translation for each prompt. Matching ignores letter case, punctuation, and accent marks, and accepts listed gloss alternatives and small typos. After a locally unmatched answer, you can optionally ask the server to check whether it is a synonym. This requires an `OPENAI_API_KEY`; the check uses the selected language as context. The quiz works without a key, but synonym checking is unavailable.
 
 ## Run locally
 
@@ -14,14 +14,16 @@ npm start
 
 Open <http://localhost:3000>. No packages need to be installed.
 
-The current test, draft answer, and start time are saved in browser `localStorage`. The timer runs from the start of a round through its completion and includes time while the page is closed. On return in the same browser, choose **Resume test** to continue, or start a new test. Browser storage is local to that browser and device.
+The current language, test, draft answer, and start time are saved in browser `localStorage`. The timer runs from the start of a round through its completion and includes time while the page is closed. On return in the same browser, choose **Resume test** to continue, or start a new test. Browser storage is local to that browser and device.
 
 ## Optional synonym checking
 
-Exact translations and typos within two edits for answers longer than five characters are checked in the browser. An unmatched answer is marked incorrect locally; the player can optionally ask the server endpoint to check whether it is a synonym using the OpenAI Responses API. Set `OPENAI_API_KEY` before starting the server to enable this check. `OPENAI_MODEL` can override the default model (`gpt-6-luna`). Without a key, the quiz still runs, but an optional synonym check is unavailable.
-
-Example:
+Set `OPENAI_API_KEY` before starting the server to enable synonym checking. `OPENAI_MODEL` can override the default model (`gpt-6-luna`).
 
 ```sh
 OPENAI_API_KEY=your_key npm start
 ```
+
+## Data sources
+
+See [DATA_SOURCES.md](DATA_SOURCES.md) for source links, attribution, and notes on the Russian dictionary translations.
